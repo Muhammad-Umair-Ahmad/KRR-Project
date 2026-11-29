@@ -1,0 +1,30 @@
+{
+  "surface": "Fullscreen intro with refined procedural seed reveal",
+  "pages_http": {
+    "/": 200,
+    "/?welcome=1": 200,
+    "/chat": 200,
+    "/explorer": 200
+  },
+  "bundles": [
+    "growthTimeline-DIZBR_nw.js",
+    "HarvestWelcome-BnqvZeB_.js",
+    "useMedia-c7of6mGW.js",
+    "HarvestScene-QUPvWru2.js",
+    "index-7L9hxto3.js",
+    "index-TcA9p3Gu.css",
+    "Assistant-B-a45fZf.js"
+  ],
+  "frontend_tests_passed": 36,
+  "scene_triangles": 13184,
+  "verified_component_behavior": [
+    "root shows intro even with legacy completion flag",
+    "intro has no shared header, nav or footer",
+    "chat link appears only in final chapter",
+    "previous/next keyboard controls reverse chapters",
+    "seed shell normals and seam geometry valid",
+    "seed burial, soil and camera reset exactly",
+    "complete scene stays under 15000 triangles"
+  ],
+  "visual_gpu_qa": "Blocked: computer-use browser host unavailable; shader appearance and real-device frame rate unverified."
+}

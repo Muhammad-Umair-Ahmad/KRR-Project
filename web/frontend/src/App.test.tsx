@@ -8,9 +8,12 @@ beforeEach(()=>{const values=new Map<string,string>();vi.stubGlobal('localStorag
 afterEach(()=>{cleanup();vi.unstubAllGlobals();window.history.replaceState({},'','/');});
 describe('distinct page identities',()=>{
  it('keeps the chatbot out of the first-visit welcome page',async()=>{
-  window.history.replaceState({},'','/');render(<App/>);expect(await screen.findByRole('heading',{level:1,name:'Welcome to the growing story'})).toBeTruthy();expect(screen.queryByRole('textbox')).toBeNull();expect(screen.getByRole('link',{name:'Get started'}).getAttribute('href')).toBe('/chat');
+  window.history.replaceState({},'','/');render(<App/>);expect(await screen.findByRole('heading',{level:1,name:'Welcome to the growing story'})).toBeTruthy();expect(screen.queryByRole('textbox')).toBeNull();expect(screen.queryByRole('banner')).toBeNull();expect(screen.queryByRole('contentinfo')).toBeNull();expect(screen.queryByRole('navigation')).toBeNull();expect(screen.getByRole('link',{name:'Get started'}).getAttribute('href')).toBe('/chat');
+ });
+ it('shows the intro even when the old completion preference exists',async()=>{
+  localStorage.setItem('kisan-welcome-complete','1');window.history.replaceState({},'','/');render(<App/>);expect(await screen.findByRole('heading',{level:1,name:'Welcome to the growing story'})).toBeTruthy();expect(screen.queryByRole('textbox')).toBeNull();
  });
  it('loads the chat directly, with an active navigation state and replay link',async()=>{
-  window.history.replaceState({},'','/chat');render(<App/>);expect(await screen.findByRole('heading',{level:1,name:'Kisan Assistant'})).toBeTruthy();expect(screen.getByRole('textbox')).toBeTruthy();expect(screen.queryByText('Welcome to the growing story')).toBeNull();expect(screen.getByRole('link',{name:'Chat assistant'}).getAttribute('aria-current')).toBe('page');expect(screen.getByRole('link',{name:'Replay the growing story'}).getAttribute('href')).toBe('/?welcome=1');expect(localStorage.getItem('kisan-welcome-complete')).toBe('1');
+  window.history.replaceState({},'','/chat');render(<App/>);expect(await screen.findByRole('heading',{level:1,name:'Kisan Assistant'})).toBeTruthy();expect(screen.getByRole('textbox')).toBeTruthy();expect(screen.queryByText('Welcome to the growing story')).toBeNull();expect(screen.getByRole('link',{name:'Chat assistant'}).getAttribute('aria-current')).toBe('page');expect(screen.getByRole('link',{name:'Replay the growing story'}).getAttribute('href')).toBe('/?welcome=1');
  });
 });

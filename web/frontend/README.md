@@ -14,8 +14,8 @@ npm --prefix web/frontend run build
 .venv/bin/python web/server.py
 ```
 
-Open http://localhost:8000 for the first-visit welcome, or http://localhost:8000/chat for the assistant.
-The welcome’s final **Get started** button opens `/chat` as a separate page. The assistant is not
+Open http://localhost:8000 for the full-screen intro, or http://localhost:8000/chat for the assistant.
+The intro’s final **Open Kisan Assistant** button opens `/chat` as a separate page. The assistant is not
 embedded beneath the welcome. `/explorer` preserves the earlier graph explorer, sowing planner,
 LLM comparison and technical graph view. Without a frontend build, the backend falls back to that UI.
 Node 22.12+ (or a newer supported release) is needed for the frontend toolchain.
@@ -40,7 +40,7 @@ A standalone `vite preview` has no API proxy: use FastAPI for integrated product
 | 20–40% | Seed falls and buries, soil depression opens/closes, instanced dirt bursts outward |
 | 40–60% | Glossy 3D droplets fall and generate torus splashes; stem and two curved leaves emerge |
 | 60–80% | Nutrient particles spiral; translucent 3D light cones appear; stalk and branches grow |
-| 80–100% | Lush stylized cotton crop with cotton bolls, ambient sway, upward camera orbit, Get started |
+| 80–100% | Lush stylized cotton crop with cotton bolls, ambient sway, upward camera orbit, final chat button |
 
 The diorama is procedural WebGL geometry. No SVG artwork, photograph, pre-rendered video, GLTF or flat
 illustration stands in for the scene. A WebGL failure displays a text explanation and access to the
@@ -49,15 +49,14 @@ assistant. Standard interface icons and the wordmark remain vector UI elements.
 `growthTimeline.ts` is a pure progress-to-state mapping. Seed, soil, water, branch/boll growth and camera
 transforms are addressed directly from progress, without accumulating physics. Scrolling backward
 therefore retraces them. Only dust drift and mature-plant sway use time. Chapter controls/replay move
-native scroll; nothing intercepts the wheel or touch input, and the assistant can be reached immediately
-with Skip. System reduced motion retains actual 3D but freezes ambient motion and uses manual chapters.
+native scroll; nothing intercepts the wheel or touch input, and the final chapter opens the assistant. System reduced motion retains actual 3D but freezes ambient motion and uses manual chapters.
 
 `components/diorama/HarvestScene.tsx` builds the soil, plant, particles, lighting and perspective camera.
 `geometry.ts` supplies the open-cap soil body, deformable surface and curved leaves. Soil pebbles, dirt,
-water and nutrient particles use instancing. The complete scene is 8,968 triangles including every
+water and nutrient particles use instancing. The complete scene is 13,184 triangles including every
 particle instance, under the 15k budget. On-demand frames run for visible ambient motion and stop when
 hidden/offscreen; DPR is capped at 1.5 desktop / 1 mobile, shadows at 1024 / 512. The 3D code loads as a
-separate lazy chunk (~248KB gzip estimate). Compression estimates are not measured device performance;
+separate lazy chunk (~249KB gzip estimate). Compression estimates are not measured device performance;
 FastAPI does not enable response compression by default. Actual Android FPS remains unmeasured.
 
 Desktop instructions sit beside the diorama. Mobile instructions sit below its compact framing, above
@@ -81,7 +80,7 @@ npm --prefix web/frontend run build
 .venv/bin/python -m pytest -q
 ```
 
-33 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
+36 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
 reversal, full-scene triangle budget, droplets, repeatable particles and the connected conversation.
 `@react-three/test-renderer` mounts the actual scene graph and advances frames headlessly. Its CJS Three
 instance is matched in `vitest.config.ts`; production uses Vite's normal ESM build. These tests do not
@@ -96,26 +95,26 @@ Primary implementation references:
 [Tailwind with Vite](https://tailwindcss.com/docs/installation/using-vite).
 
 
-## Separate pages and returning visitors
+## Full-screen intro and separate chat
 
-`App.tsx` lazy-loads either the welcome (`/`) or the conversation (`/chat`), and assigns a distinct page
-title and active navigation state. FastAPI explicitly serves `/chat`, so direct links and refresh work.
-Opening chat records a browser-local `kisan-welcome-complete` flag. Returning to `/` then opens chat;
-`/?welcome=1` always replays the introduction. Blocked local storage simply means the introduction
-is shown again; direct `/chat` links still work. Clearing a farm conversation does not reset onboarding.
+The root `/` always opens the full-screen intro, including on return visits. The earlier completion
+preference is ignored. The intro has no shared header, footer, navigation bar, early chat link or chapter
+navigation strip. A small non-interactive wordmark, progress markers and keyboard-friendly chapter/pause
+controls remain inside the viewport. The only chat link appears in the final chapter. `/chat` is directly
+addressable and retains its navigation, saved farm context and animated companion. `/?welcome=1` remains
+a compatible replay link. `App.tsx` lazy-loads the two pages separately; FastAPI serves direct refreshes.
 
-The chat page includes a miniature, animated 3D cotton garden (`ChatGarden.tsx`). It gently sways and
-orbits, with stronger circulating knowledge particles while a question is being processed. It stays
-beside the page heading, away from the messages and composer. Animation can be paused and respects
-reduced motion; rendering stops when offscreen/hidden. Message-entry transitions are brief. All real
-conversation state, citations and RDF exports retain the existing session APIs.
+`intro.css` controls the edge-to-edge composition. Its mobile grid separates the 3D scene, reading text
+and small controls. `FallingSeed` now uses a sculpted, vertex-colored shell, a raised seam and hilum
+instead of a scaled sphere. A gravity-shaped fall, restrained soil burst and a seed-focused camera dolly
+make the planting event more legible. Soil colors blend across layers, the surface has irregular grain,
+leaves have fuller curvature, cotton bolls have smoother geometry and droplets use a teardrop profile.
+Lighting has a warmer key, softer fill and less pronounced light cones. These changes are procedural;
+there are no model or texture downloads. The complete geometry is 13,184 triangles including all instances.
 
-Welcome, Chat assistant and Research lab are visible navigation choices on mobile and desktop.
-The dedicated chat page has one primary heading, a three-step usage guide, clearly labelled farm
-fields, a distinct conversation area, warm source panels and separate technical reasoning details.
-Core question/answer text is 14–16px; mobile fields use 16px to avoid focus zoom. Mobile tap targets
-are at least 44px for the main controls. Actual device/browser visual QA remains unverified.
-
+The chat page’s `ChatGarden.tsx` reuses the mature crop with gentle sway/orbit, circulating particles,
+pause and reduced-motion handling. It stays away from messages and the composer. Existing citations,
+RDF exports and session APIs are unchanged.
 
 ## Usability pass
 

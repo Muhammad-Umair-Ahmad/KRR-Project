@@ -2,11 +2,12 @@
 
 | Area | Main job | Visual identity | How to reach it |
 |---|---|---|---|
-| Welcome | Explain the product through five 3D growth chapters | Warm soil, harvest light, studio diorama, side instruction card | `/?welcome=1`; Welcome in the shared navigation |
-| Chat assistant | Ask questions and read source-backed guidance | Cream conversation surface, sage farm panel, small animated garden | `/chat`; Get started or Chat assistant |
+| Welcome | Explain the product through five 3D growth chapters | Warm soil, harvest light, studio diorama, side instruction card | `/` (always); Welcome from the chat navigation |
+| Chat assistant | Ask questions and read source-backed guidance | Cream conversation surface, sage farm panel, small animated garden | `/chat`; final intro button or Chat assistant |
 | Research lab | Inspect graph coverage, compare models and test rules | Dark green workspace header, labelled tool tabs, technical evidence | `/explorer#graph`; Research lab |
 
-Shared navigation names and an active-page marker make the current location explicit. The research
+The intro is a self-contained full-screen story, with no shared navigation or footer. Its chat button
+appears only in the final chapter. Chat and research retain shared navigation names and active-page markers. The research
 workspace has its own title/badge and a link back to the farmer-facing conversation. Its tabs support
 Left/Right, Home/End, roving focus and labelled panels. Research data loading does not delay tab access.
 
@@ -27,7 +28,7 @@ inserts a line break, with visible keyboard guidance. A screen-reader status ann
 New replies open at their beginning rather than scrolling past their content. Clearing a conversation
 requires a second explicit action, with keyboard focus placed on Keep conversation first.
 
-The mobile welcome uses a grid to separate scene, instructions and controls, with concise chapter text.
+The mobile intro uses a full-viewport grid to separate scene, instructions and compact controls, with concise chapter text.
 Native scrolling is preserved. Ambient motion can be paused; reduced-motion preferences use manual
 chapters and static 3D. The chat garden stays beside the heading and has a separate pause control.
 

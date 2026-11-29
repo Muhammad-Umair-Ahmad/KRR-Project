@@ -74,14 +74,14 @@ GraphRAG PDF is a research paper, not its underlying disease corpus. No image da
 The main website uses React/TypeScript, Tailwind, Three.js/React Three Fiber and GSAP. A floating,
 layered soil block progresses through bare soil, seed burial/dirt burst, water/sprout, nutrients/branches
 and a lush stylized cotton crop. All five phases and the upward camera orbit use a reversible scroll
-mapping with `scrub: 1`. The final CTA and permanent Skip link open the separate `/chat` page. Returning visitors bypass the
-welcome using a local preference, with an explicit replay link. The chat page has its own animated
+mapping with `scrub: 1`. The root always opens a full-screen intro without shared navigation or a footer. Its only chat link
+appears in the final chapter and opens `/chat`; the older returning-visitor bypass is removed. The chat page has its own animated
 3D companion, pause control, visible mobile navigation and a clearer reading hierarchy.
 The scene uses actual 3D geometry; no flat image or SVG replaces it. Reduced motion keeps WebGL and
 manual chapter controls. A WebGL failure displays accessible text with access to the assistant.
 
-The complete model contains 8,968 triangles including every particle instance. Headless tests mount the
-actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Thirty-three
+The complete model contains 13,184 triangles including every particle instance. Headless tests mount the
+actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Thirty-six
 frontend regression tests and 78 backend tests pass. Production TypeScript/Vite build and HTTP checks
 pass. Visual browser inspection, shader appearance and Android FPS remain unverified because the
 browser host is unavailable. The earlier research UI stays at `/explorer`. No sample answers are faked.
@@ -92,3 +92,9 @@ A subsequent usability pass adds clear per-area identities, larger reading text,
 plain-language evidence states, mobile/desktop entry guidance, protected conversation clearing and
 keyboard-operable research tabs. Critical palette contrast and keyboard behaviors have regression tests.
 See `docs/usability.md` for the exact scope; real-device and farmer usability remain unverified.
+
+
+The seed reveal now uses a sculpted shell/seam/hilum, a gravity-shaped descent, restrained dirt impact,
+closer camera framing during planting, smoother crop geometry and softer earth/lighting treatment.
+Intro tests verify the absence of shared site chrome and early chat links, including with the old
+completion preference set. Geometry and reversal tests pass; final visual GPU quality remains unverified.
