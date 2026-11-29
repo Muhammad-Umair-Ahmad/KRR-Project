@@ -1,0 +1,125 @@
+{
+  "endpoint": "http://localhost:7200",
+  "repository": "kisan-zindabad-iteration1",
+  "ruleset": "owl2-rl",
+  "queries": [
+    {
+      "query": "01_planting_on_june_7.rq",
+      "result_rows": 11,
+      "matches_rdflib": true
+    },
+    {
+      "query": "02_calendar_variety_breeder.rq",
+      "result_rows": 23,
+      "matches_rdflib": true
+    },
+    {
+      "query": "03_wheat_variety_details.rq",
+      "result_rows": 197,
+      "matches_rdflib": true
+    },
+    {
+      "query": "04_variety_counts.rq",
+      "result_rows": 105,
+      "matches_rdflib": true
+    },
+    {
+      "query": "05_inferred_has_variety.rq",
+      "result_rows": 225,
+      "explicit_only_rows": 0,
+      "matches_rdflib": true
+    },
+    {
+      "query": "06_inferred_cereal_crops.rq",
+      "result_rows": 8,
+      "explicit_only_rows": 0,
+      "matches_rdflib": true
+    },
+    {
+      "query": "07_qa_disease_mentions.rq",
+      "result_rows": 2,
+      "matches_rdflib": true
+    },
+    {
+      "query": "08_inferred_mentions.rq",
+      "result_rows": 25,
+      "explicit_only_rows": 0,
+      "matches_rdflib": true
+    },
+    {
+      "query": "09_qa_to_variety_sources.rq",
+      "result_rows": 1,
+      "matches_rdflib": true
+    },
+    {
+      "query": "10_qa_quality_flags.rq",
+      "result_rows": 50,
+      "matches_rdflib": true
+    },
+    {
+      "query": "11_pdf_provenance.rq",
+      "result_rows": 30,
+      "matches_rdflib": true
+    },
+    {
+      "query": "12_report_observations.rq",
+      "result_rows": 3,
+      "matches_rdflib": true
+    },
+    {
+      "query": "13_unmatched_calendar_varieties.rq",
+      "result_rows": 105,
+      "matches_rdflib": true
+    },
+    {
+      "query": "14_source_coverage.rq",
+      "result_rows": 13,
+      "matches_rdflib": true
+    },
+    {
+      "query": "15_wheat_yellow_rust_evidence.rq",
+      "result_rows": 8,
+      "matches_rdflib": true
+    }
+  ],
+  "triple_counts": {
+    "explicit": {
+      "head": {
+        "vars": [
+          "n"
+        ]
+      },
+      "results": {
+        "bindings": [
+          {
+            "n": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "308388"
+            }
+          }
+        ]
+      }
+    },
+    "with_inference": {
+      "head": {
+        "vars": [
+          "n"
+        ]
+      },
+      "results": {
+        "bindings": [
+          {
+            "n": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "460877"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "inferred_file_imported": false,
+  "explicit_count_matches_source": true
+}

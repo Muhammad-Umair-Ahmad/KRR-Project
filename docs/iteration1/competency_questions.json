@@ -1,0 +1,235 @@
+[
+  {
+    "id": "CQ01",
+    "question": "Which crops have a source-listed sowing window covering June 7, and in which zones?",
+    "categories": [
+      "filtering"
+    ],
+    "classes": [
+      "PlantingWindow",
+      "Crop",
+      "AgroEcologicalZone"
+    ],
+    "properties_rules_path": "PlantingWindow → forCrop → Crop; inZone → Zone; startOrdinal/endOrdinal",
+    "query_file": "SPARQL_Queries/01_planting_on_june_7.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ02",
+    "question": "Which wheat varieties listed in a calendar window also occur in the variety workbook, and who bred them?",
+    "categories": [
+      "multi-hop",
+      "kg-dependent"
+    ],
+    "classes": [
+      "PlantingWindow",
+      "SeedVariety",
+      "VarietyRecord",
+      "Organization"
+    ],
+    "properties_rules_path": "Window → listsVariety → Variety ← describesVariety ← VarietyRecord → bredBy → Organization",
+    "query_file": "SPARQL_Queries/02_calendar_variety_breeder.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ03",
+    "question": "Which wheat varieties are listed, with their status and optional registration year?",
+    "categories": [
+      "basic",
+      "optional"
+    ],
+    "classes": [
+      "VarietyRecord",
+      "SeedVariety",
+      "Crop"
+    ],
+    "properties_rules_path": "VarietyRecord → forCrop; describesVariety; OPTIONAL registrationYear",
+    "query_file": "SPARQL_Queries/03_wheat_variety_details.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ04",
+    "question": "How many distinct listed varieties occur for each crop and source status code?",
+    "categories": [
+      "aggregation"
+    ],
+    "classes": [
+      "Crop",
+      "SeedVariety",
+      "VarietyRecord"
+    ],
+    "properties_rules_path": "VarietyRecord → forCrop → Crop; COUNT(DISTINCT describesVariety)",
+    "query_file": "SPARQL_Queries/04_variety_counts.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ05",
+    "question": "Which wheat-to-variety links are obtained through the inverse of varietyOf?",
+    "categories": [
+      "inference"
+    ],
+    "classes": [
+      "Crop",
+      "SeedVariety"
+    ],
+    "properties_rules_path": "varietyOf owl:inverseOf hasVariety; query hasVariety, which is not explicitly stored",
+    "query_file": "SPARQL_Queries/05_inferred_has_variety.rq",
+    "inference_required": true
+  },
+  {
+    "id": "CQ06",
+    "question": "Which explicitly typed cereals are also inferred to be crops?",
+    "categories": [
+      "inference"
+    ],
+    "classes": [
+      "CerealCrop",
+      "Crop"
+    ],
+    "properties_rules_path": "CerealCrop rdfs:subClassOf Crop; instances gain rdf:type Crop",
+    "query_file": "SPARQL_Queries/06_inferred_cereal_crops.rq",
+    "inference_required": true
+  },
+  {
+    "id": "CQ07",
+    "question": "Which disease terms co-occur with wheat in unvalidated Q&A records?",
+    "categories": [
+      "multi-hop",
+      "aggregation"
+    ],
+    "classes": [
+      "QAPair",
+      "Crop",
+      "Disease"
+    ],
+    "properties_rules_path": "QAPair → mentionsCrop → Crop; mentionsDisease → Disease; co-mention is not diagnosis",
+    "query_file": "SPARQL_Queries/07_qa_disease_mentions.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ08",
+    "question": "Which general entity mentions can be inferred from wheat crop mentions?",
+    "categories": [
+      "inference"
+    ],
+    "classes": [
+      "QAPair",
+      "Crop"
+    ],
+    "properties_rules_path": "mentionsCrop rdfs:subPropertyOf mentionsEntity; mentionsEntity absent from explicit A-Box",
+    "query_file": "SPARQL_Queries/08_inferred_mentions.rq",
+    "inference_required": true
+  },
+  {
+    "id": "CQ09",
+    "question": "Which variety-list sources can be reached from crops mentioned in the Q&A corpus?",
+    "categories": [
+      "multi-hop",
+      "property-path",
+      "kg-dependent"
+    ],
+    "classes": [
+      "QAPair",
+      "Crop",
+      "SeedVariety",
+      "VarietyRecord",
+      "SourceDocument"
+    ],
+    "properties_rules_path": "QAPair → mentionsCrop → Crop ← varietyOf ← Variety ← describesVariety ← VarietyRecord → recordOf → Source",
+    "query_file": "SPARQL_Queries/09_qa_to_variety_sources.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ10",
+    "question": "Which Q&A records need review because they contain weather templates or encoding issues?",
+    "categories": [
+      "filtering"
+    ],
+    "classes": [
+      "QAPair"
+    ],
+    "properties_rules_path": "QAPair → qualityFlags; FILTER regex",
+    "query_file": "SPARQL_Queries/10_qa_quality_flags.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ11",
+    "question": "Which PDF passages mention wheat and exactly which document pages support them?",
+    "categories": [
+      "multi-hop"
+    ],
+    "classes": [
+      "DocumentChunk",
+      "DocumentPage",
+      "SourceDocument",
+      "Crop"
+    ],
+    "properties_rules_path": "Chunk → mentionsCrop → Crop; chunkOf → Page → pageOf → Source",
+    "query_file": "SPARQL_Queries/11_pdf_provenance.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ12",
+    "question": "What numeric agriculture indicators are reported for Pakistan in 2023–24, with evidence?",
+    "categories": [
+      "filtering"
+    ],
+    "classes": [
+      "NumericObservation",
+      "Location",
+      "SourceDocument"
+    ],
+    "properties_rules_path": "Observation → observationLocation → Pakistan; numericValue; period; recordOf",
+    "query_file": "SPARQL_Queries/12_report_observations.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ13",
+    "question": "Which calendar variety names lack an exact crop-scoped match in the supplied variety workbook?",
+    "categories": [
+      "multi-hop",
+      "kg-dependent",
+      "filtering"
+    ],
+    "classes": [
+      "PlantingWindow",
+      "SeedVariety",
+      "VarietyRecord"
+    ],
+    "properties_rules_path": "Window → listsVariety → Variety; FILTER NOT EXISTS VarietyRecord → describesVariety",
+    "query_file": "SPARQL_Queries/13_unmatched_calendar_varieties.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ14",
+    "question": "How many records of each directly stored type are preserved from each source?",
+    "categories": [
+      "aggregation",
+      "kg-dependent"
+    ],
+    "classes": [
+      "SourceDocument",
+      "SourceRecord"
+    ],
+    "properties_rules_path": "Records → recordOf → Source; VALUES restricts direct source-record types",
+    "query_file": "SPARQL_Queries/14_source_coverage.rq",
+    "inference_required": false
+  },
+  {
+    "id": "CQ15",
+    "question": "Which archived records mention both wheat and yellow or stripe rust, and what is their evidence status?",
+    "categories": [
+      "multi-hop",
+      "union"
+    ],
+    "classes": [
+      "QAPair",
+      "Crop",
+      "Disease",
+      "SourceDocument"
+    ],
+    "properties_rules_path": "QA → mentionsCrop; mentionsDisease → yellow rust UNION stripe rust; recordOf → Source",
+    "query_file": "SPARQL_Queries/15_wheat_yellow_rust_evidence.rq",
+    "inference_required": false
+  }
+]

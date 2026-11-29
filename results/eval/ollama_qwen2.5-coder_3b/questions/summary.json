@@ -1,0 +1,23 @@
+{
+  "model": "ollama:qwen2.5-coder:3b",
+  "settings": {
+    "backend": "ollama",
+    "model": "qwen2.5-coder:3b",
+    "base_url": "http://localhost:11434",
+    "temperature": 0.0,
+    "max_tokens": 600,
+    "timeout_seconds": 180,
+    "seed": 42
+  },
+  "n": 10,
+  "question_set": "/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/eval/questions.yaml",
+  "correct_A_auto": 0,
+  "correct_B_auto": 3,
+  "evidence_available_B": 10,
+  "answers_with_unsupported_numbers_A": 1,
+  "answers_with_unsupported_numbers_B": 2,
+  "grounded_llm_answers": 10,
+  "evidence_template_fallbacks": 0,
+  "deterministic_abstentions": 0,
+  "note": "auto verdicts are a first pass; final scores come from manual_review.csv"
+}

@@ -1,0 +1,8 @@
+{
+  "team_name": "Kisan_Zindabad",
+  "members": [
+    {"name": "Muhammad Umair Ahmad", "id": "24i-2545", "actual_contribution": "Ontology and reasoning: competency questions and categorization, CQ-to-KG mapping, Protégé knowledge model, T-Box/A-Box, schema constraints, inference examples and ontology documentation."},
+    {"name": "Malaika Malaika", "id": "24i-2025", "actual_contribution": "RDF and SPARQL implementation: source examination, cleaning, URI conventions, RDF transformation, ontology-instance integration, GraphDB loading and verification, visualization, queries and saved results."}
+  ],
+  "note": "Names, IDs and responsibility split were supplied by the user. Member 1 and Member 2 are mapped in the supplied member order. The implementation and documentation were prepared with AI assistance; both members must review and defend their assigned components."
+}

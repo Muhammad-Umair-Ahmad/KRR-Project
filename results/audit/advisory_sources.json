@@ -1,0 +1,51 @@
+{
+  "checked_on": "2026-11-29",
+  "sources": [
+    {
+      "id": "ccri-agronomy",
+      "url": "https://ccri.gov.pk/agronomy.html",
+      "snapshot": "data/sources/ccri_agronomy.txt",
+      "status": "verified_hash",
+      "actual_sha256": "c19a056a0865fb1af4972520216c8d471d830036b90fb4016d2116c8aad863de"
+    },
+    {
+      "id": "ccri-pathology",
+      "url": "https://ccri.gov.pk/pathology.html",
+      "snapshot": "data/sources/ccri_pathology.txt",
+      "status": "verified_hash",
+      "actual_sha256": "2df9ac8bd3933a00fa8fc7794250c52841a6625d7570f602f1b49f5c45116118"
+    },
+    {
+      "id": "fao-rusts",
+      "url": "https://www.fao.org/4/y4011e/y4011e0g.htm",
+      "snapshot": "data/sources/fao_wheat_rusts.txt",
+      "status": "verified_hash",
+      "actual_sha256": "c1399f05992e0bd992fb53c392dc85864bfcf3d85880c8dcb59101af5f240cfe"
+    },
+    {
+      "id": "bari-wheat",
+      "url": "https://barichakwal.punjab.gov.pk/system/files/Wheat%20Production%20Technology_0.pdf",
+      "snapshot": null,
+      "status": "no_local_snapshot"
+    },
+    {
+      "id": "philrice-blight",
+      "url": "https://dbmp.philrice.gov.ph/CPD/BLB/BLB.html",
+      "snapshot": null,
+      "status": "no_local_snapshot"
+    },
+    {
+      "id": "ucdavis-blast",
+      "url": "https://agronomy-rice.ucdavis.edu/sites/g/files/dgvnsk11966/files/inline-files/363938.pdf",
+      "snapshot": null,
+      "status": "no_local_snapshot"
+    },
+    {
+      "id": "punjab-rice",
+      "url": "https://agripunjab.punjab.gov.pk/index.php/node/11314",
+      "snapshot": null,
+      "status": "no_local_snapshot"
+    }
+  ],
+  "note": "A matching hash proves local snapshot integrity, not agronomic truth or currentness. Sources without snapshots retain their explicit access limitations."
+}

@@ -1,0 +1,103 @@
+variety,crop,relation,prediction,score,relative_plausibility,rank,status
+C 206,Sunflower,varietyListedInRegion,Punjab,-1.2728,0.286,1,PREDICTED - not a verified fact
+C 206,Sunflower,varietyListedInRegion,Khyber Pakhtunkhwa,-1.4133,0.248,2,PREDICTED - not a verified fact
+Pars 70,Potato,varietyListedInRegion,Punjab,-1.1602,0.319,1,PREDICTED - not a verified fact
+Pars 70,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5807,0.209,2,PREDICTED - not a verified fact
+Cerata,Potato,varietyListedInRegion,Punjab,-1.234,0.291,1,PREDICTED - not a verified fact
+Cerata,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5149,0.22,2,PREDICTED - not a verified fact
+Al Seemi H 115,Cotton,varietyListedInRegion,Punjab,-0.9613,0.337,1,PREDICTED - not a verified fact
+Al Seemi H 115,Cotton,varietyListedInRegion,Sindh,-1.2715,0.247,2,PREDICTED - not a verified fact
+Faisalabad white,Potato,varietyListedInRegion,Punjab,-1.1013,0.337,1,PREDICTED - not a verified fact
+Faisalabad white,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6721,0.191,2,PREDICTED - not a verified fact
+Multa,Potato,varietyListedInRegion,Punjab,-1.0765,0.337,1,PREDICTED - not a verified fact
+Multa,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6568,0.189,2,PREDICTED - not a verified fact
+Roko,Potato,varietyListedInRegion,Punjab,-1.222,0.299,1,PREDICTED - not a verified fact
+Roko,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5496,0.216,2,PREDICTED - not a verified fact
+Sudum 99 (Hybrid),Sorghum,varietyListedInRegion,Punjab,-1.0855,0.337,1,PREDICTED - not a verified fact
+Sudum 99 (Hybrid),Sorghum,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5888,0.203,2,PREDICTED - not a verified fact
+Asterix,Potato,varietyListedInRegion,Punjab,-1.2054,0.302,1,PREDICTED - not a verified fact
+Asterix,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5416,0.216,2,PREDICTED - not a verified fact
+Desiree,Potato,varietyListedInRegion,Punjab,-1.0967,0.337,1,PREDICTED - not a verified fact
+Desiree,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.67,0.19,2,PREDICTED - not a verified fact
+GS-1,Cotton,varietyListedInRegion,Punjab,-1.0091,0.323,1,PREDICTED - not a verified fact
+GS-1,Cotton,varietyListedInRegion,Sindh,-1.3122,0.238,2,PREDICTED - not a verified fact
+PRI-Red (FD-70-1),Potato,varietyListedInRegion,Punjab,-1.098,0.333,1,PREDICTED - not a verified fact
+PRI-Red (FD-70-1),Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6309,0.195,2,PREDICTED - not a verified fact
+Zina Red,Potato,varietyListedInRegion,Punjab,-1.2045,0.302,1,PREDICTED - not a verified fact
+Zina Red,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5431,0.215,2,PREDICTED - not a verified fact
+Ravi,Potato,varietyListedInRegion,Punjab,-1.2161,0.3,1,PREDICTED - not a verified fact
+Ravi,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5288,0.22,2,PREDICTED - not a verified fact
+Bartina,Potato,varietyListedInRegion,Punjab,-1.2269,0.293,1,PREDICTED - not a verified fact
+Bartina,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5049,0.222,2,PREDICTED - not a verified fact
+Patrones,Potato,varietyListedInRegion,Punjab,-1.1214,0.328,1,PREDICTED - not a verified fact
+Patrones,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6442,0.194,2,PREDICTED - not a verified fact
+NK 265,Sunflower,varietyListedInRegion,Punjab,-1.2635,0.285,1,PREDICTED - not a verified fact
+NK 265,Sunflower,varietyListedInRegion,Khyber Pakhtunkhwa,-1.4037,0.248,2,PREDICTED - not a verified fact
+KANZO-181,Cotton,varietyListedInRegion,Punjab,-1.0208,0.319,1,PREDICTED - not a verified fact
+KANZO-181,Cotton,varietyListedInRegion,Sindh,-1.3132,0.238,2,PREDICTED - not a verified fact
+Sahiwal White,Potato,varietyListedInRegion,Punjab,-1.2391,0.292,1,PREDICTED - not a verified fact
+Sahiwal White,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5076,0.223,2,PREDICTED - not a verified fact
+Satluj (FD 76-59),Potato,varietyListedInRegion,Punjab,-1.2385,0.293,1,PREDICTED - not a verified fact
+Satluj (FD 76-59),Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5268,0.22,2,PREDICTED - not a verified fact
+SSG 988,Sorghum-sudan hybrid,varietyListedInRegion,Punjab,-1.064,0.372,1,PREDICTED - not a verified fact
+SSG 988,Sorghum-sudan hybrid,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6227,0.213,2,PREDICTED - not a verified fact
+Laale Faisal,Potato,varietyListedInRegion,Punjab,-1.2252,0.296,1,PREDICTED - not a verified fact
+Laale Faisal,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5148,0.221,2,PREDICTED - not a verified fact
+Sahiwal Red,Potato,varietyListedInRegion,Punjab,-1.1953,0.308,1,PREDICTED - not a verified fact
+Sahiwal Red,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5556,0.215,2,PREDICTED - not a verified fact
+Sialkot-Red,Potato,varietyListedInRegion,Punjab,-1.1677,0.313,1,PREDICTED - not a verified fact
+Sialkot-Red,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5661,0.21,2,PREDICTED - not a verified fact
+Sitara-009,Cotton,varietyListedInRegion,Punjab,-0.9538,0.335,1,PREDICTED - not a verified fact
+Sitara-009,Cotton,varietyListedInRegion,Sindh,-1.2886,0.24,2,PREDICTED - not a verified fact
+Ijaz-22,Potato,varietyListedInRegion,Punjab,-1.1995,0.301,1,PREDICTED - not a verified fact
+Ijaz-22,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5454,0.213,2,PREDICTED - not a verified fact
+SAYBAN-201,Cotton,varietyListedInRegion,Punjab,-1.0006,0.319,1,PREDICTED - not a verified fact
+SAYBAN-201,Cotton,varietyListedInRegion,Sindh,-1.2975,0.237,2,PREDICTED - not a verified fact
+SF 187,Sunflower,varietyListedInRegion,Punjab,-1.2697,0.285,1,PREDICTED - not a verified fact
+SF 187,Sunflower,varietyListedInRegion,Khyber Pakhtunkhwa,-1.3984,0.25,2,PREDICTED - not a verified fact
+Sadaf,Potato,varietyListedInRegion,Punjab,-1.0471,0.343,1,PREDICTED - not a verified fact
+Sadaf,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6161,0.194,2,PREDICTED - not a verified fact
+P 6480,Sunflower,varietyListedInRegion,Punjab,-1.2807,0.273,1,PREDICTED - not a verified fact
+P 6480,Sunflower,varietyListedInRegion,Khyber Pakhtunkhwa,-1.3784,0.248,2,PREDICTED - not a verified fact
+Ruby,Potato,varietyListedInRegion,Punjab,-1.0371,0.349,1,PREDICTED - not a verified fact
+Ruby,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6283,0.193,2,PREDICTED - not a verified fact
+Cardinal,Potato,varietyListedInRegion,Punjab,-1.0784,0.337,1,PREDICTED - not a verified fact
+Cardinal,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6403,0.192,2,PREDICTED - not a verified fact
+Weal AG- Shahkar,Cotton,varietyListedInRegion,Punjab,-1.0402,0.308,1,PREDICTED - not a verified fact
+Weal AG- Shahkar,Cotton,varietyListedInRegion,Sindh,-1.2665,0.246,2,PREDICTED - not a verified fact
+SF 100,Sunflower,varietyListedInRegion,Punjab,-1.2375,0.293,1,PREDICTED - not a verified fact
+SF 100,Sunflower,varietyListedInRegion,Khyber Pakhtunkhwa,-1.4313,0.242,2,PREDICTED - not a verified fact
+Sitara-11M,Cotton,varietyListedInRegion,Punjab,-0.9879,0.332,1,PREDICTED - not a verified fact
+Sitara-11M,Cotton,varietyListedInRegion,Sindh,-1.3118,0.24,2,PREDICTED - not a verified fact
+SH 5,Potato,varietyListedInRegion,Punjab,-1.0814,0.337,1,PREDICTED - not a verified fact
+SH 5,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6617,0.189,2,PREDICTED - not a verified fact
+Sitara-008,Cotton,varietyListedInRegion,Punjab,-0.9767,0.333,1,PREDICTED - not a verified fact
+Sitara-008,Cotton,varietyListedInRegion,Sindh,-1.3285,0.234,2,PREDICTED - not a verified fact
+Sialkot sufaid,Potato,varietyListedInRegion,Punjab,-1.0845,0.336,1,PREDICTED - not a verified fact
+Sialkot sufaid,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6494,0.191,2,PREDICTED - not a verified fact
+Diamant,Potato,varietyListedInRegion,Punjab,-1.0744,0.336,1,PREDICTED - not a verified fact
+Diamant,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.644,0.19,2,PREDICTED - not a verified fact
+Cosmo,Potato,varietyListedInRegion,Punjab,-1.2511,0.3,1,PREDICTED - not a verified fact
+Cosmo,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5521,0.222,2,PREDICTED - not a verified fact
+Punjab (FD-81-1),Potato,varietyListedInRegion,Punjab,-1.2376,0.292,1,PREDICTED - not a verified fact
+Punjab (FD-81-1),Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5369,0.217,2,PREDICTED - not a verified fact
+Ajax,Potato,varietyListedInRegion,Punjab,-1.0814,0.337,1,PREDICTED - not a verified fact
+Ajax,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6454,0.192,2,PREDICTED - not a verified fact
+Laddy Rosetta,Potato,varietyListedInRegion,Punjab,-1.225,0.296,1,PREDICTED - not a verified fact
+Laddy Rosetta,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5124,0.222,2,PREDICTED - not a verified fact
+Kashmir (FD-73-44),Potato,varietyListedInRegion,Punjab,-1.2211,0.296,1,PREDICTED - not a verified fact
+Kashmir (FD-73-44),Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5495,0.213,2,PREDICTED - not a verified fact
+VR-808,Potato,varietyListedInRegion,Punjab,-1.2203,0.297,1,PREDICTED - not a verified fact
+VR-808,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5309,0.218,2,PREDICTED - not a verified fact
+Al Seemi H 160,Cotton,varietyListedInRegion,Punjab,-0.9474,0.341,1,PREDICTED - not a verified fact
+Al Seemi H 160,Cotton,varietyListedInRegion,Sindh,-1.2721,0.247,2,PREDICTED - not a verified fact
+Sante,Potato,varietyListedInRegion,Punjab,-1.2283,0.295,1,PREDICTED - not a verified fact
+Sante,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5133,0.222,2,PREDICTED - not a verified fact
+Al Seemi H 151,Cotton,varietyListedInRegion,Punjab,-0.9573,0.339,1,PREDICTED - not a verified fact
+Al Seemi H 151,Cotton,varietyListedInRegion,Sindh,-1.2779,0.246,2,PREDICTED - not a verified fact
+Sarpomaira Kaghan,Potato,varietyListedInRegion,Punjab,-1.1824,0.307,1,PREDICTED - not a verified fact
+Sarpomaira Kaghan,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.5621,0.21,2,PREDICTED - not a verified fact
+Faisalabad red,Potato,varietyListedInRegion,Punjab,-1.0802,0.339,1,PREDICTED - not a verified fact
+Faisalabad red,Potato,varietyListedInRegion,Khyber Pakhtunkhwa,-1.6612,0.19,2,PREDICTED - not a verified fact
+Tarzan-2,Cotton,varietyListedInRegion,Punjab,-1.0318,0.298,1,PREDICTED - not a verified fact
+Tarzan-2,Cotton,varietyListedInRegion,Sindh,-1.0586,0.29,2,PREDICTED - not a verified fact

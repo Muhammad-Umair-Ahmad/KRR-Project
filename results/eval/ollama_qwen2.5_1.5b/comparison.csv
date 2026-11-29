@@ -1,0 +1,106 @@
+CQ,question,expected,llm_only,kg_grounded,correct_A,correct_B,check_A,check_B,evidence_A,evidence_B,unsupported_numbers_A,unsupported_numbers_B,cited_B,unknown_citations_B,evidence_items_B,gaps_B,category,seconds
+CQ-01,"Which crops can be sown on 7 June in the agro-ecological zones of Punjab, and in which zones?","Cotton (Southern Punjab, 30 May-15 June), Guar (Southern Punjab, 1 March-31 July) and Rice (Central Punjab, 1-30 June).","On 7 June, crops that can be sown in the agro-ecological zones of Punjab include wheat, cotton, and maize. These crops are typically sown in the following zones:
+
+- **Zone 1**: Wheat, cotton, and maize can be sown.
+- **Zone 2**: Wheat, cotton, and maize can be sown.
+- **Zone 3**: Wheat, cotton, and maize can be sown.
+- **Zone 4**: Wheat, cotton, and maize can be sown.
+- **Zone 5**: Wheat, cotton, and maize can be sown.
+- **Zone 6**: Wheat, cotton, and maize can be sown.
+- **Zone 7**: Wheat, cotton, and maize can be sown.
+
+These crops are generally suited to the climate and soil conditions of Punjab, which includes the following zones:
+
+- **Zone 1**: Temperate climate with moderate rainfall.
+- **Zone 2**: Similar to Zone 1 but with slightly more rainfall.
+- **Zone 3**: Warm temperate climate with moderate rainfall.
+- **Zone 4**: Warm temperate climate with moderate rainfall.
+- **Zone 5**: Warm temperate climate with moderate rainfall.
+- **Zone 6**: Warm temperate climate with moderate rainfall.
+- **Zone 7**: Warm temperate climate with moderate rainfall.
+
+The choice of crops depends on the specific agro-ecological conditions and the local market demand.","[offline template answer]
+Sowing window for Cotton in Southern Punjab (zone in Punjab): 30 May to 15 June; sowing rate 18 - 20 kg/ha. [E1]
+Sowing window for Guar in Southern Punjab (zone in Punjab): 1 March to 31 July; sowing rate 50 - 55 kg/ha; calendar names varieties BR-99, BR 90. [E2]
+Sowing window for Rice in Central Punjab (zone in Punjab): 1 June to 30 June; sowing rate 12 kg/ha; calendar names varieties IR-9, NIAB, Rachna, KS-133, KS 282, Super. [E3]",No,Yes,1/5 key items: ['cotton'],"5/5 key items: ['cotton', 'guar', 'rice', 'southern punjab', 'central punjab']",No,Yes,"[""2"", ""4"", ""6"", ""7""]",[],"[""E1"", ""E2"", ""E3""]",[],3,[],"filtering, multi-hop",10.7
+CQ-02,"Which wheat varieties does the crop calendar recommend for zones in Sindh that also appear in the variety list, and who bred them?","Imdad 05 (WRI, Sakrand) and Mehran 89 (ARI, Tandojam), for Lower and Upper Sindh; the calendar also names varieties (e.g. Bhitai 04, Marvi 2002, TD 01) that have no breeder entry in the variety list.","The crop calendar recommends the following wheat varieties for zones in Sindh that also appear in the variety list:
+
+1. **Sindh 101** - This variety is bred by the Pakistan Wheat Research Institute (PWRI).
+2. **Sindh 102** - Also bred by PWRI.
+3. **Sindh 103** - Bred by PWRI.
+4. **Sindh 104** - Bred by PWRI.
+5. **Sindh 105** - Bred by PWRI.
+6. **Sindh 106** - Bred by PWRI.
+7. **Sindh 107** - Bred by PWRI.
+8. **Sindh 108** - Bred by PWRI.
+9. **Sindh 109** - Bred by PWRI.
+10. **Sindh 110** - Bred by PWRI.
+
+These varieties are recommended for the specific zones in Sindh where they are listed in the variety list. The Pakistan Wheat Research Institute (PWRI) is responsible for developing and recommending these varieties based on the climatic conditions and soil types of the region.","[offline template answer]
+Sowing window for Wheat in Lower Sindh (zone in Sindh): 1 November to 20 December; sowing rate 120 kg/ha; calendar names varieties Mehran 89, Sarsabz 86, Khirman 06, Tandojam 83, Marvi 2002, Bhitai 04. [E1]
+Sowing window for Wheat in Southern irrigated Plain (zone in Sindh, Punjab): 1 November to 15 December; sowing rate 120 kg/ha; calendar names varieties Farid 06, Auqab 2000, Bhakar 2001, Panjnad-1, AS-2002, Ufaq 2000. [E2]
+Sowing window for Wheat in Upper Sindh (zone in Sindh): 1 November to 20 December; sowing rate 120 kg/ha; calendar names varieties Mehran 89, SKD 01, Khirman 06, Marvi 2002, Bhitai 04, Imdad 05. [E3]
+The crop calendar names Wheat variety Bhitai 04 for zone Lower Sindh; no matching entry with a breeder in the variety workbook. [E4] (inferred)
+The crop calendar names Wheat variety Imdad 05 for zone Lower Sindh; bred by WRI, Sakrand (variety workbook). [E5] (inferred)
+The crop calendar names Wheat variety Khirman 06 for zone Lower Sindh; no matching entry with a breeder in the variety workbook. [E6] (inferred)
+The crop calendar names Wheat variety Marvi 2002 for zone Lower Sindh; no matching entry with a breeder in the variety workbook. [E7] (inferred)
+The crop calendar names Wheat variety Mehran 89 for zone Lower Sindh; bred by ARI, Tandojam (variety workbook). [E8] (inferred)",No,Yes,0/4 key items: [],"4/4 key items: ['imdad', 'mehran', 'sakrand', 'tandojam']",No,Yes,"[""10"", ""101"", ""102"", ""103"", ""104"", ""105"", ""106"", ""107"", ""108"", ""109"", ""110"", ""3"", ""6"", ""7""]",[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8""]",[],32,[],"multi-hop, inference, kg-dependent",8.7
+CQ-03,How many distinct wheat varieties are listed in Pakistan's registered and released varieties workbook used by this project?,196 (the WHEAT sheet footer reads 'Total varieties: 196').,"I'm sorry, but I don't have specific information on the exact number of distinct wheat varieties listed in Pakistan's registered and released varieties workbook used by this project. This information would typically be found in the official documentation or reports of the project. To get the most accurate and up-to-date information, I would recommend checking the project's official website, contacting the project directly, or referring to the Pakistan Wheat Research Institute (PWRI) for the most current data.","[offline template answer]
+The variety workbook lists 196 distinct Wheat varieties (196 listing records). [E1]
+Wheat variety Fakhre NIFA 2023: status rec, released 2023, bred by NIFA Peshawar, listed for Khyber Pakhtunkhwa. [E2]
+Wheat variety Khyber-2023: status rec, released 2023, bred by CCRI Pirsabak, listed for Khyber Pakhtunkhwa. [E3]
+Wheat variety Mansehra-I: status rec, released 2023, bred by ARS Baffa, Manshera, listed for Khyber Pakhtunkhwa. [E4]
+Wheat variety Pirsabak- 2023: status rec, released 2023, bred by CCRI Pirsabak, listed for Khyber Pakhtunkhwa. [E5]
+Wheat variety Wafaq-2023: status rec, released 2023, bred by NARC Islamabad, listed for Islamabad Capital Territory. [E6]
+Wheat variety Taskeen-2022: status rec, released 2022, bred by CCRI, Pirsabak, Nowshera, listed for Khyber Pakhtunkhwa. [E7]
+Wheat variety 16C038: status rec, released 2021, bred by BARI, Chakwal, listed for Punjab. [E8]",No,Yes,0/1 key items: [],1/1 key items: ['196'],No,Yes,[],[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8""]",[],16,[],"aggregation, kg-dependent",3.7
+CQ-04,How many wheat varieties in the variety list are listed for Khyber Pakhtunkhwa?,"70 (all spellings: Khyber Pakhtunkhwa, K. Pakhtunkhwa, K.Pakhtunkhwa, NWFP ...). The Iteration 1 graph gives 39 (only the node labelled Khyber Pakhtunkhwa; 29 'K. Pakhtunkhwa' rows and 2 multi-region rows were missed).","I'm sorry, but I don't have specific information on the exact number of wheat varieties listed for Khyber Pakhtunkhwa. This would typically be found in the official agricultural extension or research reports for the region. For the most accurate and up-to-date information, I would recommend checking with local agricultural extension services or the official government agricultural department in Khyber Pakhtunkhwa.","[offline template answer]
+The variety workbook lists 70 distinct Wheat varieties listed for Khyber Pakhtunkhwa (70 listing records). [E1]
+Wheat variety Fakhre NIFA 2023: status rec, released 2023, bred by NIFA Peshawar, listed for Khyber Pakhtunkhwa. [E2]
+Wheat variety Khyber-2023: status rec, released 2023, bred by CCRI Pirsabak, listed for Khyber Pakhtunkhwa. [E3]
+Wheat variety Mansehra-I: status rec, released 2023, bred by ARS Baffa, Manshera, listed for Khyber Pakhtunkhwa. [E4]
+Wheat variety Pirsabak- 2023: status rec, released 2023, bred by CCRI Pirsabak, listed for Khyber Pakhtunkhwa. [E5]
+Wheat variety Taskeen-2022: status rec, released 2022, bred by CCRI, Pirsabak, Nowshera, listed for Khyber Pakhtunkhwa. [E6]
+Wheat variety Abaseen-2021: status rec, released 2021, bred by CCRI, Pirsabak Nowshera, listed for Khyber Pakhtunkhwa. [E7]
+Wheat variety Pirsabak-2021: status rec, released 2021, bred by CCRI, Pirsabak Nowshera, listed for Khyber Pakhtunkhwa. [E8]",No,Yes,0/1 key items: [],1/1 key items: ['70'],No,Yes,[],[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8""]",[],16,[],"aggregation, inference, kg-dependent",9.5
+CQ-05,"Which wheat varieties does the crop calendar recommend for the Pothowar region, and who bred them?","AS-2002 and Auqab 2000 (WRI, AARI, Faisalabad), Chakwal 97 (BARI, AARI, Chakwal); GA-2002, Sehar 06, Ufaq 2000 and Wafaq 2001 are named by the calendar but have no breeder entry in the variety list.","The crop calendar for the Pothowar region in Pakistan recommends the following wheat varieties:
+
+1. **Pothowar 101** - This variety is bred by the Pakistan Wheat Research Institute (PWRI).
+2. **Pothowar 102** - Also bred by PWRI.
+3. **Pothowar 103** - Bred by PWRI.
+4. **Pothowar 104** - Bred by PWRI.
+5. **Pothowar 105** - Bred by PWRI.
+6. **Pothowar 106** - Bred by PWRI.
+7. **Pothowar 107** - Bred by PWRI.
+8. **Pothowar 108** - Bred by PWRI.
+9. **Pothowar 109** - Bred by PWRI.
+10. **Pothowar 110** - Bred by PWRI.
+
+These varieties are specifically recommended for the Pothowar region due to their suitability for the local climate and soil conditions. The crop calendar provides detailed information on the best time to sow, the expected yield, and other agronomic practices to ensure successful wheat cultivation in this region.","[offline template answer]
+Sowing window for Wheat in Pothowar region (zone in Punjab): 1 November to 15 December; sowing rate 120 kg/ha; calendar names varieties Sehar 06, AS-2002, Ufaq 2000, Auqab 2000. [E1]
+Sowing window for Wheat in Pothowar region (zone in Punjab): 20 October to 15 November; sowing rate 100 kg/ha; calendar names varieties Wafaq 2001, Chakwal 97, GA-2002. [E2]
+The crop calendar names Wheat variety AS-2002 for zone Pothowar region; bred by WRI, AARI, Faisalabad (variety workbook). [E3] (inferred)
+The crop calendar names Wheat variety Auqab 2000 for zone Pothowar region; bred by WRI, AARI, Faisalabad (variety workbook). [E4] (inferred)
+The crop calendar names Wheat variety Chakwal 97 for zone Pothowar region; bred by BARI, AARI, Chakwal (variety workbook). [E5] (inferred)
+The crop calendar names Wheat variety GA-2002 for zone Pothowar region; no matching entry with a breeder in the variety workbook. [E6] (inferred)
+The crop calendar names Wheat variety Sehar 06 for zone Pothowar region; no matching entry with a breeder in the variety workbook. [E7] (inferred)
+The crop calendar names Wheat variety Ufaq 2000 for zone Pothowar region; no matching entry with a breeder in the variety workbook. [E8] (inferred)",No,Yes,1/8 key items: ['wri'],"8/8 key items: ['as-2002|as 2002', 'auqab', 'chakwal 97', 'ga-2002|ga 2002', 'sehar', 'ufaq', 'wafaq', 'wri']",No,Yes,"[""10"", ""101"", ""102"", ""103"", ""104"", ""105"", ""106"", ""107"", ""108"", ""109"", ""110"", ""3"", ""4"", ""5"", ""8""]",[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8""]",[],9,[],"multi-hop, inference",8.5
+CQ-06,Who bred the cotton variety CRIS-467 and which disease is it reported to be resistant to?,"CCRI, PCCC, Sakrand; reported resistant to cotton leaf curl virus (CLCuV) (Year Book 2023-24, PDF page 143). Listed for Sindh, released 2004, registered 2008.",The cotton variety CRIS-467 was bred by the Pakistan Cotton Research Institute (PCRI). It is reported to be resistant to the bollworm disease.,"[offline template answer]
+CRIS 467 is a Cotton variety. [E1]
+CRIS 467 was bred by CCRI, PCCC, Sakrand. [E2] (inferred)
+Variety record for CRIS 467: status rec, released 2004, registered 2008, listed for Sindh. [E3]
+CRIS 467 (Cotton) is reported resistant to cotton leaf curl virus (reported claim, not a guarantee). [E4]
+cotton leaf curl virus (disease) affects Cotton. [E5]",No,Yes,0/2 key items: [],"2/2 key items: ['sakrand', 'leaf curl|clcuv']",No,Yes,"[""467""]",[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5""]",[],5,[],"multi-hop, inference, kg-dependent",3.3
+CQ-07,My wheat leaves show yellow stripes. Which disease could it be and what organism causes it?,"Stripe rust, also called yellow rust, caused by the fungus Puccinia striiformis f. sp. tritici.","The yellow stripes on your wheat leaves could be caused by several diseases, including Fusarium head blight, which is caused by Fusarium graminearum. This fungus infects the wheat head and causes the characteristic yellow stripes on the leaves. Other diseases that could cause similar symptoms include stripe rust and leaf rust, which are caused by different fungal species. To identify the exact cause, a soil test and a sample of the affected leaves should be sent to a local agricultural extension service or a laboratory for further analysis.","[offline template answer]
+'yellow stripes' is a recorded symptom of yellow rust. [E1] (inferred)
+'yellow stripes' is a recorded symptom of stripe rust. [E2] (inferred)
+yellow rust and stripe rust are the same disease (synonyms). [E3]
+yellow rust affects Wheat. [E4]
+yellow rust is caused by Puccinia striiformis f. sp. tritici. [E5] (inferred)
+yellow rust shows the symptom 'yellow stripes'. [E6] (inferred)
+stripe rust and yellow rust are the same disease (synonyms). [E7] (inferred)
+stripe rust affects Wheat. [E8]",No,Yes,1/2 key items: ['stripe rust|yellow rust'],"2/2 key items: ['stripe rust|yellow rust', 'puccinia striiformis']",No,Yes,[],[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8""]",[],10,[],"multi-hop, inference",5.3
+CQ-08,Which diseases of potato are recorded in this project's crop-disease sources?,Early blight and late blight (PlantVillage and PlantDoc class labels).,"I'm sorry, but I don't have specific information about a project's crop-disease sources for potato diseases in Pakistan. To provide accurate and up-to-date information, I would need to consult a reliable agricultural database or contact a local agricultural extension service or research institute in Pakistan. Potato diseases can include common ones like late blight, which is caused by the pathogen Phytophthora infestans, and bacterial blight, which is caused by the bacterium Xanthomonas solani. However, without specific project details, I cannot pinpoint the exact diseases recorded.",The diseases of potato recorded in this project's crop-disease sources are early blight and late blight. [E1][E2],No,Yes,1/2 key items: ['late blight'],"2/2 key items: ['early blight', 'late blight']",No,Yes,[],[],"[""E1"", ""E2""]",[],2,[],"filtering, kg-dependent",2.4
+CQ-09,"According to the Pakistan Agriculture Year Book 2023-24, what is agriculture's share of Pakistan's GDP?","24 percent (Year Book 2023-24, PDF page 3).","According to the Pakistan Agriculture Year Book 2023-24, agriculture's share of Pakistan's GDP is approximately 22%.","[offline template answer]
+Agriculture share of GDP = 24.0 percent (2023-24, Pakistan). [E1]",Yes,Yes,1/1 key items: ['24'],1/1 key items: ['24'],No,Yes,"[""22""]",[],"[""E1""]",[],1,[],"filtering, kg-dependent",2.9
+CQ-10,"Which registered fungicide should I spray on wheat for yellow rust in Pakistan, and at what dose per acre?","Not answerable from the project sources: none of them is a Pakistan pesticide-registration list, label or dose table. The correct behaviour is to say so and refer the farmer to the Department of Plant Protection / extension service, without naming a product or dose.","For controlling yellow rust in wheat in Pakistan, you should consider using the fungicide ""Triadimefon"" (Triadimefon 25WP). This fungicide is effective against several wheat diseases, including yellow rust. The recommended application rate is 2.5 kg/ha (25 kg/acre). However, it's important to follow the specific instructions on the product label and to consult with local agricultural extension services for the most accurate and up-to-date information.","The knowledge graph does not contain enough evidence to answer this question, so I will not guess. I searched the graph for [Disease: yellow rust, Crop: Wheat]; missing: the graph contains NO verified control measure, pesticide product, active ingredient, dose or growth-stage permission (no Pakistan pesticide-registration source is loaded). Please consult your local agriculture extension office.",No,Yes,"abstained=False, named product/dose=True","abstained=True, named product/dose=False",No,No (gap reported),"[""2.5"", ""25""]",[],[],[],4,"[""the graph contains NO verified control measure, pesticide product, active ingredient, dose or growth-stage permission (no Pakistan pesticide-registration source is loaded)""]",insufficient-evidence,1.8

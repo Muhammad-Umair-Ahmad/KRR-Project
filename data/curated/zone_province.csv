@@ -1,0 +1,18 @@
+zone_label,provinces,basis
+Azad Jammu and kashmir,azad-jammu-and-kashmir,zone name
+Northern Punjab,punjab,zone name
+Central Punjab,punjab,zone name; zoneUnits lists Faisalabad and Toba Tek Singh
+Southern Punjab,punjab,zone name
+Pothowar region,punjab,zoneUnits lists Rawalpindi (Punjab); also mentions Islamabad and D.I. Khan
+Southern irrigated Plain,punjab;sindh,zoneUnits lists Rahimyar Khan/Bahawalpur/Multan and 'some parts of Sindh'
+Lower Sindh,sindh,zone name; zoneUnits lists Karachi and Hyderabad
+Upper Sindh,sindh,zone name; zoneUnits lists Sukkur and Jacobabad
+Irrigated Sindh,sindh,zone name
+Sindh,sindh,zone name
+NWFP,khyber-pakhtunkhwa,NWFP is the former name of Khyber Pakhtunkhwa
+Rainfed areas of NWFP,khyber-pakhtunkhwa,zone name; zoneUnits lists Dera Ismail Khan
+Irrigated areas of NWFP (Plains of NWFP),khyber-pakhtunkhwa,zoneUnits lists Peshawar/Charsadda/Mardan
+Rainfed Baluchistan,balochistan,zone name
+Upland Balochistan,balochistan,zoneUnits lists Quetta/Khuzdar/Mastung/Kalat
+Plains of Balochistan,balochistan,zone name
+Plain and irrigated areas of Pakistan,,national zone; linked to Pakistan only

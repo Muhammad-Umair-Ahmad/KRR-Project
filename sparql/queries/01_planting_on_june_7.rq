@@ -1,0 +1,13 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?cropName ?zoneName ?startMonth ?startDay ?endMonth ?endDay ?window
+WHERE {
+ ?window a kz:PlantingWindow ; kz:forCrop/rdfs:label ?cropName ; kz:inZone/rdfs:label ?zoneName ;
+  kz:startMonth ?startMonth ; kz:startDay ?startDay ; kz:endMonth ?endMonth ; kz:endDay ?endDay ;
+  kz:startOrdinal ?start ; kz:endOrdinal ?end ; kz:allYear ?allYear .
+ # June 7 is day 159 in reference leap year 2000. Inclusive recurring window.
+ FILTER(?allYear || (?start <= ?end && ?start <= 159 && ?end >= 159) ||
+        (?start > ?end && (159 >= ?start || 159 <= ?end)))
+} ORDER BY ?cropName ?zoneName ?window

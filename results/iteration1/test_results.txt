@@ -1,0 +1,102 @@
+test_archive_is_opt_in_and_evidence_is_rdf_backed (test_pipeline.AdvisorTests.test_archive_is_opt_in_and_evidence_is_rdf_backed) ... ok
+test_natural_language_planting_route (test_pipeline.AdvisorTests.test_natural_language_planting_route) ... /Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:173: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  IRIREF.setParseAction(lambda x: rdflib.URIRef(x[0]))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parserutils.py:129: PyparsingDeprecationWarning: 'setName' deprecated - use 'set_name'
+  self.setName(name)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parserutils.py:130: PyparsingDeprecationWarning: 'addParseAction' deprecated - use 'add_parse_action'
+  self.addParseAction(self.postParse2)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:212: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  PNAME_NS = Optional(Param("prefix", PN_PREFIX)) + Suppress(":").leaveWhitespace()
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:245: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  PNAME_LN = PNAME_NS + Param("localname", PN_LOCAL.leaveWhitespace())
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:252: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  BLANK_NODE_LABEL.setParseAction(lambda x: rdflib.BNode(x[0][2:]))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:273: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  INTEGER.setParseAction(lambda x: rdflib.Literal(x[0], datatype=rdflib.XSD.integer))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:281: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  DECIMAL.setParseAction(lambda x: rdflib.Literal(x[0], datatype=rdflib.XSD.decimal))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:286: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  DOUBLE.setParseAction(lambda x: rdflib.Literal(x[0], datatype=rdflib.XSD.double))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:290: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  INTEGER_POSITIVE = Suppress("+") + INTEGER.copy().leaveWhitespace()
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:291: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  INTEGER_POSITIVE.setParseAction(
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:296: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  DECIMAL_POSITIVE = Suppress("+") + DECIMAL.copy().leaveWhitespace()
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:299: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  DOUBLE_POSITIVE = Suppress("+") + DOUBLE.copy().leaveWhitespace()
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:302: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  INTEGER_NEGATIVE = Suppress("-") + INTEGER.copy().leaveWhitespace()
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:303: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  INTEGER_NEGATIVE.setParseAction(lambda x: neg(x[0]))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:306: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  DECIMAL_NEGATIVE = Suppress("-") + DECIMAL.copy().leaveWhitespace()
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:307: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  DECIMAL_NEGATIVE.setParseAction(lambda x: neg(x[0]))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:310: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  DOUBLE_NEGATIVE = Suppress("-") + DOUBLE.copy().leaveWhitespace()
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:311: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  DOUBLE_NEGATIVE.setParseAction(lambda x: neg(x[0]))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:321: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  STRING_LITERAL_LONG1.setParseAction(
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:329: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  STRING_LITERAL_LONG2.setParseAction(
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:338: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  STRING_LITERAL1.setParseAction(
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:347: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  STRING_LITERAL2.setParseAction(
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:353: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  NIL.setParseAction(lambda x: rdflib.RDF.nil)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:360: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  ANON.setParseAction(lambda x: rdflib.BNode())
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:364: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  A.setParseAction(lambda x: rdflib.RDF.type)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parserutils.py:239: PyparsingDeprecationWarning: 'setName' deprecated - use 'set_name'
+  self.setName(name)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:380: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  Var.setParseAction(lambda x: rdflib.term.Variable(x[0]))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:397: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  Param("lang", LANGTAG.leaveWhitespace())
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:398: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  | Literal("^^").leaveWhitespace() + Param("datatype", iri).leaveWhitespace()
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:417: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  BooleanLiteral = Keyword("true").setParseAction(lambda: rdflib.Literal(True)) | Keyword(
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:419: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  ).setParseAction(lambda: rdflib.Literal(False))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:505: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  Param("part", PathPrimary) + Optional(Param("mod", PathMod.leaveWhitespace())),
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:545: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  Collection.setParseAction(expandCollection)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:549: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  CollectionPath.setParseAction(expandCollection)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:576: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  BlankNodePropertyList.setParseAction(expandBNodeTriples)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:582: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  BlankNodePropertyListPath.setParseAction(expandBNodeTriples)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:592: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  TriplesSameSubject.setParseAction(expandTriples)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:632: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  TriplesSameSubjectPath.setParseAction(expandTriples)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:657: PyparsingDeprecationWarning: 'delimitedList' deprecated - use 'DelimitedList'
+  ExpressionList = NIL | Group(Suppress("(") + delimitedList(Expression) + Suppress(")"))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:1018: PyparsingDeprecationWarning: 'delimitedList' deprecated - use 'DelimitedList'
+  + delimitedList(ParamList("expr", Expression))
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/rdflib/plugins/sparql/parser.py:1553: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return Query.parseString(q, parseAll=True)
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/.venv/lib/python3.12/site-packages/pyparsing/util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+ok
+test_no_unsupported_chemical_advice (test_pipeline.AdvisorTests.test_no_unsupported_chemical_advice) ... ok
+test_planting_parameter_binding_and_missing_zone (test_pipeline.AdvisorTests.test_planting_parameter_binding_and_missing_zone) ... ok
+test_do_not_overmerge_distinct_crop_types (test_pipeline.CalendarTests.test_do_not_overmerge_distinct_crop_types) ... ok
+test_inclusive_dates_and_cross_year (test_pipeline.CalendarTests.test_inclusive_dates_and_cross_year) ... ok
+test_leap_day_all_year_and_invalid_dates (test_pipeline.CalendarTests.test_leap_day_all_year_and_invalid_dates) ... ok
+test_datatype_ranges_do_not_create_literal_subjects (test_pipeline.ReasoningTests.test_datatype_ranges_do_not_create_literal_subjects) ... ok
+test_inferred_fact_absence_and_rule_chaining (test_pipeline.ReasoningTests.test_inferred_fact_absence_and_rule_chaining) ... ok
+test_subproperty_and_domain_range (test_pipeline.ReasoningTests.test_subproperty_and_domain_range) ... ok
+test_transitive_location (test_pipeline.ReasoningTests.test_transitive_location) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.641s
+
+OK

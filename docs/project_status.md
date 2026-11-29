@@ -1,0 +1,84 @@
+# Current application coverage (v1.2, 29 November 2026)
+
+The repository now supports a connected, text-only farmer workflow with persistent context and explicit
+application rules. The decision scope is wheat, rice and cotton in Punjab and Sindh. The wider existing
+knowledge graph is preserved in the explorer, planner and original CQ experiment. The sibling directory
+remains an untouched backup; this checkout has no runtime dependency on it.
+
+| Pitch question | Implemented behavior | Evidence limits |
+|---|---|---|
+| What should I grow here and now? | Date/province/zone filtering, supported district aliases, source-backed crop candidates, exclusions and follow-ups | Calendar candidates; no soil/weather/profitability suitability ranking |
+| Which variety? | Regional and zone listings, breeders, historical years, scoped resistance/tolerance and maturity, missing-trait/conflict handling | Historical listings; current seed availability/registration and best-yield ranking not established; crop-level dates labelled when variety dates are absent |
+| What is wrong with my crop? | Crop-specific multi-symptom differential, growth-stage/plant-part follow-ups, positive symptom matching with basic English/Roman Urdu negation handling | Possible causes only; no confirmed diagnosis, calibrated probability or image processing; limited vocabulary |
+| What can I safely spray, and when? | Explicit context/provenance/current-label/registration eligibility gate and missing-evidence answer | Zero reviewed product authorizations loaded; no product or dose recommendation enabled |
+| What should I do next? | Scoped nonchemical management, irrigation/fertilizer principles, limited rotation facts, seed-rate conversion and maturity time origin | No farm-specific numerical fertilizer/water schedule or comprehensive rotation planner |
+
+## New knowledge and representation
+
+Forty paraphrased claims from seven primary sources retain crop/variety/problem, source edition and
+section/table locator, checked date, jurisdiction/scope and relevant irrigation/stage conditions.
+CCRI and Punjab claims remain historical reports. FAO/PhilRice/UC Davis biological associations and
+nonchemical principles retain general scope; foreign chemical approvals and varieties were excluded.
+Three text snapshots have checked hashes. Four sources retain URLs/locators without local snapshots;
+BARI's direct PDF certificate failure is recorded, with its indexed official text used for source checking.
+Source-checked is not independent agronomic validation or proof of currentness.
+
+The ontology adds n-ary AdvisoryClaim records, FarmContext, Recommendation, CriterionEvaluation,
+DecisionRule and TreatmentAuthorization. OWL/RDFS facts, inferred links, TransE predictions, user
+observations and contextual decisions remain separate. Missing information is unknown; applicable
+opposing/supporting claims are surfaced as conflicting. A missing trait never proves unsuitability.
+
+Sessions are stored locally in SQLite; the browser saves only an opaque ID. Reset removes that session
+and its history. The local demo has no authentication. Each decision exports RDF/Turtle with context,
+rules, criteria and cited records. LLM explanations cannot change criteria, eligibility or quantities;
+only exact source-matched sentences are displayed, otherwise cited evidence replaces generated wording.
+This conservative mechanism is not a general semantic-entailment checker.
+
+## Executed verification
+
+- Raw ingestion previously reproduced the original 308,064 triples exactly; six raw sources are retained.
+- Current full build: 311,877 explicit instance triples, 198,356 application structured/schema triples,
+  62,038 inferred triples, 49 classes, 54 object properties and 88 datatype properties.
+- SHACL conforms; HermiT reports consistency and no unsatisfiable classes; zero disjointness/functional
+  violations. Dates use OWL-compatible dateTime, with source-check day precision encoded at midnight.
+- All 27 SPARQL queries ran with inference off/on; TransE ran across three seeds with baselines.
+- 78 tests pass, including connected sessions, source-backed decisions, conflicts, maturity/conversion,
+  incomplete authorizations, negated symptoms, conservative model rendering and RDF export ownership.
+- Actual localhost HTTP journey and Streamlit AppTest passed; audit JSONs are in `results/audit/`.
+  Browser visual QA remains unavailable because the computer-use browser host is unavailable.
+- Thirty authored farmer-workflow fixtures match expected behavior; citation IDs, candidate evidence and
+  provenance-locator coverage are checked separately. These are regression fixtures, not a held-out or
+  representative estimate that most farmer questions can be answered. Independent agronomic review is
+  pending in `results/farmer_journeys/human_review.md`.
+- Two live Ollama 3B explanation samples completed; both used the conservative evidence fallback.
+  Raw outputs are retained in `results/audit/live_farm_explanations.json`. Original ten-CQ LLM comparison
+  results remain separate, with actual errors retained and human review pending.
+- GraphDB was unavailable earlier; its importer is supplied. Legacy server results remain historical.
+
+## Remaining work requiring additional evidence or team input
+
+Current Pakistan product registrations plus actual labels are required before enabling treatment advice.
+More current crop guides and variety trials are needed for district/soil/water-specific recommendations.
+Full Urdu language coverage, voice, live weather and market data remain future integrations.
+Independent farmer/agronomist testing is needed before claiming general coverage or field accuracy.
+Final report/screenshots, GraphDB demonstration, recording, final commit hash and contributor details
+remain deferred submission work; no usernames, recordings or contribution history were invented.
+
+The 25,410 Q&A archive rows remain unvalidated context. Their limited source provenance and known
+quality issues prevent automatically turning them into agricultural or chemical instructions. The
+GraphRAG PDF is a research paper, not its underlying disease corpus. No image dataset is used.
+
+
+## React frontend redesign
+
+The main website now uses React/TypeScript, Tailwind, Three.js/React Three Fiber and GSAP. Four native-scroll
+chapters lead from a warm botanical hero to the live assistant. A procedural leaf unfurls and its veins
+glow with scroll progress; the static/no-WebGL and reduced-motion fallbacks retain the same layout.
+Mobile uses a compact non-sticky banner, larger controls and initially collapsed farm details. The
+reference photo informs the soil/green/gold/cream palette and is not used as a page asset.
+
+The original research interface remains at `/explorer`. The frontend talks to the same session/context,
+question/history and RDF-export APIs; no sample answers are fabricated. Thirteen frontend regression
+tests and the 78 backend tests pass. Production TypeScript/Vite build and actual HTTP/asset/API checks
+pass. Visual browser inspection and Android FPS measurement remain unverified because the browser
+host is unavailable. See `web/frontend/README.md` for setup, component boundaries and performance limits.

@@ -1,0 +1,816 @@
+[
+  {
+    "question": "My wheat leaves show yellow stripes. Which disease could it be and what organism causes it?",
+    "answer": "Stripe rust and yellow rust are the same disease. [E3][E7]\nStripe rust affects Wheat. [E4][E8]\nStripe rust is caused by Puccinia striiformis f. sp. tritici. [E5][E9]\nStripe rust shows the symptom 'yellow stripes'. [E6][E10]",
+    "model": "ollama:qwen2.5-coder:3b",
+    "explicit": [
+      {
+        "id": "E4",
+        "statement": "stripe rust affects Wheat.",
+        "kind": "explicit",
+        "source": "FAO Bread Wheat chapter: The wheat rusts",
+        "locator": "Table 13.1 [external-reference-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/affectsCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E5",
+        "statement": "stripe rust is caused by Puccinia striiformis f. sp. tritici.",
+        "kind": "explicit",
+        "source": "FAO Bread Wheat chapter: The wheat rusts",
+        "locator": "Table 13.1 [external-reference-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/causedBy",
+            "https://w3id.org/kisan-zindabad/resource/pathogen/puccinia-striiformis-f-sp-tritici-4908cba453",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E6",
+        "statement": "stripe rust shows the symptom 'yellow stripes'.",
+        "kind": "explicit",
+        "source": "USDA-ARS Cereal Disease Laboratory: Wheat stripe rust",
+        "locator": "Symptoms [external-reference-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E7",
+        "statement": "yellow rust and stripe rust are the same disease (synonyms).",
+        "kind": "explicit",
+        "source": "USDA-ARS Cereal Disease Laboratory: Wheat stripe rust",
+        "locator": "COMMON NAME [external-reference-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E8",
+        "statement": "yellow rust affects Wheat.",
+        "kind": "explicit",
+        "source": "Pakistan Ministry of National Food Security and Research Year Book 2023-24",
+        "locator": "page 90 [source-text-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "https://w3id.org/kisan-zindabad/ontology/affectsCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+            "explicit",
+            ""
+          ]
+        ]
+      }
+    ],
+    "inferred": [
+      {
+        "id": "E1",
+        "statement": "'yellow stripes' is a recorded symptom of stripe rust.",
+        "kind": "inferred",
+        "source": "USDA-ARS Cereal Disease Laboratory: Wheat stripe rust",
+        "locator": "Symptoms [external-reference-curated]",
+        "rule": "owl-inverse (x p y and p owl:inverseOf q, therefore y q x)",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+            "https://w3id.org/kisan-zindabad/ontology/symptomOf",
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "inferred",
+            "owl-inverse"
+          ]
+        ]
+      },
+      {
+        "id": "E2",
+        "statement": "'yellow stripes' is a recorded symptom of yellow rust.",
+        "kind": "inferred",
+        "source": "USDA-ARS Cereal Disease Laboratory: Wheat stripe rust",
+        "locator": "Symptoms [external-reference-curated]",
+        "rule": "owl-sameas (a owl:sameAs b and x p a, therefore x p b (and symmetric sameAs))",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+            "inferred",
+            "owl-sameas"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+            "https://w3id.org/kisan-zindabad/ontology/symptomOf",
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "inferred",
+            "owl-sameas"
+          ]
+        ]
+      },
+      {
+        "id": "E3",
+        "statement": "stripe rust and yellow rust are the same disease (synonyms).",
+        "kind": "inferred",
+        "source": "USDA-ARS Cereal Disease Laboratory: Wheat stripe rust",
+        "locator": "COMMON NAME [external-reference-curated]",
+        "rule": "owl-sameas (a owl:sameAs b and x p a, therefore x p b (and symmetric sameAs))",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "inferred",
+            "owl-sameas"
+          ]
+        ]
+      },
+      {
+        "id": "E9",
+        "statement": "yellow rust is caused by Puccinia striiformis f. sp. tritici.",
+        "kind": "inferred",
+        "source": "FAO Bread Wheat chapter: The wheat rusts",
+        "locator": "Table 13.1 [external-reference-curated]",
+        "rule": "owl-sameas (a owl:sameAs b and x p a, therefore x p b (and symmetric sameAs))",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "https://w3id.org/kisan-zindabad/ontology/causedBy",
+            "https://w3id.org/kisan-zindabad/resource/pathogen/puccinia-striiformis-f-sp-tritici-4908cba453",
+            "inferred",
+            "owl-sameas"
+          ]
+        ]
+      },
+      {
+        "id": "E10",
+        "statement": "yellow rust shows the symptom 'yellow stripes'.",
+        "kind": "inferred",
+        "source": "USDA-ARS Cereal Disease Laboratory: Wheat stripe rust",
+        "locator": "Symptoms [external-reference-curated]",
+        "rule": "owl-sameas (a owl:sameAs b and x p a, therefore x p b (and symmetric sameAs))",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+            "inferred",
+            "owl-sameas"
+          ]
+        ]
+      }
+    ],
+    "reasoning_paths": [
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+          "https://w3id.org/kisan-zindabad/ontology/symptomOf",
+          "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9"
+        ],
+        "rule": "owl-inverse",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/ontology/symptomOf",
+            "http://www.w3.org/2002/07/owl#inverseOf",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom"
+          ]
+        ]
+      },
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+          "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+          "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a"
+        ],
+        "rule": "owl-sameas",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc"
+          ]
+        ]
+      },
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+          "https://w3id.org/kisan-zindabad/ontology/symptomOf",
+          "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc"
+        ],
+        "rule": "owl-sameas",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+            "https://w3id.org/kisan-zindabad/ontology/symptomOf",
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc"
+          ]
+        ]
+      },
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+          "http://www.w3.org/2002/07/owl#sameAs",
+          "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc"
+        ],
+        "rule": "owl-sameas",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9"
+          ]
+        ]
+      },
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+          "https://w3id.org/kisan-zindabad/ontology/causedBy",
+          "https://w3id.org/kisan-zindabad/resource/pathogen/puccinia-striiformis-f-sp-tritici-4908cba453"
+        ],
+        "rule": "owl-sameas",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/causedBy",
+            "https://w3id.org/kisan-zindabad/resource/pathogen/puccinia-striiformis-f-sp-tritici-4908cba453"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc"
+          ]
+        ]
+      },
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+          "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+          "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a"
+        ],
+        "rule": "owl-sameas",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc"
+          ]
+        ]
+      }
+    ],
+    "predicted": [],
+    "gaps": [],
+    "raw_llm_answer": "{\n  \"claims\": [\n    {\n      \"text\": \"Stripe rust and yellow rust are the same disease.\",\n      \"evidence_ids\": [\"E3\", \"E7\"]\n    },\n    {\n      \"text\": \"Stripe rust affects Wheat.\",\n      \"evidence_ids\": [\"E4\", \"E8\"]\n    },\n    {\n      \"text\": \"Stripe rust is caused by Puccinia striiformis f. sp. tritici.\",\n      \"evidence_ids\": [\"E5\", \"E9\"]\n    },\n    {\n      \"text\": \"Stripe rust shows the symptom 'yellow stripes'.\",\n      \"evidence_ids\": [\"E6\", \"E10\"]\n    }\n  ],\n  \"limitations\": []\n}",
+    "final_llm_answer": "Stripe rust and yellow rust are the same disease. [E3][E7]\nStripe rust affects Wheat. [E4][E8]\nStripe rust is caused by Puccinia striiformis f. sp. tritici. [E5][E9]\nStripe rust shows the symptom 'yellow stripes'. [E6][E10]",
+    "generation_note": "",
+    "coverage": "complete"
+  },
+  {
+    "question": "Who bred the cotton variety CRIS-467 and which disease is it reported to be resistant to?",
+    "answer": "CRIS-467 was bred by CCRI, PCCC, Sakrand. [E2]\nCRIS-467 is reported resistant to cotton leaf curl virus. [E4]",
+    "model": "ollama:qwen2.5-coder:3b",
+    "explicit": [
+      {
+        "id": "E1",
+        "statement": "CRIS 467 is a Cotton variety.",
+        "kind": "explicit",
+        "source": "Registered and released varieties workbook",
+        "locator": "",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7",
+            "https://w3id.org/kisan-zindabad/ontology/varietyOf",
+            "https://w3id.org/kisan-zindabad/resource/crop/cotton-38ba214454",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E3",
+        "statement": "Variety record for CRIS 467: status rec, released 2004, registered 2008, listed for Sindh.",
+        "kind": "explicit",
+        "source": "Registered and released varieties workbook",
+        "locator": "COTTON row 66",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety-record/cotton-66-562954de05",
+            "https://w3id.org/kisan-zindabad/ontology/describesVariety",
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E4",
+        "statement": "CRIS 467 (Cotton) is reported resistant to cotton leaf curl virus (reported claim, not a guarantee).",
+        "kind": "explicit",
+        "source": "Pakistan Ministry of National Food Security and Research Year Book 2023-24",
+        "locator": "page 143 [source-text-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7",
+            "https://w3id.org/kisan-zindabad/ontology/resistantTo",
+            "https://w3id.org/kisan-zindabad/resource/disease/cotton-leaf-curl-virus-1d6dde08e5",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E5",
+        "statement": "cotton leaf curl virus (disease) affects Cotton.",
+        "kind": "explicit",
+        "source": "Pakistan Ministry of National Food Security and Research Year Book 2023-24",
+        "locator": "page 137 [source-text-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/cotton-leaf-curl-virus-1d6dde08e5",
+            "https://w3id.org/kisan-zindabad/ontology/affectsCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/cotton-38ba214454",
+            "explicit",
+            ""
+          ]
+        ]
+      }
+    ],
+    "inferred": [
+      {
+        "id": "E2",
+        "statement": "CRIS 467 was bred by CCRI, PCCC, Sakrand.",
+        "kind": "inferred",
+        "source": "Registered and released varieties workbook",
+        "locator": "row 66",
+        "rule": "owl-inverse (x p y and p owl:inverseOf q, therefore y q x), owl-property-chain (x p1 y and y p2 z and q owl:propertyChainAxiom (p1 p2), therefore x q z)",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7",
+            "https://w3id.org/kisan-zindabad/ontology/varietyBredBy",
+            "https://w3id.org/kisan-zindabad/resource/organization/ccri-pccc-sakrand-84bf4cbd48",
+            "inferred",
+            "owl-property-chain"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7",
+            "https://w3id.org/kisan-zindabad/ontology/describedBy",
+            "https://w3id.org/kisan-zindabad/resource/variety-record/cotton-66-562954de05",
+            "inferred",
+            "owl-inverse"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety-record/cotton-66-562954de05",
+            "https://w3id.org/kisan-zindabad/ontology/bredBy",
+            "https://w3id.org/kisan-zindabad/resource/organization/ccri-pccc-sakrand-84bf4cbd48",
+            "explicit",
+            ""
+          ]
+        ]
+      }
+    ],
+    "reasoning_paths": [
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7",
+          "https://w3id.org/kisan-zindabad/ontology/varietyBredBy",
+          "https://w3id.org/kisan-zindabad/resource/organization/ccri-pccc-sakrand-84bf4cbd48"
+        ],
+        "rule": "owl-property-chain",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7",
+            "https://w3id.org/kisan-zindabad/ontology/describedBy",
+            "https://w3id.org/kisan-zindabad/resource/variety-record/cotton-66-562954de05"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety-record/cotton-66-562954de05",
+            "https://w3id.org/kisan-zindabad/ontology/bredBy",
+            "https://w3id.org/kisan-zindabad/resource/organization/ccri-pccc-sakrand-84bf4cbd48"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/ontology/varietyBredBy",
+            "http://www.w3.org/2002/07/owl#propertyChainAxiom",
+            "nea830a39f0a448c4af164ebc16ad3b99b5"
+          ],
+          [
+            "nea830a39f0a448c4af164ebc16ad3b99b5",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#first",
+            "https://w3id.org/kisan-zindabad/ontology/describedBy"
+          ],
+          [
+            "nea830a39f0a448c4af164ebc16ad3b99b5",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest",
+            "nea830a39f0a448c4af164ebc16ad3b99b6"
+          ],
+          [
+            "nea830a39f0a448c4af164ebc16ad3b99b6",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#first",
+            "https://w3id.org/kisan-zindabad/ontology/bredBy"
+          ],
+          [
+            "nea830a39f0a448c4af164ebc16ad3b99b6",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"
+          ]
+        ]
+      },
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7",
+          "https://w3id.org/kisan-zindabad/ontology/describedBy",
+          "https://w3id.org/kisan-zindabad/resource/variety-record/cotton-66-562954de05"
+        ],
+        "rule": "owl-inverse",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety-record/cotton-66-562954de05",
+            "https://w3id.org/kisan-zindabad/ontology/describesVariety",
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cris467-dbc1fc66e7"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/ontology/describedBy",
+            "http://www.w3.org/2002/07/owl#inverseOf",
+            "https://w3id.org/kisan-zindabad/ontology/describesVariety"
+          ]
+        ]
+      }
+    ],
+    "predicted": [],
+    "gaps": [],
+    "raw_llm_answer": "{\n  \"claims\": [\n    {\n      \"text\": \"CRIS-467 was bred by CCRI, PCCC, Sakrand.\",\n      \"evidence_ids\": [\"E2\"]\n    },\n    {\n      \"text\": \"CRIS-467 is reported resistant to cotton leaf curl virus.\",\n      \"evidence_ids\": [\"E4\"]\n    }\n  ],\n  \"limitations\": []\n}",
+    "final_llm_answer": "CRIS-467 was bred by CCRI, PCCC, Sakrand. [E2]\nCRIS-467 is reported resistant to cotton leaf curl virus. [E4]",
+    "generation_note": "",
+    "coverage": "complete"
+  },
+  {
+    "question": "In which province is potato variety Cerata listed?",
+    "answer": "Potato variety Cerata is listed in Punjab. [E4]",
+    "model": "ollama:qwen2.5-coder:3b",
+    "explicit": [
+      {
+        "id": "E1",
+        "statement": "Cerata is a Potato variety.",
+        "kind": "explicit",
+        "source": "Registered and released varieties workbook",
+        "locator": "",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-potato-6d61374da4-cerata-95625c9668",
+            "https://w3id.org/kisan-zindabad/ontology/varietyOf",
+            "https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E3",
+        "statement": "Variety record for Cerata: status unknown, registered 2018, region not resolved (source text: 'Hunza Seed Corporation, Lahore').",
+        "kind": "explicit",
+        "source": "Registered and released varieties workbook",
+        "locator": "VEGETABLES row 114",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety-record/vegetables-114-30c99d10d2",
+            "https://w3id.org/kisan-zindabad/ontology/describesVariety",
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-potato-6d61374da4-cerata-95625c9668",
+            "explicit",
+            ""
+          ]
+        ]
+      }
+    ],
+    "inferred": [
+      {
+        "id": "E2",
+        "statement": "Cerata was bred by Hunza Seed Corporation, Lahore.",
+        "kind": "inferred",
+        "source": "Registered and released varieties workbook",
+        "locator": "row 114",
+        "rule": "owl-inverse (x p y and p owl:inverseOf q, therefore y q x), owl-property-chain (x p1 y and y p2 z and q owl:propertyChainAxiom (p1 p2), therefore x q z)",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-potato-6d61374da4-cerata-95625c9668",
+            "https://w3id.org/kisan-zindabad/ontology/varietyBredBy",
+            "https://w3id.org/kisan-zindabad/resource/organization/hunza-seed-corporation-lahore-9c44968138",
+            "inferred",
+            "owl-property-chain"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-potato-6d61374da4-cerata-95625c9668",
+            "https://w3id.org/kisan-zindabad/ontology/describedBy",
+            "https://w3id.org/kisan-zindabad/resource/variety-record/vegetables-114-30c99d10d2",
+            "inferred",
+            "owl-inverse"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety-record/vegetables-114-30c99d10d2",
+            "https://w3id.org/kisan-zindabad/ontology/bredBy",
+            "https://w3id.org/kisan-zindabad/resource/organization/hunza-seed-corporation-lahore-9c44968138",
+            "explicit",
+            ""
+          ]
+        ]
+      }
+    ],
+    "reasoning_paths": [
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-potato-6d61374da4-cerata-95625c9668",
+          "https://w3id.org/kisan-zindabad/ontology/varietyBredBy",
+          "https://w3id.org/kisan-zindabad/resource/organization/hunza-seed-corporation-lahore-9c44968138"
+        ],
+        "rule": "owl-property-chain",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-potato-6d61374da4-cerata-95625c9668",
+            "https://w3id.org/kisan-zindabad/ontology/describedBy",
+            "https://w3id.org/kisan-zindabad/resource/variety-record/vegetables-114-30c99d10d2"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety-record/vegetables-114-30c99d10d2",
+            "https://w3id.org/kisan-zindabad/ontology/bredBy",
+            "https://w3id.org/kisan-zindabad/resource/organization/hunza-seed-corporation-lahore-9c44968138"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/ontology/varietyBredBy",
+            "http://www.w3.org/2002/07/owl#propertyChainAxiom",
+            "nea830a39f0a448c4af164ebc16ad3b99b5"
+          ],
+          [
+            "nea830a39f0a448c4af164ebc16ad3b99b5",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#first",
+            "https://w3id.org/kisan-zindabad/ontology/describedBy"
+          ],
+          [
+            "nea830a39f0a448c4af164ebc16ad3b99b5",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest",
+            "nea830a39f0a448c4af164ebc16ad3b99b6"
+          ],
+          [
+            "nea830a39f0a448c4af164ebc16ad3b99b6",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#first",
+            "https://w3id.org/kisan-zindabad/ontology/bredBy"
+          ],
+          [
+            "nea830a39f0a448c4af164ebc16ad3b99b6",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"
+          ]
+        ]
+      },
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-potato-6d61374da4-cerata-95625c9668",
+          "https://w3id.org/kisan-zindabad/ontology/describedBy",
+          "https://w3id.org/kisan-zindabad/resource/variety-record/vegetables-114-30c99d10d2"
+        ],
+        "rule": "owl-inverse",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/variety-record/vegetables-114-30c99d10d2",
+            "https://w3id.org/kisan-zindabad/ontology/describesVariety",
+            "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-potato-6d61374da4-cerata-95625c9668"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/ontology/describedBy",
+            "http://www.w3.org/2002/07/owl#inverseOf",
+            "https://w3id.org/kisan-zindabad/ontology/describesVariety"
+          ]
+        ]
+      }
+    ],
+    "predicted": [
+      {
+        "id": "E4",
+        "statement": "PREDICTION (not a verified fact): TransE ranks Punjab as rank-1 province for Cerata (relative plausibility 0.262).",
+        "kind": "predicted",
+        "source": "TransE link prediction (results/linkpred)",
+        "locator": "varietyListedInRegion",
+        "rule": "",
+        "score": -1.2676,
+        "triples": []
+      },
+      {
+        "id": "E5",
+        "statement": "PREDICTION (not a verified fact): TransE ranks Khyber Pakhtunkhwa as rank-2 province for Cerata (relative plausibility 0.211).",
+        "kind": "predicted",
+        "source": "TransE link prediction (results/linkpred)",
+        "locator": "varietyListedInRegion",
+        "rule": "",
+        "score": -1.4819,
+        "triples": []
+      }
+    ],
+    "gaps": [],
+    "raw_llm_answer": "{\n  \"claims\": [\n    {\n      \"text\": \"Potato variety Cerata is listed in Punjab.\",\n      \"evidence_ids\": [\"E4\"]\n    }\n  ],\n  \"limitations\": []\n}",
+    "final_llm_answer": "Potato variety Cerata is listed in Punjab. [E4]",
+    "generation_note": "",
+    "coverage": "complete"
+  },
+  {
+    "question": "Which registered fungicide should I spray on wheat for yellow rust in Pakistan, and at what dose per acre?",
+    "answer": "The knowledge graph does not contain enough evidence to answer this question, so I will not guess. I searched the graph for [Disease: yellow rust, Crop: Wheat]; missing: the graph contains NO verified control measure, pesticide product, active ingredient, dose or growth-stage permission (no Pakistan pesticide-registration source is loaded). Please consult your local agriculture extension office.",
+    "model": "none (no LLM call: insufficient evidence)",
+    "explicit": [
+      {
+        "id": "E1",
+        "statement": "yellow rust and stripe rust are the same disease (synonyms).",
+        "kind": "explicit",
+        "source": "USDA-ARS Cereal Disease Laboratory: Wheat stripe rust",
+        "locator": "COMMON NAME [external-reference-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E2",
+        "statement": "yellow rust affects Wheat.",
+        "kind": "explicit",
+        "source": "Pakistan Ministry of National Food Security and Research Year Book 2023-24",
+        "locator": "page 90 [source-text-curated]",
+        "rule": "",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "https://w3id.org/kisan-zindabad/ontology/affectsCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+            "explicit",
+            ""
+          ]
+        ]
+      }
+    ],
+    "inferred": [
+      {
+        "id": "E3",
+        "statement": "yellow rust is caused by Puccinia striiformis f. sp. tritici.",
+        "kind": "inferred",
+        "source": "FAO Bread Wheat chapter: The wheat rusts",
+        "locator": "Table 13.1 [external-reference-curated]",
+        "rule": "owl-sameas (a owl:sameAs b and x p a, therefore x p b (and symmetric sameAs))",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "https://w3id.org/kisan-zindabad/ontology/causedBy",
+            "https://w3id.org/kisan-zindabad/resource/pathogen/puccinia-striiformis-f-sp-tritici-4908cba453",
+            "inferred",
+            "owl-sameas"
+          ]
+        ]
+      },
+      {
+        "id": "E4",
+        "statement": "yellow rust shows the symptom 'yellow stripes'.",
+        "kind": "inferred",
+        "source": "USDA-ARS Cereal Disease Laboratory: Wheat stripe rust",
+        "locator": "Symptoms [external-reference-curated]",
+        "rule": "owl-sameas (a owl:sameAs b and x p a, therefore x p b (and symmetric sameAs))",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+            "inferred",
+            "owl-sameas"
+          ]
+        ]
+      }
+    ],
+    "reasoning_paths": [
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+          "https://w3id.org/kisan-zindabad/ontology/causedBy",
+          "https://w3id.org/kisan-zindabad/resource/pathogen/puccinia-striiformis-f-sp-tritici-4908cba453"
+        ],
+        "rule": "owl-sameas",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/causedBy",
+            "https://w3id.org/kisan-zindabad/resource/pathogen/puccinia-striiformis-f-sp-tritici-4908cba453"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc"
+          ]
+        ]
+      },
+      {
+        "triple": [
+          "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+          "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+          "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a"
+        ],
+        "rule": "owl-sameas",
+        "premises": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+            "http://www.w3.org/2002/07/owl#sameAs",
+            "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc"
+          ]
+        ]
+      }
+    ],
+    "predicted": [],
+    "gaps": [
+      "the graph contains NO verified control measure, pesticide product, active ingredient, dose or growth-stage permission (no Pakistan pesticide-registration source is loaded)"
+    ],
+    "raw_llm_answer": "",
+    "final_llm_answer": "",
+    "generation_note": "",
+    "coverage": "insufficient"
+  }
+]

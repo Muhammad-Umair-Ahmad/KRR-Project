@@ -1,0 +1,10 @@
+{
+  "method": "streamlit.testing.v1.AppTest",
+  "backend": "offline",
+  "app": "app/streamlit_app.py",
+  "loaded_without_exception": true,
+  "question": "What seed rate should I use for wheat in Central Punjab?",
+  "answer_contains": "120 kg/ha",
+  "answer_without_exception": true,
+  "visual_browser_qa": "unavailable: computer-use browser access host unavailable"
+}

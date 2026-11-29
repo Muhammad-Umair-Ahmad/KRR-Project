@@ -1,0 +1,8 @@
+{
+  "model": "ollama:qwen2.5:7b",
+  "status": "incomplete",
+  "completed_comparative_questions": 1,
+  "final_summary_produced": false,
+  "reason": "The verification process ended before the ten-question experiment completed; exit status and cause were not available after the session interruption.",
+  "use": "Diagnostic only; do not report as a complete experiment or accuracy score."
+}

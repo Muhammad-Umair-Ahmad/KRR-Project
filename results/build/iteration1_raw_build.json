@@ -1,0 +1,216 @@
+{
+  "sources": [
+    {
+      "file": "Crop_Calendar_Data_All.xlsx",
+      "bytes": 34500,
+      "sha256": "597f79e0690d5c0fb943e5cdfd506ad738f0aed4b3645fbc7061bdc27b34f435",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+      "title": "Crop calendar export supplied by the team",
+      "url": "https://cropcalendar.apps.fao.org/",
+      "status": "source-export",
+      "note": "Export date not supplied. Historical source windows, not current weather forecasts."
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "bytes": 152846,
+      "sha256": "42ba2c4071b80f4e87d540b6c55829a9c78744a1a62e11d9cd0524a2cdbf3889",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/10be6983ab9e",
+      "title": "Registered and released varieties workbook supplied by the team",
+      "url": "",
+      "status": "source-export",
+      "note": "Workbook edition is unverified; do not equate this file with the separately linked July 2026 PDF. Rec/Disc codes are preserved without claiming current legal status."
+    },
+    {
+      "file": "Year Book 23-24.pdf",
+      "bytes": 3011149,
+      "sha256": "a914e758c592d9ac02a0f5ad93e02634843c339b9fa64e2ec87de88482d045ab",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101",
+      "title": "Pakistan Ministry of National Food Security and Research Year Book 2023-24",
+      "url": "https://mnfsr.gov.pk/SiteImage/Publication/Year%20Book%2023-24.pdf",
+      "status": "official-report",
+      "note": "Historical ministry report; page numbers in this graph are physical PDF pages.",
+      "pdf_pages": 179,
+      "pages_without_extracted_text": []
+    },
+    {
+      "file": "ce0954en.pdf",
+      "bytes": 798601,
+      "sha256": "38a18dfeb2b50dacf08d56f586eabab3b9166762b874139d620be701324dbed5",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/d3fdedd93456",
+      "title": "FAOSTAT Analytical Brief 131 Pesticides use and trade 1990\u20132024",
+      "url": "https://www.fao.org/4/ce0954en/ce0954en.pdf",
+      "status": "statistical-report",
+      "note": "Global use/trade statistics, not product registration or pesticide labels.",
+      "pdf_pages": 12,
+      "pages_without_extracted_text": []
+    },
+    {
+      "file": "fpls-16-1696872.pdf",
+      "bytes": 7113824,
+      "sha256": "ef3ee12098cce184dee58158d33676fc18fd2cf06fe3352b64fdedbdc26f526b",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/2b56840f7542",
+      "title": "Crop GraphRAG pest and disease knowledge base Q&A system for sustainable crop protection",
+      "url": "https://doi.org/10.3389/fpls.2025.1696872",
+      "status": "research-paper",
+      "note": "Research methodology paper. The paper is not its underlying disease corpus. No images or image datasets are ingested.",
+      "pdf_pages": 14,
+      "pages_without_extracted_text": []
+    },
+    {
+      "file": "merged_agriculture_dataset.csv",
+      "bytes": 4542556,
+      "sha256": "efb09f346363828c235b3a902e9565312363617764ce00edb40bf160019857d5",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/ee66d8c8d7d5",
+      "title": "Merged agriculture question answer corpus",
+      "url": "",
+      "status": "unvalidated-qa",
+      "note": "Original upstream row provenance, jurisdiction, date and licence are not supplied. Archive examples require review; not a Pakistan pesticide registration source."
+    }
+  ],
+  "counts": {
+    "variety_records": 1267,
+    "variety_status_codes": {
+      "disc": 43,
+      "rec": 1186,
+      "unknown": 38
+    },
+    "calendar_records": 102,
+    "calendar_variety_exact_matches": 88,
+    "qa_records": 25410,
+    "duplicate_qa_pairs": 2391,
+    "flagged_qa_records": 8141,
+    "pdf_pages": 205,
+    "pdf_chunks": 429,
+    "numeric_observations": 5,
+    "instance_triples": 308064,
+    "schema_triples": 324,
+    "structured_schema_and_data_triples": 28610,
+    "crops": 99,
+    "seed_varieties": 1345,
+    "spreadsheet_rows": 1649,
+    "search_records": 27488
+  },
+  "issues": [
+    "Summary and Graphical sheets disagree on oilseed counts and totals; both are preserved as source rows, not silently reconciled.",
+    "Calendar row 27: invalid/incomplete date; retained, excluded from date matching.",
+    "Calendar row 28: invalid/incomplete date; retained, excluded from date matching.",
+    "Calendar row 29: invalid/incomplete date; retained, excluded from date matching.",
+    "Calendar row 30: invalid/incomplete date; retained, excluded from date matching.",
+    "Calendar row 76: invalid/incomplete date; retained, excluded from date matching."
+  ],
+  "sheet_coverage": [
+    {
+      "file": "Crop_Calendar_Data_All.xlsx",
+      "sheet": "Crop Calendar Data",
+      "rows": 104,
+      "nonempty_rows_preserved": 104
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "Summary",
+      "rows": 23,
+      "nonempty_rows_preserved": 16
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "Graphical ",
+      "rows": 155,
+      "nonempty_rows_preserved": 37
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "Barley",
+      "rows": 22,
+      "nonempty_rows_preserved": 20
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "COTTON",
+      "rows": 232,
+      "nonempty_rows_preserved": 229
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "Fiber Crop",
+      "rows": 13,
+      "nonempty_rows_preserved": 8
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "Fodder Crops",
+      "rows": 121,
+      "nonempty_rows_preserved": 101
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "Flower varities",
+      "rows": 22,
+      "nonempty_rows_preserved": 17
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "Fruit varieties ",
+      "rows": 301,
+      "nonempty_rows_preserved": 244
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "MAIZE (GRAIN) ",
+      "rows": 75,
+      "nonempty_rows_preserved": 70
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "MEDICINAL CROPS",
+      "rows": 22,
+      "nonempty_rows_preserved": 14
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "OIL SEEDS",
+      "rows": 149,
+      "nonempty_rows_preserved": 125
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "PULSES",
+      "rows": 167,
+      "nonempty_rows_preserved": 136
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "RICE",
+      "rows": 110,
+      "nonempty_rows_preserved": 105
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "SUGARCANE",
+      "rows": 65,
+      "nonempty_rows_preserved": 60
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "VEGETABLES",
+      "rows": 186,
+      "nonempty_rows_preserved": 164
+    },
+    {
+      "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "sheet": "WHEAT",
+      "rows": 201,
+      "nonempty_rows_preserved": 199
+    }
+  ],
+  "normalization": [
+    "All 25,410 Q&A rows retained including duplicates; original and normalized fields both stored. CSV locators are logical record numbers including the header, not physical text-file lines.",
+    "All nonempty rows of every worksheet retained as cell-addressed JSON, including formulas, headings, totals and notes.",
+    "Variety crop context follows section headings; repeated rice Basmati entries retain separate source records.",
+    "NWFP/KP/KPK location names normalized to Khyber Pakhtunkhwa; original spelling retained.",
+    "Sweet corn is not equated with grain maize; rapeseed/mustard group is not equated with mustard.",
+    "Exact crop-scoped alphanumeric variety matches join sources; no fuzzy matches are accepted.",
+    "Dates use leap-year 2000 ordinal values for recurring seasonal windows, including cross-year windows.",
+    "Text mentions are lexical candidates only, never crop-disease, resistance, or chemical-treatment assertions.",
+    "PDF pages are fully text-extracted, with original PDFs retained. Tables/images are not all converted to semantic facts."
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "01_planting_on_june_7": {
+    "explicit": 11,
+    "inferred": 11,
+    "inference_dependent": false
+  },
+  "02_calendar_variety_breeder": {
+    "explicit": 23,
+    "inferred": 23,
+    "inference_dependent": false
+  },
+  "03_wheat_variety_details": {
+    "explicit": 197,
+    "inferred": 197,
+    "inference_dependent": false
+  },
+  "04_variety_counts": {
+    "explicit": 105,
+    "inferred": 105,
+    "inference_dependent": false
+  },
+  "05_inferred_has_variety": {
+    "explicit": 0,
+    "inferred": 226,
+    "inference_dependent": true
+  },
+  "06_inferred_cereal_crops": {
+    "explicit": 0,
+    "inferred": 8,
+    "inference_dependent": true
+  },
+  "07_qa_disease_mentions": {
+    "explicit": 2,
+    "inferred": 3,
+    "inference_dependent": false
+  },
+  "08_inferred_mentions": {
+    "explicit": 0,
+    "inferred": 25,
+    "inference_dependent": true
+  },
+  "09_qa_to_variety_sources": {
+    "explicit": 1,
+    "inferred": 1,
+    "inference_dependent": false
+  },
+  "10_qa_quality_flags": {
+    "explicit": 50,
+    "inferred": 50,
+    "inference_dependent": false
+  },
+  "11_pdf_provenance": {
+    "explicit": 30,
+    "inferred": 30,
+    "inference_dependent": false
+  },
+  "12_report_observations": {
+    "explicit": 3,
+    "inferred": 3,
+    "inference_dependent": false
+  },
+  "13_unmatched_calendar_varieties": {
+    "explicit": 105,
+    "inferred": 105,
+    "inference_dependent": false
+  },
+  "14_source_coverage": {
+    "explicit": 13,
+    "inferred": 13,
+    "inference_dependent": false
+  },
+  "15_wheat_yellow_rust_evidence": {
+    "explicit": 8,
+    "inferred": 8,
+    "inference_dependent": false
+  },
+  "16_zones_transitively_in_pakistan": {
+    "explicit": 1,
+    "inferred": 18,
+    "inference_dependent": false
+  },
+  "17_punjab_wheat_varieties_chain": {
+    "explicit": 0,
+    "inferred": 27,
+    "inference_dependent": true
+  },
+  "18_crop_category_windows": {
+    "explicit": 0,
+    "inferred": 7,
+    "inference_dependent": true
+  },
+  "19_variety_records_per_province": {
+    "explicit": 7,
+    "inferred": 7,
+    "inference_dependent": false
+  },
+  "20_wheat_problems_evidence": {
+    "explicit": 5,
+    "inferred": 5,
+    "inference_dependent": false
+  },
+  "21_yellow_rust_pathogen_sameas": {
+    "explicit": 0,
+    "inferred": 1,
+    "inference_dependent": true
+  },
+  "22_symptom_to_disease_to_crop": {
+    "explicit": 0,
+    "inferred": 2,
+    "inference_dependent": true
+  },
+  "23_variety_resistance_provenance": {
+    "explicit": 1,
+    "inferred": 1,
+    "inference_dependent": false
+  },
+  "24_scoped_advisory_provenance": {
+    "explicit": 40,
+    "inferred": 40,
+    "inference_dependent": false
+  },
+  "25_resistance_not_tolerance": {
+    "explicit": 2,
+    "inferred": 2,
+    "inference_dependent": false
+  },
+  "26_maturity_time_origin": {
+    "explicit": 5,
+    "inferred": 5,
+    "inference_dependent": false
+  },
+  "27_treatment_authorization_coverage": {
+    "explicit": 1,
+    "inferred": 1,
+    "inference_dependent": false
+  }
+}

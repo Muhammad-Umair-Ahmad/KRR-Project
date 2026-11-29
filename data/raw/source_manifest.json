@@ -1,0 +1,68 @@
+[
+  {
+    "file": "Crop_Calendar_Data_All.xlsx",
+    "bytes": 34500,
+    "sha256": "597f79e0690d5c0fb943e5cdfd506ad738f0aed4b3645fbc7061bdc27b34f435",
+    "source": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+    "title": "Crop calendar export supplied by the team",
+    "url": "https://cropcalendar.apps.fao.org/",
+    "status": "source-export",
+    "note": "Export date not supplied. Historical source windows, not current weather forecasts."
+  },
+  {
+    "file": "FSCRD _List of Registered and Realeased Varieties.xlsx",
+    "bytes": 152846,
+    "sha256": "42ba2c4071b80f4e87d540b6c55829a9c78744a1a62e11d9cd0524a2cdbf3889",
+    "source": "https://w3id.org/kisan-zindabad/resource/source/10be6983ab9e",
+    "title": "Registered and released varieties workbook supplied by the team",
+    "url": "",
+    "status": "source-export",
+    "note": "Workbook edition is unverified; do not equate this file with the separately linked July 2026 PDF. Rec/Disc codes are preserved without claiming current legal status."
+  },
+  {
+    "file": "Year Book 23-24.pdf",
+    "bytes": 3011149,
+    "sha256": "a914e758c592d9ac02a0f5ad93e02634843c339b9fa64e2ec87de88482d045ab",
+    "source": "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101",
+    "title": "Pakistan Ministry of National Food Security and Research Year Book 2023-24",
+    "url": "https://mnfsr.gov.pk/SiteImage/Publication/Year%20Book%2023-24.pdf",
+    "status": "official-report",
+    "note": "Historical ministry report; page numbers in this graph are physical PDF pages.",
+    "pdf_pages": 179,
+    "pages_without_extracted_text": []
+  },
+  {
+    "file": "ce0954en.pdf",
+    "bytes": 798601,
+    "sha256": "38a18dfeb2b50dacf08d56f586eabab3b9166762b874139d620be701324dbed5",
+    "source": "https://w3id.org/kisan-zindabad/resource/source/d3fdedd93456",
+    "title": "FAOSTAT Analytical Brief 131 Pesticides use and trade 1990–2024",
+    "url": "https://www.fao.org/4/ce0954en/ce0954en.pdf",
+    "status": "statistical-report",
+    "note": "Global use/trade statistics, not product registration or pesticide labels.",
+    "pdf_pages": 12,
+    "pages_without_extracted_text": []
+  },
+  {
+    "file": "fpls-16-1696872.pdf",
+    "bytes": 7113824,
+    "sha256": "ef3ee12098cce184dee58158d33676fc18fd2cf06fe3352b64fdedbdc26f526b",
+    "source": "https://w3id.org/kisan-zindabad/resource/source/2b56840f7542",
+    "title": "Crop GraphRAG pest and disease knowledge base Q&A system for sustainable crop protection",
+    "url": "https://doi.org/10.3389/fpls.2025.1696872",
+    "status": "research-paper",
+    "note": "Research methodology paper. The paper is not its underlying disease corpus. No images or image datasets are ingested.",
+    "pdf_pages": 14,
+    "pages_without_extracted_text": []
+  },
+  {
+    "file": "merged_agriculture_dataset.csv",
+    "bytes": 4542556,
+    "sha256": "efb09f346363828c235b3a902e9565312363617764ce00edb40bf160019857d5",
+    "source": "https://w3id.org/kisan-zindabad/resource/source/ee66d8c8d7d5",
+    "title": "Merged agriculture question answer corpus",
+    "url": "",
+    "status": "unvalidated-qa",
+    "note": "Original upstream row provenance, jurisdiction, date and licence are not supplied. Archive examples require review; not a Pakistan pesticide registration source."
+  }
+]

@@ -1,0 +1,12 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Iteration 2 | multi-hop + inverse inference: symptom -> disease (symptomOf, inferred) -> crop -> varieties
+SELECT DISTINCT ?symptomName ?diseaseName ?cropName ?resistantVariety
+WHERE {
+ ?s a kz:Symptom ; rdfs:label ?symptomName ; kz:symptomOf ?d .
+ ?d rdfs:label ?diseaseName ; kz:affectsCrop ?c . ?c rdfs:label ?cropName .
+ OPTIONAL { ?v kz:resistantTo ?d ; kz:varietyOf ?c ; rdfs:label ?resistantVariety }
+} ORDER BY ?symptomName ?diseaseName

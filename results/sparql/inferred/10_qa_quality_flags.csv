@@ -1,0 +1,51 @@
+qa,question,flags
+https://w3id.org/kisan-zindabad/resource/qa/row-000005,asking about seed rate of transplanted boro rice,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-000110,asking about control of algal blooms in fish pond,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-000125,06 may rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-000538,01 jun rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-000908,24 may rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-000931,26 may rainfall(mm) : 0 temp(max/min):29.8 Â /Â 22.6 humidity(max/min)73.0 Â /Â 77.0 wind:7.4,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-001128,querry regarding rainfall data in jorhat district,weather-template-answer-review
+https://w3id.org/kisan-zindabad/resource/qa/row-001179,15 mar rainfall(mm) : 0 temp(max/min):27.4 Â /Â 16.3 humidity(max/min)71.0 Â /Â 73.0 wind:5.6,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-001765,asking about rainfall(mm) amount of dhubri district,weather-template-answer-review
+https://w3id.org/kisan-zindabad/resource/qa/row-001903,asking about rainfall (mm) for the coming 5 days that is 15 to 19 of september,weather-template-answer-review
+https://w3id.org/kisan-zindabad/resource/qa/row-001912,asking about the arize variety of short duration variety,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-002245,02 jun rainfall(mm) : 0 temp(max/min):0.0 Â /Â 0.0 humidity(max/min)0.0 Â /Â 0.0 wind:0.0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-002250,asking about the control measure of stem borer in paddy,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-002478,asking about weathwe report of bongaigaon district of assam.,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-003072,04 jun rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-004101,asking about the control of flower drop in spine gourd.,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-004130,06 jun rainfall(mm) : 0 temp(max/min):28.6 Â /Â 20.5 humidity(max/min)83.0 Â /Â 85.0 wind:1.9,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-004294,asking about the arize variety of short duration variety,duplicate-qa-pair|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-004495,33Â°hi realfeelÂ® 34Â° precipitation 2% more sun than clouds winds from the se 11 km/h gusts: 37 km/h max uv index: 8 (very high) thunderstorm,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-004784,asking about the wether report in udalguri dist,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-004860,query regarding a nacently conceived cow showing the signs of inappitance,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-004911,08 may rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-005199,25 may rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-005232,06 jun rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-005313,query regarding weathher report of barpeta district,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-005611,asking about rainfall(mm) prediction in kamrup district,weather-template-answer-review
+https://w3id.org/kisan-zindabad/resource/qa/row-005621,asking bout the weathwer report of karbianglong dist,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-005761,"query regarding weayher report of dhubri district , dated 26/06/2018",encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-005964,asking about the fertilizer doses in bhindi and ridgegourd,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-006033,31 may rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-006035,asking for the control measure against red and white ants in potato crop cultivation field,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-006047,querry regarding rainfall(mm) prediction in lakhimpur district,weather-template-answer-review
+https://w3id.org/kisan-zindabad/resource/qa/row-006065,query regarding a nascently conceived cow showing the sign of inappitance,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-006142,asking for the control of fertilizer dose of cauliflower,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-006980,asking for the preventive measure to control late blight in potato.,encoding-review|chemical-advice-unverified
+https://w3id.org/kisan-zindabad/resource/qa/row-007102,asking about the eather report in lakhimpur,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-007274,asking about the fertilizer doses in bhindi and ridgegourd,duplicate-qa-pair|weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-007384,querry regarding rainfall(mm) prediction in sonitpur district,weather-template-answer-review
+https://w3id.org/kisan-zindabad/resource/qa/row-007883,23 may rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-008781,asking about the measure of jorhat district of assam,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-008810,asking for the cultural practices of ridge gourd,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-009065,asking about the arize variety of short duration variety in South Asia context,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-009183,asking for the fertilizer dose of ridge gourd,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-009487,querry regarding rainfall (mm) prediction in sonitpur district,weather-template-answer-review
+https://w3id.org/kisan-zindabad/resource/qa/row-009809,27 may rainfall(mm) : 0 temp(max/min):0 Â /Â 0 humidity(max/min)0 Â /Â 0 wind:0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-009952,"asked about the ideal pond construction, pond type, optimum size, depth required for carp polyculture in india.",encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-011660,date rainfall (mm) temp (max/min) humidity (max/min) wind 01 may 13.9 0.0 / 20.1 0.0 / 0.0 0.0 02 may 22.0 33.0 / 22.0 52.0 / 0 3.0 03 may 9.0 32.0 / 22.0 47.0 / 0 3.0 04 may 7.0 28.0 / 21.0 67.0 / 0 4.0 05 may 21.0 35.0 / 22.0 39.0 / 0 7.0 06 may 31.0 28.0 / 21.0 81.0 / 0 4.0,weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-011790,"asking about variety of okra, ridge gourde and cucumber",weather-template-answer-review|encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-012234,aksed about the minimum ideal pond size for composite fish culture.,encoding-review
+https://w3id.org/kisan-zindabad/resource/qa/row-012260,query regarding grass production for cattle farm,encoding-review

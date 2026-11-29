@@ -1,0 +1,14 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Iteration 2 | multi-hop provenance: variety -> reported resistance -> evidence page; breeder via chain
+SELECT ?varietyName ?cropName ?breederName ?problemName ?pageNumber ?excerpt
+WHERE {
+ ?v kz:resistantTo ?p ; rdfs:label ?varietyName ; kz:varietyOf/rdfs:label ?cropName .
+ ?p rdfs:label ?problemName .
+ OPTIONAL { ?v kz:varietyBredBy/rdfs:label ?breederName }
+ ?ev kz:evidenceSubject ?v ; kz:evidenceProperty kz:resistantTo ; kz:evidenceObject ?p ; kz:excerpt ?excerpt .
+ OPTIONAL { ?ev kz:evidencePage/kz:pageNumber ?pageNumber }
+}

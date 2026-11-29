@@ -1,0 +1,740 @@
+{
+  "source_folder": "../Old code",
+  "destination": ".",
+  "policy": "Preserve current application; recover unique source, reports, visualizations and historical evidence. Raw data is deduplicated by SHA-256. Generated legacy indices and duplicate submission bundles are reproducible and excluded. Sibling source is unchanged.",
+  "files": [
+    {
+      "source": "kisan/__init__.py",
+      "destination": "src/iteration1/legacy/__init__.py",
+      "action": "preserved original source",
+      "sha256": "ac4465e3417526905a6552481c4d79c4260c44d9079694d7eb0c95f02f653455"
+    },
+    {
+      "source": "kisan/advisor.py",
+      "destination": "src/iteration1/legacy/advisor.py",
+      "action": "preserved original source",
+      "sha256": "3395e5022dc545e6e0a0f3ef99f5db41f51e51f7400206159676567e7368ef0e"
+    },
+    {
+      "source": "kisan/build.py",
+      "destination": "src/iteration1/legacy/build.py",
+      "action": "preserved original source",
+      "sha256": "41a41cd3185468629b319e1084e3b26c43506ce2c80f9e557931392831da764c"
+    },
+    {
+      "source": "kisan/common.py",
+      "destination": "src/iteration1/legacy/common.py",
+      "action": "preserved original source",
+      "sha256": "0bc8db2fbb951d03cf57f1f7d55a42c94b8a2b48d0de073d0aa7a87c353486aa"
+    },
+    {
+      "source": "kisan/ontology.py",
+      "destination": "src/iteration1/legacy/ontology.py",
+      "action": "preserved original source",
+      "sha256": "c58fb293945af5ed11c31be427ce579d5e78870c379ae731f4cc19b686adf2ef"
+    },
+    {
+      "source": "kisan/queries.py",
+      "destination": "src/iteration1/legacy/queries.py",
+      "action": "preserved original source",
+      "sha256": "4d8f228a1e10904ab7b54e04315bb64fc3552875268a8cffe690abb6ed92e30c"
+    },
+    {
+      "source": "kisan/reason.py",
+      "destination": "src/iteration1/legacy/reason.py",
+      "action": "preserved original source",
+      "sha256": "2833bb697fec88947cccc2074d07479191a789090d05a49b8a40931270c71600"
+    },
+    {
+      "source": "kisan/verify.py",
+      "destination": "src/iteration1/legacy/verify.py",
+      "action": "preserved original source",
+      "sha256": "1f21b74076dfca490b187b1dbcaaafb6a18437dca4e3d5cc5f59bfa92e4bc131"
+    },
+    {
+      "source": "Report/competency_questions.json",
+      "destination": "docs/iteration1/competency_questions.json",
+      "action": "recovered",
+      "sha256": "2d23851920481efa5f8494bac322896e3e0a158f9348bf245f9cdc7378033f27"
+    },
+    {
+      "source": "Report/competency_questions.md",
+      "destination": "docs/iteration1/competency_questions.md",
+      "action": "already present",
+      "sha256": "9de53961d646443494964a16a8c52e2790c08086348549f4de1c71e9ec0e00f7"
+    },
+    {
+      "source": "Report/demo_and_viva.md",
+      "destination": "docs/iteration1/demo_and_viva.md",
+      "action": "recovered",
+      "sha256": "226f29a20e20748de943f97f6f38a10ccc1234eb69bbed08efa62c5b82b8757d"
+    },
+    {
+      "source": "Report/inference_examples.md",
+      "destination": "docs/iteration1/inference_examples.md",
+      "action": "recovered",
+      "sha256": "daec27a53088768ec7cafe10b22c35ae6bd45cfc68fa5bc7b0f2e62639ee6594"
+    },
+    {
+      "source": "Report/ontology_model.md",
+      "destination": "docs/iteration1/ontology_model.md",
+      "action": "recovered",
+      "sha256": "95cee14fd83f667f41f7b4b769efd850f9e8ed5d42bd5973e6d044442b367e6d"
+    },
+    {
+      "source": "Report/progress_report.docx",
+      "destination": "docs/iteration1/progress_report.docx",
+      "action": "recovered",
+      "sha256": "90711356a411818473e527c92353a237adf95ad1836fdcc8f91f6ea6660e5410"
+    },
+    {
+      "source": "Report/progress_report.md",
+      "destination": "docs/iteration1/progress_report.md",
+      "action": "recovered",
+      "sha256": "457b1d44f097a23af62ac72d8be39b41fd633222f420784c32e66b056ee6baf5"
+    },
+    {
+      "source": "Report/references.md",
+      "destination": "docs/iteration1/references.md",
+      "action": "recovered",
+      "sha256": "0f581f5c6ce43a7044dd161bdb79bcac8911201728de5a5b18c78937cd81bdfe"
+    },
+    {
+      "source": "Report/team.json",
+      "destination": "docs/iteration1/team.json",
+      "action": "already present",
+      "sha256": "72ca95b47f815bd20b73fa9695b83af5b7cbfe0d2cb512b034a73dc9c656a2e8"
+    },
+    {
+      "source": "Visualization/graph_explorer.html",
+      "destination": "docs/iteration1/graph_explorer.html",
+      "action": "already present",
+      "sha256": "87fb128a5d14970684fd61b0b193bdf9c39901203be6b866cd7855b217659323"
+    },
+    {
+      "source": "Visualization/ontology_diagram.md",
+      "destination": "docs/iteration1/visualization/ontology_diagram.md",
+      "action": "recovered",
+      "sha256": "23888637368b5d8c29e547e77e2bec25171fcacc80473526b9b3cb7185f338d0"
+    },
+    {
+      "source": "Visualization/wheat_evidence_subgraph.json",
+      "destination": "docs/iteration1/visualization/wheat_evidence_subgraph.json",
+      "action": "recovered",
+      "sha256": "057c85c3f06c80dded85f3859459cd40a90732863865b769637050f6c019118c"
+    },
+    {
+      "source": "Visualization/wheat_evidence_subgraph.svg",
+      "destination": "docs/iteration1/visualization/wheat_evidence_subgraph.svg",
+      "action": "recovered",
+      "sha256": "cf3a527714cc5bc827d0ddb402508e93dde9061aebcc2aba61d49836fd859d17"
+    },
+    {
+      "source": "Results/advisor_llm_demo.json",
+      "destination": "results/iteration1/advisor_llm_demo.json",
+      "action": "recovered",
+      "sha256": "b5ec6852e6efe30e2d9cc6fab5d043cb3ab43daa8ca53c737a5866051138616a"
+    },
+    {
+      "source": "Results/advisor_missing_evidence_demo.json",
+      "destination": "results/iteration1/advisor_missing_evidence_demo.json",
+      "action": "recovered",
+      "sha256": "162ed0d3b91be3890ea2bbcf0e0ba402a81dec8f7ad222125658b3e5bc9cdb74"
+    },
+    {
+      "source": "Results/advisor_planting_demo.json",
+      "destination": "results/iteration1/advisor_planting_demo.json",
+      "action": "recovered",
+      "sha256": "58ac0260187acf6389fc4f78080a85ed607e1959573514cb0b6f34ae56084abf"
+    },
+    {
+      "source": "Results/advisor_source_search_demo.json",
+      "destination": "results/iteration1/advisor_source_search_demo.json",
+      "action": "recovered",
+      "sha256": "2b94ede1bf1a04b280778c5588d63bcba387eade54f3befeea85e1c3f97a30b7"
+    },
+    {
+      "source": "Results/advisor_varieties_demo.json",
+      "destination": "results/iteration1/advisor_varieties_demo.json",
+      "action": "recovered",
+      "sha256": "0db6016cb89c81b2c43c3d81f7f2f28bac59d9136b804b826da622c839663ddf"
+    },
+    {
+      "source": "Results/data_audit.json",
+      "destination": "results/iteration1/data_audit.json",
+      "action": "recovered",
+      "sha256": "16c333332a71f7763e7030f444e8e9e1e2b1c88f57c16a55cdeeac895c027ad4"
+    },
+    {
+      "source": "Results/graphdb/01_planting_on_june_7.csv",
+      "destination": "results/iteration1/graphdb/01_planting_on_june_7.csv",
+      "action": "already present",
+      "sha256": "71dfcc88667efccdff0005e4cba0d559d58e16fc501c44d1942b97ccad6c4f44"
+    },
+    {
+      "source": "Results/graphdb/01_planting_on_june_7.json",
+      "destination": "results/iteration1/graphdb/01_planting_on_june_7.json",
+      "action": "recovered",
+      "sha256": "2b9005a6726faf02d10c82c5a1527f308e2c979eee93005e86d445fe9b12a202"
+    },
+    {
+      "source": "Results/graphdb/02_calendar_variety_breeder.csv",
+      "destination": "results/iteration1/graphdb/02_calendar_variety_breeder.csv",
+      "action": "already present",
+      "sha256": "5adf8c9c94a7aa6e1d5ba7d7f872da543c440d08a22fb88f1178f593d2886a61"
+    },
+    {
+      "source": "Results/graphdb/02_calendar_variety_breeder.json",
+      "destination": "results/iteration1/graphdb/02_calendar_variety_breeder.json",
+      "action": "recovered",
+      "sha256": "07cb18bcb7f093f8b7517948c69682dedce0e580e1256b1fc5718b5434d33b4d"
+    },
+    {
+      "source": "Results/graphdb/03_wheat_variety_details.csv",
+      "destination": "results/iteration1/graphdb/03_wheat_variety_details.csv",
+      "action": "already present",
+      "sha256": "2d76f69cb03b1f06227d0be3060c1a3412f9254dbeebe96c40a815f744eebaeb"
+    },
+    {
+      "source": "Results/graphdb/03_wheat_variety_details.json",
+      "destination": "results/iteration1/graphdb/03_wheat_variety_details.json",
+      "action": "recovered",
+      "sha256": "183c2e8c308d7bd8b24d20d71dc573241baf171fb0ca9985942b7f329ad969e5"
+    },
+    {
+      "source": "Results/graphdb/04_variety_counts.csv",
+      "destination": "results/iteration1/graphdb/04_variety_counts.csv",
+      "action": "already present",
+      "sha256": "b38946ba9ace8d224aa0b8391e52d2852651b7a4b53f741dbe69153eb187f026"
+    },
+    {
+      "source": "Results/graphdb/04_variety_counts.json",
+      "destination": "results/iteration1/graphdb/04_variety_counts.json",
+      "action": "recovered",
+      "sha256": "a85c46ae0df9fad41e4c47ec8a78587ef757b3372281161cb2c148506f7291bb"
+    },
+    {
+      "source": "Results/graphdb/05_inferred_has_variety.csv",
+      "destination": "results/iteration1/graphdb/05_inferred_has_variety.csv",
+      "action": "already present",
+      "sha256": "ef95894ff8d2375a071d219a352019f7d616e7c84f4c188f2b23d83a2b77b21b"
+    },
+    {
+      "source": "Results/graphdb/05_inferred_has_variety.json",
+      "destination": "results/iteration1/graphdb/05_inferred_has_variety.json",
+      "action": "recovered",
+      "sha256": "bf0fbaf11bfdeabe324d9d00c2cde33af8a41b1bf6e062feb000b32f88ddb3a7"
+    },
+    {
+      "source": "Results/graphdb/06_inferred_cereal_crops.csv",
+      "destination": "results/iteration1/graphdb/06_inferred_cereal_crops.csv",
+      "action": "already present",
+      "sha256": "ba11f8e5d3af2b2bfd56ef9e07c2f22c10e37cf3723562b1c2724de938792b41"
+    },
+    {
+      "source": "Results/graphdb/06_inferred_cereal_crops.json",
+      "destination": "results/iteration1/graphdb/06_inferred_cereal_crops.json",
+      "action": "recovered",
+      "sha256": "8e897ec75c0cf845b5d2e8342af7c841eab6f0a08e5b18906d1d421c4aa20796"
+    },
+    {
+      "source": "Results/graphdb/07_qa_disease_mentions.csv",
+      "destination": "results/iteration1/graphdb/07_qa_disease_mentions.csv",
+      "action": "already present",
+      "sha256": "995010c274a68be4a984278bf5959955101fad8debf948b270ee8f16ecf64525"
+    },
+    {
+      "source": "Results/graphdb/07_qa_disease_mentions.json",
+      "destination": "results/iteration1/graphdb/07_qa_disease_mentions.json",
+      "action": "recovered",
+      "sha256": "1c648f202d30e76e302f8ff14a6f4eee5949b80eaa22005b766d5fb46c235eb0"
+    },
+    {
+      "source": "Results/graphdb/08_inferred_mentions.csv",
+      "destination": "results/iteration1/graphdb/08_inferred_mentions.csv",
+      "action": "already present",
+      "sha256": "47d3eaf16680dc46dee16320ee52afd4d709945395c05eaa4a1f00d265a8fcd1"
+    },
+    {
+      "source": "Results/graphdb/08_inferred_mentions.json",
+      "destination": "results/iteration1/graphdb/08_inferred_mentions.json",
+      "action": "recovered",
+      "sha256": "cf3aab6531d1c147f0584269c978efe41ecfb16cfc2457f43a5b6330fd1027ee"
+    },
+    {
+      "source": "Results/graphdb/09_qa_to_variety_sources.csv",
+      "destination": "results/iteration1/graphdb/09_qa_to_variety_sources.csv",
+      "action": "already present",
+      "sha256": "2be75b93122bef0da7040b1f0579e7e60c652b3d1be2489da971f9eecf7f4a02"
+    },
+    {
+      "source": "Results/graphdb/09_qa_to_variety_sources.json",
+      "destination": "results/iteration1/graphdb/09_qa_to_variety_sources.json",
+      "action": "recovered",
+      "sha256": "551975e7777bba1f90604906af61108592524d7c356fa786671a251125c5b53d"
+    },
+    {
+      "source": "Results/graphdb/10_qa_quality_flags.csv",
+      "destination": "results/iteration1/graphdb/10_qa_quality_flags.csv",
+      "action": "already present",
+      "sha256": "3a3a5a92d1013fed490c6fbbb61829ca9104d1973f274d1d2a65acd2aab6889f"
+    },
+    {
+      "source": "Results/graphdb/10_qa_quality_flags.json",
+      "destination": "results/iteration1/graphdb/10_qa_quality_flags.json",
+      "action": "recovered",
+      "sha256": "7f54ee35eed970b5de76bb351cfecf02970254480612ab6f349541bbf1fcfe9a"
+    },
+    {
+      "source": "Results/graphdb/11_pdf_provenance.csv",
+      "destination": "results/iteration1/graphdb/11_pdf_provenance.csv",
+      "action": "already present",
+      "sha256": "84249791c90038c2d43945dc3d51ea71340b0a2c5be213a13d804632b2d3e072"
+    },
+    {
+      "source": "Results/graphdb/11_pdf_provenance.json",
+      "destination": "results/iteration1/graphdb/11_pdf_provenance.json",
+      "action": "recovered",
+      "sha256": "d876ec036f1180bcc4d49f5ea321c75a87bd399e45b511b9e9ac474e79234cec"
+    },
+    {
+      "source": "Results/graphdb/12_report_observations.csv",
+      "destination": "results/iteration1/graphdb/12_report_observations.csv",
+      "action": "already present",
+      "sha256": "4e221e3e8639e191419893f4220bb4795601e40ddcb3fbf13a7e46a8212059bd"
+    },
+    {
+      "source": "Results/graphdb/12_report_observations.json",
+      "destination": "results/iteration1/graphdb/12_report_observations.json",
+      "action": "recovered",
+      "sha256": "d4c40f1b3e3704314c6eb5173ee6d350d877ec3514f11c3de1072c188e42be88"
+    },
+    {
+      "source": "Results/graphdb/13_unmatched_calendar_varieties.csv",
+      "destination": "results/iteration1/graphdb/13_unmatched_calendar_varieties.csv",
+      "action": "already present",
+      "sha256": "e393994d34db38afb48acb80a40c411098591405f85f8e8d95a468cc2c10a25f"
+    },
+    {
+      "source": "Results/graphdb/13_unmatched_calendar_varieties.json",
+      "destination": "results/iteration1/graphdb/13_unmatched_calendar_varieties.json",
+      "action": "recovered",
+      "sha256": "44a5393e092ebb0b84a4ca276bedf41e283a2f9598396f029f9afbb5c9566ea3"
+    },
+    {
+      "source": "Results/graphdb/14_source_coverage.csv",
+      "destination": "results/iteration1/graphdb/14_source_coverage.csv",
+      "action": "already present",
+      "sha256": "62bd97aabc350feb24cf4d5d0c162ac04a669d5b6c6764077866ff49fe855520"
+    },
+    {
+      "source": "Results/graphdb/14_source_coverage.json",
+      "destination": "results/iteration1/graphdb/14_source_coverage.json",
+      "action": "recovered",
+      "sha256": "a2f860b16b3a049ecfd679a4b89fb3e8931670f6f94e6878b84ba789d3d27f40"
+    },
+    {
+      "source": "Results/graphdb/15_wheat_yellow_rust_evidence.csv",
+      "destination": "results/iteration1/graphdb/15_wheat_yellow_rust_evidence.csv",
+      "action": "already present",
+      "sha256": "44492e41f1ff375d52ae84be6fcc73138733bb943f5519ac53d748ead0b849fe"
+    },
+    {
+      "source": "Results/graphdb/15_wheat_yellow_rust_evidence.json",
+      "destination": "results/iteration1/graphdb/15_wheat_yellow_rust_evidence.json",
+      "action": "recovered",
+      "sha256": "87690bc6ebaf43fe207704e7f5eb25d4f72dacda4603662efed36dd3d1946256"
+    },
+    {
+      "source": "Results/graphdb_summary.json",
+      "destination": "results/iteration1/graphdb_summary.json",
+      "action": "already present",
+      "sha256": "3ee29bfbaa0e3b56ba8d571b8697057914d235e6df0fad54696bc5f363a57d46"
+    },
+    {
+      "source": "Results/inference_examples.json",
+      "destination": "results/iteration1/Inference/inference_examples.json",
+      "action": "already present",
+      "sha256": "dfd7bb52a34a97ecfea968f189ae7e8fda8c987e5d7b98627c48ed1f53cb7343"
+    },
+    {
+      "source": "Results/protege_owlapi_validation.txt",
+      "destination": "results/iteration1/protege_owlapi_validation.txt",
+      "action": "already present",
+      "sha256": "77824ed3b098d21be502fe373f2553cd36553e825c0cfa0ff5efe8f9babfd532"
+    },
+    {
+      "source": "Results/query_summary.json",
+      "destination": "results/iteration1/query_summary.json",
+      "action": "already present",
+      "sha256": "585846bfd2323aa04c7efcbaba08b99d26e5692321277ec329e8b3f20d9eec2a"
+    },
+    {
+      "source": "Results/rdflib/01_planting_on_june_7.csv",
+      "destination": "results/iteration1/graphdb/01_planting_on_june_7.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "71dfcc88667efccdff0005e4cba0d559d58e16fc501c44d1942b97ccad6c4f44"
+    },
+    {
+      "source": "Results/rdflib/02_calendar_variety_breeder.csv",
+      "destination": "results/iteration1/graphdb/02_calendar_variety_breeder.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "5adf8c9c94a7aa6e1d5ba7d7f872da543c440d08a22fb88f1178f593d2886a61"
+    },
+    {
+      "source": "Results/rdflib/03_wheat_variety_details.csv",
+      "destination": "results/iteration1/graphdb/03_wheat_variety_details.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "2d76f69cb03b1f06227d0be3060c1a3412f9254dbeebe96c40a815f744eebaeb"
+    },
+    {
+      "source": "Results/rdflib/04_variety_counts.csv",
+      "destination": "results/iteration1/graphdb/04_variety_counts.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "b38946ba9ace8d224aa0b8391e52d2852651b7a4b53f741dbe69153eb187f026"
+    },
+    {
+      "source": "Results/rdflib/05_inferred_has_variety.csv",
+      "destination": "results/iteration1/graphdb/05_inferred_has_variety.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "ef95894ff8d2375a071d219a352019f7d616e7c84f4c188f2b23d83a2b77b21b"
+    },
+    {
+      "source": "Results/rdflib/06_inferred_cereal_crops.csv",
+      "destination": "results/iteration1/graphdb/06_inferred_cereal_crops.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "ba11f8e5d3af2b2bfd56ef9e07c2f22c10e37cf3723562b1c2724de938792b41"
+    },
+    {
+      "source": "Results/rdflib/07_qa_disease_mentions.csv",
+      "destination": "results/iteration1/graphdb/07_qa_disease_mentions.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "995010c274a68be4a984278bf5959955101fad8debf948b270ee8f16ecf64525"
+    },
+    {
+      "source": "Results/rdflib/08_inferred_mentions.csv",
+      "destination": "results/iteration1/graphdb/08_inferred_mentions.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "47d3eaf16680dc46dee16320ee52afd4d709945395c05eaa4a1f00d265a8fcd1"
+    },
+    {
+      "source": "Results/rdflib/09_qa_to_variety_sources.csv",
+      "destination": "results/iteration1/graphdb/09_qa_to_variety_sources.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "2be75b93122bef0da7040b1f0579e7e60c652b3d1be2489da971f9eecf7f4a02"
+    },
+    {
+      "source": "Results/rdflib/10_qa_quality_flags.csv",
+      "destination": "results/iteration1/graphdb/10_qa_quality_flags.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "3a3a5a92d1013fed490c6fbbb61829ca9104d1973f274d1d2a65acd2aab6889f"
+    },
+    {
+      "source": "Results/rdflib/11_pdf_provenance.csv",
+      "destination": "results/iteration1/graphdb/11_pdf_provenance.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "84249791c90038c2d43945dc3d51ea71340b0a2c5be213a13d804632b2d3e072"
+    },
+    {
+      "source": "Results/rdflib/12_report_observations.csv",
+      "destination": "results/iteration1/rdflib/12_report_observations.csv",
+      "action": "recovered",
+      "sha256": "6a18c887b10ed82aacb19db85b5add7550bdc46d851659a00b9b7367ccf67342"
+    },
+    {
+      "source": "Results/rdflib/13_unmatched_calendar_varieties.csv",
+      "destination": "results/iteration1/graphdb/13_unmatched_calendar_varieties.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "e393994d34db38afb48acb80a40c411098591405f85f8e8d95a468cc2c10a25f"
+    },
+    {
+      "source": "Results/rdflib/14_source_coverage.csv",
+      "destination": "results/iteration1/graphdb/14_source_coverage.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "62bd97aabc350feb24cf4d5d0c162ac04a669d5b6c6764077866ff49fe855520"
+    },
+    {
+      "source": "Results/rdflib/15_wheat_yellow_rust_evidence.csv",
+      "destination": "results/iteration1/graphdb/15_wheat_yellow_rust_evidence.csv",
+      "action": "identical historical engine output retained once; engine comparison remains in graphdb_summary.json",
+      "sha256": "44492e41f1ff375d52ae84be6fcc73138733bb943f5519ac53d748ead0b849fe"
+    },
+    {
+      "source": "Results/reasoning_summary.json",
+      "destination": "results/iteration1/reasoning_summary.json",
+      "action": "recovered",
+      "sha256": "3743c303ddfa4b6f09c10a35e64d015786bef64acb4ffd65065ead2570df07b7"
+    },
+    {
+      "source": "Results/shacl_report.ttl",
+      "destination": "results/iteration1/shacl_report.ttl",
+      "action": "recovered",
+      "sha256": "4a53a3befd9bcdb7273ef3d6e47a83be519927771faee49ef0d2a44ee23be2be"
+    },
+    {
+      "source": "Results/shacl_report.txt",
+      "destination": "results/iteration1/shacl_report.txt",
+      "action": "already present",
+      "sha256": "77debc800e6c973b66475968bdf71e2e667df8f4108e7f5299fe1651e6606dc9"
+    },
+    {
+      "source": "Results/test_results.txt",
+      "destination": "results/iteration1/test_results.txt",
+      "action": "already present",
+      "sha256": "8c48d2b74e412c949cf39a8d1eb509cb027fd1f59daaf2f0c1e580fb9369236d"
+    },
+    {
+      "source": "Results/validation_summary.json",
+      "destination": "results/iteration1/validation_summary.json",
+      "action": "already present",
+      "sha256": "793b8cc7c715ecca18a5f7c3f48c42c79a86bf35b855e51cc6fb1fdb2a516d12"
+    },
+    {
+      "source": "README.md",
+      "destination": "docs/iteration1/original_README.md",
+      "action": "recovered",
+      "sha256": "bce2e2ae532d44f395c97a1084fd122e1e9a39fb83640a3074a3abbddbded9fd"
+    },
+    {
+      "source": "requirements.txt",
+      "destination": "src/iteration1/requirements.txt",
+      "action": "recovered",
+      "sha256": "6757a975fafc8f0ea67fda1433306b7f25cc536cbaf7c5ee38741397d711cda4"
+    },
+    {
+      "source": "GraphDB/repository-config.ttl",
+      "destination": "config/graphdb.iteration1.ttl",
+      "action": "recovered",
+      "sha256": "d026bf59b873df4a28727e39d8d998a81524b75f5a52a16bd24a15ca64df30c8"
+    },
+    {
+      "source": "submission_itr1/Report/progress_report.pdf",
+      "destination": "docs/iteration1/progress_report.pdf",
+      "action": "recovered",
+      "sha256": "4643f223c4b205d7b0b56aa523a452e6a91582d3d155f3b7526e544bf147a1ad"
+    },
+    {
+      "source": "submission_itr1/Visualization/knowledge_graph.pdf",
+      "destination": "docs/iteration1/knowledge_graph.pdf",
+      "action": "identical visualization PDF retained once",
+      "sha256": "f973e034eaacf0b6d9cb5378338c34c5f1ee64c8fe03531f79d42b197a39d174"
+    },
+    {
+      "source": "tests/test_pipeline.py",
+      "destination": "src/iteration1/test_pipeline_original.py",
+      "action": "recovered",
+      "sha256": "85ba342d4a534e1d2fc89814815c6e1204ad3e5d50891b40d2555c35721f5e17"
+    },
+    {
+      "source": "Data/Crop_Calendar_Data_All.xlsx",
+      "destination": "data/raw/Crop_Calendar_Data_All.xlsx",
+      "action": "identical raw file retained once",
+      "sha256": "597f79e0690d5c0fb943e5cdfd506ad738f0aed4b3645fbc7061bdc27b34f435"
+    },
+    {
+      "source": "Data/FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "destination": "data/raw/FSCRD _List of Registered and Realeased Varieties.xlsx",
+      "action": "identical raw file retained once",
+      "sha256": "42ba2c4071b80f4e87d540b6c55829a9c78744a1a62e11d9cd0524a2cdbf3889"
+    },
+    {
+      "source": "Data/Year Book 23-24.pdf",
+      "destination": "data/raw/Year Book 23-24.pdf",
+      "action": "identical raw file retained once",
+      "sha256": "a914e758c592d9ac02a0f5ad93e02634843c339b9fa64e2ec87de88482d045ab"
+    },
+    {
+      "source": "Data/ce0954en.pdf",
+      "destination": "data/raw/ce0954en.pdf",
+      "action": "identical raw file retained once",
+      "sha256": "38a18dfeb2b50dacf08d56f586eabab3b9166762b874139d620be701324dbed5"
+    },
+    {
+      "source": "Data/fpls-16-1696872.pdf",
+      "destination": "data/raw/fpls-16-1696872.pdf",
+      "action": "identical raw file retained once",
+      "sha256": "ef3ee12098cce184dee58158d33676fc18fd2cf06fe3352b64fdedbdc26f526b"
+    },
+    {
+      "source": "Data/merged_agriculture_dataset.csv",
+      "destination": "data/raw/merged_agriculture_dataset.csv",
+      "action": "identical raw file retained once",
+      "sha256": "efb09f346363828c235b3a902e9565312363617764ce00edb40bf160019857d5"
+    },
+    {
+      "source": "SPARQL_Queries/01_planting_on_june_7.rq",
+      "destination": "sparql/queries/01_planting_on_june_7.rq",
+      "action": "identical query retained once",
+      "sha256": "9275dbde2164547480f382322562f0d50ea054cee9bd98b34a8bcb9db453ca7e"
+    },
+    {
+      "source": "SPARQL_Queries/02_calendar_variety_breeder.rq",
+      "destination": "sparql/queries/02_calendar_variety_breeder.rq",
+      "action": "identical query retained once",
+      "sha256": "26256cb7ac8d4850d837899691aa8278fe7d50db84b40d388c7379cca6570657"
+    },
+    {
+      "source": "SPARQL_Queries/03_wheat_variety_details.rq",
+      "destination": "sparql/queries/03_wheat_variety_details.rq",
+      "action": "identical query retained once",
+      "sha256": "05e0d978cd2118ecd182a1c2e80a8967b3205bbaefec70ab16f8e2ddd148b0c2"
+    },
+    {
+      "source": "SPARQL_Queries/04_variety_counts.rq",
+      "destination": "sparql/queries/04_variety_counts.rq",
+      "action": "identical query retained once",
+      "sha256": "5c263b6395203f3d981de8c36b672881b5ff7fba9ab1f212f54f3a19003394d8"
+    },
+    {
+      "source": "SPARQL_Queries/05_inferred_has_variety.rq",
+      "destination": "sparql/queries/05_inferred_has_variety.rq",
+      "action": "identical query retained once",
+      "sha256": "bc60a75e6909dea78b45aac288084d17b2bcb3d0becfde0f7ac0bc51bbe2af92"
+    },
+    {
+      "source": "SPARQL_Queries/06_inferred_cereal_crops.rq",
+      "destination": "sparql/queries/06_inferred_cereal_crops.rq",
+      "action": "identical query retained once",
+      "sha256": "d2b96be18c8c7cb10c182fab6c8ccdbe3e17916fff8db3a78c4bf6f03de7b5e5"
+    },
+    {
+      "source": "SPARQL_Queries/07_qa_disease_mentions.rq",
+      "destination": "sparql/queries/07_qa_disease_mentions.rq",
+      "action": "identical query retained once",
+      "sha256": "8cc586c647e24bf505717e9c8dbb381f30c6ab3e2d1386d1104c9470d8245989"
+    },
+    {
+      "source": "SPARQL_Queries/08_inferred_mentions.rq",
+      "destination": "sparql/queries/08_inferred_mentions.rq",
+      "action": "identical query retained once",
+      "sha256": "76e45d14e847c8f7545f7f469daedb34554c146c63d0cbf80fde1778f1aee972"
+    },
+    {
+      "source": "SPARQL_Queries/09_qa_to_variety_sources.rq",
+      "destination": "sparql/queries/09_qa_to_variety_sources.rq",
+      "action": "identical query retained once",
+      "sha256": "563f8a5e37a5362360038e40415793d845ed8bc4abcbba4701d0d9fa20e69d86"
+    },
+    {
+      "source": "SPARQL_Queries/10_qa_quality_flags.rq",
+      "destination": "sparql/queries/10_qa_quality_flags.rq",
+      "action": "identical query retained once",
+      "sha256": "0a4d43e1b8617bbb8666b368726556665be9dc61b8f8b85598ee7966c3671f95"
+    },
+    {
+      "source": "SPARQL_Queries/11_pdf_provenance.rq",
+      "destination": "sparql/queries/11_pdf_provenance.rq",
+      "action": "identical query retained once",
+      "sha256": "7991b12a5f2f1c229df50beac00203b77137177372362be3f476b1e794e1bb04"
+    },
+    {
+      "source": "SPARQL_Queries/12_report_observations.rq",
+      "destination": "sparql/queries/12_report_observations.rq",
+      "action": "identical query retained once",
+      "sha256": "cb00e82831ffce828e97ee7f04c22e72d06750b7e6b492c9cb367dd89803b1c2"
+    },
+    {
+      "source": "SPARQL_Queries/13_unmatched_calendar_varieties.rq",
+      "destination": "sparql/queries/13_unmatched_calendar_varieties.rq",
+      "action": "identical query retained once",
+      "sha256": "ac642bfe7494258a39ea3fac7cba3ce1b133f111750751def3397734f60d6150"
+    },
+    {
+      "source": "SPARQL_Queries/14_source_coverage.rq",
+      "destination": "sparql/queries/14_source_coverage.rq",
+      "action": "identical query retained once",
+      "sha256": "61230de16eccd100782fb764d47f3896e44795a0a7e9e0c27ecefb10f7ef08bc"
+    },
+    {
+      "source": "SPARQL_Queries/15_wheat_yellow_rust_evidence.rq",
+      "destination": "sparql/queries/15_wheat_yellow_rust_evidence.rq",
+      "action": "identical query retained once",
+      "sha256": "ade3011a4ad8f9fc7e9456063f65e0c60a08439567644f94f35fd1038c9d6bc6"
+    },
+    {
+      "source": "Kisan_Zindabad.zip::Kisan_Zindabad/kisan/visualize.py",
+      "destination": "src/iteration1/legacy/visualize.py",
+      "action": "recovered unique historical generator source from archive",
+      "sha256": "4a4aa8fd3e96c4c8c957e6ab2970ebc144b99d46b9e769538eed65b6782421bc"
+    },
+    {
+      "source": "Kisan_Zindabad.zip::Kisan_Zindabad/kisan/report.py",
+      "destination": "src/iteration1/legacy/report.py",
+      "action": "recovered unique historical generator source from archive",
+      "sha256": "f1ce37f5e18c2f67fa0ce01d2b6e0eed8832805826661328047d0b63c6a0fe06"
+    },
+    {
+      "source": "Kisan_Zindabad.zip::Kisan_Zindabad/scripts/create_report_docx.py",
+      "destination": "src/iteration1/generators/create_report_docx.py",
+      "action": "recovered unique historical generator source from archive",
+      "sha256": "fa5f62846f6b85b343031bbfb06a8226fa69bc6719e7d8c91564df2e39588be0"
+    },
+    {
+      "source": "Kisan_Zindabad.zip::Kisan_Zindabad/scripts/package_submission.py",
+      "destination": "src/iteration1/generators/package_submission.py",
+      "action": "recovered unique historical generator source from archive",
+      "sha256": "a01b5d9e4e3b4a29c828e3cb5e475be7338d2af48c81483afc421638b5cf3ed1"
+    },
+    {
+      "source": "Kisan_Zindabad.zip::Kisan_Zindabad/requirements-report.txt",
+      "destination": "src/iteration1/generators/requirements-report.txt",
+      "action": "recovered unique historical generator source from archive",
+      "sha256": "3acb5625abbe2ea4aae78920b8999c64eee416555e60d38c5c7e6363cc749364"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "Dataset/processed/",
+      "reason": "Generated QA normalization, PDF extraction, and SQLite search index; reproducible using recovered Builder. Current app uses rdf/text_index.jsonl."
+    },
+    {
+      "path": "RDF_Knowledge_Graph/",
+      "reason": "v1.0 instances preserved once as rdf/iteration1/instances_v1_0.ttl.gz; other files are regenerable views."
+    },
+    {
+      "path": "Ontology/",
+      "reason": "v1.0 schema, shapes and with-data ontology already preserved under ontology/archive/."
+    },
+    {
+      "path": "submission_itr1/",
+      "reason": "Duplicate submission tree; only unique report and visualization PDFs recovered."
+    },
+    {
+      "path": "*.zip",
+      "reason": "Nested project/submission snapshots duplicate source and include environments; excluded."
+    },
+    {
+      "path": "dist/ and untitled folder/",
+      "reason": "Empty or metadata-only directories."
+    }
+  ],
+  "adapted_tools": [
+    {
+      "source": "scripts/build_all.py",
+      "replacement": "python -m kisan rebuild-v1; python -m kisan build",
+      "reason": "Original four-command wrapper superseded by the current CLI."
+    },
+    {
+      "source": "scripts/graphdb.py",
+      "replacement": "scripts/graphdb.py",
+      "reason": "Adapted for current file layout, dedicated Iteration 2 repository, both inference modes and guarded replacement."
+    }
+  ],
+  "supplied_briefs": [
+    {
+      "destination": "docs/briefs/project_brief.docx",
+      "sha256": "5c3ffabe97385b6ac1d51eb52d439926712516832574d16e792075deeb605afc"
+    },
+    {
+      "destination": "docs/briefs/iteration2_brief.docx",
+      "sha256": "ac790dd0ea7a4f4f73cb7ccc2efdc97b45040b1bc4f5504e91669678ab649a70"
+    }
+  ],
+  "destination_cleanup": [
+    "Removed .DS_Store files outside runtime environments.",
+    "Moved kisan-website/web to web and removed duplicate website requirements.",
+    "Removed 14 byte-identical historical RDFLib CSV copies; canonical GraphDB CSVs and engine comparison evidence retained.",
+    "Removed duplicate historical visualization PDF.",
+    "Removed obsolete commit-plan schedule; real contribution/submission requirements documented in requirements_checklist.md."
+  ]
+}

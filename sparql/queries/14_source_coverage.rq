@@ -1,0 +1,9 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?sourceName ?recordType (COUNT(DISTINCT ?record) AS ?recordCount)
+WHERE {
+ VALUES ?recordType { kz:QAPair kz:SpreadsheetRow kz:PlantingWindow kz:VarietyRecord kz:DocumentPage kz:DocumentChunk kz:NumericObservation }
+ ?record a ?recordType ; kz:recordOf/rdfs:label ?sourceName .
+} GROUP BY ?sourceName ?recordType ORDER BY ?sourceName ?recordType

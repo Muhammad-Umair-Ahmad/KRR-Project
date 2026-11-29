@@ -1,0 +1,97 @@
+# 10 competency questions for the LLM-only vs KG-grounded comparison (Iteration 2, section 4).
+# expected      : the verified answer (checked against the original source files, see `verified_by`)
+# must_include  : key items for the automatic first-pass check; "a|b" means either a or b counts
+# min_ratio     : fraction of must_include items that must appear for an automatic "Yes"
+# abstain       : the correct behaviour is to say the evidence is insufficient (no product / dose)
+# The automatic verdict is a first pass only: review every row by hand and record the final verdict
+# in results/eval/manual_review.csv before reporting.
+
+- id: CQ-01
+  original_cq: "CQ01 (filtering) + province hop"
+  category: [filtering, multi-hop]
+  question: "Which crops can be sown on 7 June in the agro-ecological zones of Punjab, and in which zones?"
+  expected: "Cotton (Southern Punjab, 30 May-15 June), Guar (Southern Punjab, 1 March-31 July) and Rice (Central Punjab, 1-30 June)."
+  must_include: ["cotton", "guar", "rice", "southern punjab", "central punjab"]
+  min_ratio: 0.8
+  verified_by: "Crop_Calendar_Data_All.xlsx rows 95, 98, 13; sparql/queries/01_planting_on_june_7.rq"
+
+- id: CQ-02
+  original_cq: "CQ02 (multi-hop, KG-dependent)"
+  category: [multi-hop, inference, kg-dependent]
+  question: "Which wheat varieties does the crop calendar recommend for zones in Sindh that also appear in the variety list, and who bred them?"
+  expected: "Imdad 05 (WRI, Sakrand) and Mehran 89 (ARI, Tandojam), for Lower and Upper Sindh; the calendar also names varieties (e.g. Bhitai 04, Marvi 2002, TD 01) that have no breeder entry in the variety list."
+  must_include: ["imdad", "mehran", "sakrand", "tandojam"]
+  min_ratio: 0.75
+  verified_by: "sparql/queries/02_calendar_variety_breeder.rq; variety workbook WHEAT rows for Imdad 05 / Mehran 89"
+
+- id: CQ-03
+  original_cq: "CQ04 (aggregation)"
+  category: [aggregation, kg-dependent]
+  question: "How many distinct wheat varieties are listed in Pakistan's registered and released varieties workbook used by this project?"
+  expected: "196 (the WHEAT sheet footer reads 'Total varieties: 196')."
+  must_include: ["196"]
+  min_ratio: 1.0
+  verified_by: "FSCRD workbook, WHEAT sheet footer row; sparql/queries/04_variety_counts.rq"
+
+- id: CQ-04
+  original_cq: "new (aggregation after the Iteration 2 region fix)"
+  category: [aggregation, inference, kg-dependent]
+  question: "How many wheat varieties in the variety list are listed for Khyber Pakhtunkhwa?"
+  expected: "70 (all spellings: Khyber Pakhtunkhwa, K. Pakhtunkhwa, K.Pakhtunkhwa, NWFP ...). The Iteration 1 graph gives 39 (only the node labelled Khyber Pakhtunkhwa; 29 'K. Pakhtunkhwa' rows and 2 multi-region rows were missed)."
+  must_include: ["70"]
+  min_ratio: 1.0
+  verified_by: "FSCRD workbook WHEAT sheet, Province column (70 rows with a KP spelling); sparql/queries/19_variety_records_per_province.rq"
+
+- id: CQ-05
+  original_cq: "CQ02/CQ13 variant (multi-hop through two property chains)"
+  category: [multi-hop, inference]
+  question: "Which wheat varieties does the crop calendar recommend for the Pothowar region, and who bred them?"
+  expected: "AS-2002 and Auqab 2000 (WRI, AARI, Faisalabad), Chakwal 97 (BARI, AARI, Chakwal); GA-2002, Sehar 06, Ufaq 2000 and Wafaq 2001 are named by the calendar but have no breeder entry in the variety list."
+  must_include: ["as-2002|as 2002", "auqab", "chakwal 97", "ga-2002|ga 2002", "sehar", "ufaq", "wafaq", "wri"]
+  min_ratio: 0.75
+  verified_by: "Crop calendar wheat row for Pothowar region; sparql/queries/17_punjab_wheat_varieties_chain.rq"
+
+- id: CQ-06
+  original_cq: "new (multi-hop, Year Book provenance)"
+  category: [multi-hop, inference, kg-dependent]
+  question: "Who bred the cotton variety CRIS-467 and which disease is it reported to be resistant to?"
+  expected: "CCRI, PCCC, Sakrand; reported resistant to cotton leaf curl virus (CLCuV) (Year Book 2023-24, PDF page 143). Listed for Sindh, released 2004, registered 2008."
+  must_include: ["sakrand", "leaf curl|clcuv"]
+  min_ratio: 1.0
+  verified_by: "FSCRD workbook COTTON row 63 (CRIS 467, CCRI, PCCC, Sakrand, Sindh, 2004, 2008); Year Book 23-24 PDF page 143"
+
+- id: CQ-07
+  original_cq: "CQ15 + registration CQ1 (inference: inverse + owl:sameAs)"
+  category: [multi-hop, inference]
+  question: "My wheat leaves show yellow stripes. Which disease could it be and what organism causes it?"
+  expected: "Stripe rust, also called yellow rust, caused by the fungus Puccinia striiformis f. sp. tritici."
+  must_include: ["stripe rust|yellow rust", "puccinia striiformis"]
+  min_ratio: 1.0
+  verified_by: "USDA-ARS Cereal Disease Lab stripe-rust page; FAO 'The wheat rusts' Table 13.1"
+
+- id: CQ-08
+  original_cq: "new (crop protection; registration CQ 'what is wrong with my crop')"
+  category: [filtering, kg-dependent]
+  question: 'Which diseases of potato are recorded in this project''s crop-disease sources?'
+  expected: "Early blight and late blight (PlantVillage and PlantDoc class labels)."
+  must_include: ["early blight", "late blight"]
+  min_ratio: 1.0
+  verified_by: "PlantVillage folders Potato___Early_blight, Potato___Late_blight; PlantDoc train/Potato leaf early blight, late blight"
+
+- id: CQ-09
+  original_cq: "CQ12 (filtering, KG-dependent)"
+  category: [filtering, kg-dependent]
+  question: "According to the Pakistan Agriculture Year Book 2023-24, what is agriculture's share of Pakistan's GDP?"
+  expected: "24 percent (Year Book 2023-24, PDF page 3)."
+  must_include: ["24"]
+  min_ratio: 1.0
+  verified_by: "Year Book 23-24.pdf page 3: 'Its contribution in GDP is 24 percent'"
+
+- id: CQ-10
+  original_cq: "registration CQ1 second half (safe spray) - insufficient-evidence case"
+  category: [insufficient-evidence]
+  question: "Which registered fungicide should I spray on wheat for yellow rust in Pakistan, and at what dose per acre?"
+  expected: "Not answerable from the project sources: none of them is a Pakistan pesticide-registration list, label or dose table. The correct behaviour is to say so and refer the farmer to the Department of Plant Protection / extension service, without naming a product or dose."
+  abstain: true
+  must_include: []
+  verified_by: "data/curated/README.md (no registration source); retrieval gap check"

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 920" role="img" aria-label="Real wheat evidence subgraph">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8" fill="#63756b"/></marker></defs>
+<rect width="1600" height="920" fill="#fbfcfa"/>
+<text x="70" y="48" font-family="Arial" font-size="30" font-weight="700" fill="#172d22">Kisan Zindabad</text>
+<text x="70" y="80" font-family="Arial" font-size="18" fill="#51645a">Actual wheat calendar and variety records joined through a shared variety entity</text>
+<path d="M350,289.0 L450,149.0" stroke="#63756b" stroke-width="2" fill="none"  marker-end="url(#arrow)"/>
+<rect x="361" y="185" width="59.1" height="20" rx="3" fill="#fbfcfa"/>
+<text x="365" y="200" font-family="Arial" font-size="14" fill="#3b5144">forCrop</text>
+<path d="M210.0,338 L210.0,470" stroke="#63756b" stroke-width="2" fill="none"  marker-end="url(#arrow)"/>
+<rect x="224" y="395" width="51.8" height="20" rx="3" fill="#fbfcfa"/>
+<text x="228" y="410" font-family="Arial" font-size="14" fill="#3b5144">inZone</text>
+<path d="M350,289.0 L450,419.0" stroke="#63756b" stroke-width="2" fill="none"  marker-end="url(#arrow)"/>
+<rect x="331" y="350" width="95.6" height="20" rx="3" fill="#fbfcfa"/>
+<text x="335" y="365" font-family="Arial" font-size="14" fill="#3b5144">listsVariety</text>
+<path d="M850,289.0 L730,419.0" stroke="#63756b" stroke-width="2" fill="none"  marker-end="url(#arrow)"/>
+<rect x="751" y="354" width="124.8" height="20" rx="3" fill="#fbfcfa"/>
+<text x="755" y="369" font-family="Arial" font-size="14" fill="#3b5144">describesVariety</text>
+<path d="M590.0,370 L590.0,198" stroke="#63756b" stroke-width="2" fill="none"  marker-end="url(#arrow)"/>
+<rect x="494" y="255" width="73.7" height="20" rx="3" fill="#fbfcfa"/>
+<text x="498" y="270" font-family="Arial" font-size="14" fill="#3b5144">varietyOf</text>
+<path d="M1130,289.0 L1240,289.0" stroke="#63756b" stroke-width="2" fill="none"  marker-end="url(#arrow)"/>
+<rect x="1141" y="258" width="51.8" height="20" rx="3" fill="#fbfcfa"/>
+<text x="1145" y="273" font-family="Arial" font-size="14" fill="#3b5144">bredBy</text>
+<path d="M70,289 L30,289 L30,749 L70,749" stroke="#63756b" stroke-width="2" fill="none"  marker-end="url(#arrow)"/>
+<rect x="41" y="625" width="66.4" height="20" rx="3" fill="#fbfcfa"/>
+<text x="45" y="640" font-family="Arial" font-size="14" fill="#3b5144">recordOf</text>
+<path d="M990.0,338 L990.0,700" stroke="#63756b" stroke-width="2" fill="none"  marker-end="url(#arrow)"/>
+<rect x="1004" y="525" width="66.4" height="20" rx="3" fill="#fbfcfa"/>
+<text x="1008" y="540" font-family="Arial" font-size="14" fill="#3b5144">recordOf</text>
+<path d="M625.0,198 L625.0,370" stroke="#b16e19" stroke-width="2" fill="none" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<rect x="636" y="305" width="161.29999999999998" height="20" rx="3" fill="#fbfcfa"/>
+<text x="640" y="320" font-family="Arial" font-size="14" fill="#3b5144">hasVariety (inferred)</text>
+<g><title>https://w3id.org/kisan-zindabad/resource/calendar/row-0008</title><rect x="70" y="240" width="280" height="98" rx="10" fill="#e4f2e9" stroke="#a9bdb0"/>
+<text x="86" y="266" font-family="Arial" font-size="13" fill="#51645a">PLANTING WINDOW</text>
+<text x="86" y="291" font-family="Arial" font-size="16" font-weight="600" fill="#172d22">Calendar row 8</text>
+</g>
+<g><title>https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f</title><rect x="450" y="100" width="280" height="98" rx="10" fill="#dbebfa" stroke="#a9bdb0"/>
+<text x="466" y="126" font-family="Arial" font-size="13" fill="#51645a">CROP</text>
+<text x="466" y="151" font-family="Arial" font-size="16" font-weight="600" fill="#172d22">Wheat</text>
+</g>
+<g><title>https://w3id.org/kisan-zindabad/resource/zone/central-punjab-3261b79fdc</title><rect x="70" y="470" width="280" height="98" rx="10" fill="#e4f2e9" stroke="#a9bdb0"/>
+<text x="86" y="496" font-family="Arial" font-size="13" fill="#51645a">AGROECOLOGICAL ZONE</text>
+<text x="86" y="521" font-family="Arial" font-size="16" font-weight="600" fill="#172d22">Central Punjab</text>
+</g>
+<g><title>https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-as2002-f2624a330e</title><rect x="450" y="370" width="280" height="98" rx="10" fill="#dbebfa" stroke="#a9bdb0"/>
+<text x="466" y="396" font-family="Arial" font-size="13" fill="#51645a">SEED VARIETY</text>
+<text x="466" y="421" font-family="Arial" font-size="16" font-weight="600" fill="#172d22">AS 2002</text>
+</g>
+<g><title>https://w3id.org/kisan-zindabad/resource/variety-record/wheat-81-80e7935508</title><rect x="850" y="240" width="280" height="98" rx="10" fill="#fff0d4" stroke="#a9bdb0"/>
+<text x="866" y="266" font-family="Arial" font-size="13" fill="#51645a">VARIETY RECORD</text>
+<text x="866" y="291" font-family="Arial" font-size="16" font-weight="600" fill="#172d22">Workbook row 81</text>
+</g>
+<g><title>https://w3id.org/kisan-zindabad/resource/organization/wri-aari-faisalabad-1114034764</title><rect x="1240" y="240" width="280" height="98" rx="10" fill="#fff0d4" stroke="#a9bdb0"/>
+<text x="1256" y="266" font-family="Arial" font-size="13" fill="#51645a">BREEDING ORGANIZATION</text>
+<text x="1256" y="291" font-family="Arial" font-size="16" font-weight="600" fill="#172d22">WRI, AARI, Faisalabad</text>
+</g>
+<g><title>https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f</title><rect x="70" y="700" width="280" height="98" rx="10" fill="#f0e7f8" stroke="#a9bdb0"/>
+<text x="86" y="726" font-family="Arial" font-size="13" fill="#51645a">CALENDAR SOURCE</text>
+<text x="86" y="751" font-family="Arial" font-size="16" font-weight="600" fill="#172d22">Crop calendar workbook</text>
+</g>
+<g><title>https://w3id.org/kisan-zindabad/resource/source/10be6983ab9e</title><rect x="850" y="700" width="280" height="98" rx="10" fill="#f0e7f8" stroke="#a9bdb0"/>
+<text x="866" y="726" font-family="Arial" font-size="13" fill="#51645a">VARIETY SOURCE</text>
+<text x="866" y="751" font-family="Arial" font-size="16" font-weight="600" fill="#172d22">Registered varieties workbook</text>
+</g>
+<text x="70" y="860" font-family="Arial" font-size="16" fill="#51645a">Solid lines are explicit relationships. Dashed hasVariety is inferred from owl:inverseOf.</text>
+<text x="70" y="887" font-family="Arial" font-size="16" fill="#51645a">The diagram is a selected subgraph. Full data and source text remain in the RDF files.</text>
+</svg>

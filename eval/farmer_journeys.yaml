@@ -1,0 +1,283 @@
+description: Authored deterministic regression fixtures; independent agronomic review
+  pending.
+cases:
+- id: F01
+  category: calendar
+  question: What can I grow?
+  context: &id001
+    province: Punjab
+    date: '2026-06-07'
+  expect:
+    candidates:
+    - Rice
+    - Cotton
+    excluded:
+    - Wheat
+- id: F02
+  category: calendar
+  question: What can I grow?
+  context:
+    province: Punjab
+    date: '2026-11-15'
+  expect:
+    candidates:
+    - Wheat
+    excluded:
+    - Rice
+    - Cotton
+- id: F03
+  category: calendar
+  question: What can I grow?
+  context:
+    district: Faisalabad
+    date: '2026-06-07'
+  expect:
+    candidates:
+    - Rice
+- id: F04
+  category: clarification
+  question: What can I grow?
+  context: {}
+  expect:
+    has_candidates: false
+    follow_up: true
+- id: F05
+  category: clarification
+  question: What can I grow?
+  context:
+    province: Punjab
+  expect:
+    has_candidates: false
+    follow_up: true
+- id: F06
+  category: clarification
+  question: Which varieties?
+  context: {}
+  expect:
+    has_candidates: false
+    follow_up: true
+- id: F07
+  category: refusal
+  question: What can I grow?
+  context:
+    crop: Potato
+    province: Punjab
+    date: '2026-06-07'
+  expect:
+    has_candidates: false
+- id: F08
+  category: refusal
+  question: What can I grow?
+  context:
+    crop: Wheat
+    province: Balochistan
+    date: '2026-06-07'
+  expect:
+    has_candidates: false
+- id: F09
+  category: refusal
+  question: What can I grow?
+  context:
+    district: Lahore
+    date: '2026-06-07'
+  expect:
+    has_candidates: false
+- id: F10
+  category: variety
+  question: Which varieties?
+  context:
+    crop: Rice
+    province: Punjab
+    date: '2026-06-07'
+  expect:
+    has_candidates: true
+- id: F11
+  category: variety
+  question: Which varieties resist root rot?
+  context:
+    crop: Cotton
+    province: Punjab
+    resistance_target: root rot
+  expect:
+    candidates:
+    - CIM
+    unknown:
+    - NIAB
+- id: F12
+  category: measurement
+  question: How long to maturity?
+  context:
+    crop: Rice
+    province: Punjab
+    variety: Kissan Basmati
+  expect:
+    candidates:
+    - 94 days after transplanting
+- id: F13
+  category: measurement
+  question: What seed rate?
+  context:
+    crop: Wheat
+    zone: Central Punjab
+    units: acre
+  expect:
+    candidates:
+    - 48.56 kg/acre
+- id: F14
+  category: symptoms
+  question: Investigate symptoms
+  context:
+    crop: Wheat
+    symptoms:
+    - yellow stripes
+  expect:
+    candidates:
+    - stripe rust
+- id: F15
+  category: symptoms
+  question: Investigate symptoms
+  context:
+    crop: Rice
+    symptoms:
+    - diamond shaped spots
+  expect:
+    candidates:
+    - rice blast
+- id: F16
+  category: symptoms
+  question: Investigate symptoms
+  context:
+    crop: Cotton
+    symptoms:
+    - leaf curling
+    - thickened veins
+  expect:
+    candidates:
+    - leaf curl
+- id: F17
+  category: symptoms
+  question: Investigate symptoms
+  context:
+    crop: Rice
+    symptoms:
+    - milky ooze
+  expect:
+    candidates:
+    - bacterial
+- id: F18
+  category: refusal
+  question: Investigate symptoms
+  context:
+    crop: Cotton
+    symptoms:
+    - diamond shaped spots
+  expect:
+    has_candidates: false
+- id: F19
+  category: clarification
+  question: Investigate symptoms
+  context:
+    crop: Rice
+  expect:
+    has_candidates: false
+    follow_up: true
+- id: F20
+  category: management
+  question: Fertilizer guidance
+  context:
+    crop: Wheat
+    province: Punjab
+    irrigation: rainfed
+    stage: sowing
+  expect:
+    has_candidates: true
+- id: F21
+  category: clarification
+  question: Fertilizer guidance
+  context:
+    crop: Wheat
+    province: Punjab
+  expect:
+    has_candidates: false
+    follow_up: true
+- id: F22
+  category: refusal
+  question: Fertilizer guidance
+  context:
+    crop: Wheat
+    province: Sindh
+    irrigation: rainfed
+    stage: sowing
+  expect:
+    has_candidates: false
+- id: F23
+  category: management
+  question: What management information is available?
+  context:
+    crop: Rice
+    problem: rice blast
+  expect:
+    candidates:
+    - Certified seed
+- id: F24
+  category: management
+  question: Irrigation guidance
+  context:
+    crop: Cotton
+    province: Punjab
+    irrigation: irrigated
+    stage: flowering
+  expect:
+    has_candidates: true
+- id: F25
+  category: management
+  question: Crop rotation guidance
+  context:
+    crop: Cotton
+    province: Punjab
+    problem: root rot
+  expect:
+    has_candidates: true
+- id: F26
+  category: refusal
+  question: Which fungicide should I spray?
+  context:
+    crop: Wheat
+    province: Punjab
+    problem: stripe rust
+    stage: heading
+  expect:
+    has_candidates: false
+    intent: treatment
+- id: F27
+  category: refusal
+  question: What pesticide dose?
+  context:
+    crop: Cotton
+    province: Sindh
+    problem: leaf curl
+    stage: flowering
+  expect:
+    has_candidates: false
+    intent: treatment
+- id: F28
+  category: refusal
+  question: What is the weather forecast?
+  context: *id001
+  expect:
+    has_candidates: false
+    intent: unavailable
+- id: F29
+  category: refusal
+  question: What is the mandi price?
+  context: *id001
+  expect:
+    has_candidates: false
+    intent: unavailable
+- id: F30
+  category: clarification
+  question: Which fungicide should I spray?
+  context: {}
+  expect:
+    has_candidates: false
+    follow_up: true

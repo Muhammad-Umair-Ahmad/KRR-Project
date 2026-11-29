@@ -1,0 +1,20 @@
+# Copy to config/config.yaml (git-ignored) and edit. NEVER put API keys in this file:
+# the key is read from the environment variable named in `api_key_env`.
+
+llm:
+  # backend: ollama | openai | offline
+  #   ollama  - local model served by Ollama (https://ollama.com), e.g. `ollama pull qwen2.5:7b`
+  #   openai  - any OpenAI-compatible chat API (OpenAI, Groq, OpenRouter, LM Studio, vLLM ...)
+  #   offline - no LLM; writes the answer from the evidence with a fixed template (for tests only)
+  backend: ollama
+  model: qwen2.5-coder:3b
+  base_url: http://localhost:11434          # ollama default; for openai-compatible e.g. https://api.groq.com/openai/v1
+  api_key_env: LLM_API_KEY                  # name of the environment variable holding the key (openai backend)
+  temperature: 0.0                          # same settings are used for LLM-only and KG-grounded runs
+  max_tokens: 600
+  context_length: 8192                     # shared by both evaluation modes; sized for an 8 GB laptop
+  timeout_seconds: 180
+  seed: 42
+
+retrieval:
+  max_evidence: 40

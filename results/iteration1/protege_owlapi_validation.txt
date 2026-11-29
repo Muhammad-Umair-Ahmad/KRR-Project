@@ -1,0 +1,11 @@
+/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/scripts/ValidateOntology.java:21: warning: [deprecation] ReasonerFactory in Reasoner has been deprecated
+        OWLReasoner reasoner = new Reasoner.ReasonerFactory().createReasoner(ontology);
+                                           ^
+1 warning
+file=/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/Ontology/kisan_zindabad_with_data.owl
+classes=22
+object_properties=21
+individuals=3241
+owl2_dl_profile=true
+hermit_consistent=true
+hermit_unsatisfiable_named_classes=0

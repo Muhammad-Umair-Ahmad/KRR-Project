@@ -1,0 +1,8 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?qa ?question ?flags
+WHERE { ?qa a kz:QAPair ; kz:question ?question ; kz:qualityFlags ?flags .
+ FILTER(REGEX(?flags, "weather-template|encoding-review")) }
+ORDER BY ?qa LIMIT 50

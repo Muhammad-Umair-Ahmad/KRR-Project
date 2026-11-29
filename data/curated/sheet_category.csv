@@ -1,0 +1,15 @@
+sheet_name,category
+WHEAT,CerealCrop
+RICE,CerealCrop
+Barley,CerealCrop
+MAIZE (GRAIN) ,CerealCrop
+PULSES,PulseCrop
+OIL SEEDS,OilseedCrop
+VEGETABLES,VegetableCrop
+Fruit varieties ,FruitCrop
+Fodder Crops,FodderCrop
+Fiber Crop,FibreCrop
+COTTON,FibreCrop
+SUGARCANE,SugarCrop
+MEDICINAL CROPS,MedicinalCrop
+Flower varities,FlowerCrop

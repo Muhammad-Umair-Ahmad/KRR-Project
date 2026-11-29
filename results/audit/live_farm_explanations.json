@@ -1,0 +1,647 @@
+{
+  "model": "ollama:qwen2.5-coder:3b",
+  "purpose": "Two live explanation execution samples; not a representative accuracy benchmark.",
+  "samples": [
+    {
+      "question": "What can I grow?",
+      "intent": "crops",
+      "decision": "Calendar crop candidates:\n- Rice: A source-listed window in the selected geography includes the requested date. [E5]\n- Cotton: A source-listed window in the selected geography includes the requested date. [E6]\n1 candidate(s) excluded by the stated criteria; see why-not explanations.",
+      "explanation": {
+        "status": "evidence_fallback",
+        "text": "The calendar lists Rice in Central Punjab from 1 June to 30 June. [E5]\nThe calendar lists Cotton in Southern Punjab from 30 May to 15 June. [E6]\nThe calendar lists Wheat in Southern irrigated Plain from 1 November to 15 December. [E1]\nThe calendar lists Wheat in Central Punjab from 1 November to 15 December. [E2]\nThe calendar lists Wheat in Pothowar region from 1 November to 15 December. [E3]\nThe calendar lists Wheat in Pothowar region from 20 October to 15 November. [E4]",
+        "model": "source evidence renderer",
+        "attempted_model": "ollama:qwen2.5-coder:3b",
+        "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"You can grow Rice and Cotton.\",\n      \"evidence_ids\": [\"E5\", \"E6\"]\n    }\n  ],\n  \"limitations\": []\n}",
+        "rejected_narrative": "You can grow Rice and Cotton. [E5][E6]",
+        "validation": "Novel model claims were not certified as entailed; the decision and original evidence are retained."
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "statement": "The calendar lists Wheat in Southern irrigated Plain from 1 November to 15 December.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 7",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "11",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "12",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "350",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/southern-irrigated-plain-79d9565937",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "306",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E2",
+          "statement": "The calendar lists Wheat in Central Punjab from 1 November to 15 December.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 8",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/central-punjab-3261b79fdc",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "11",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "12",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "350",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "306",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E3",
+          "statement": "The calendar lists Wheat in Pothowar region from 1 November to 15 December.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 9",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "11",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "12",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "350",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "306",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/pothowar-region-52ee592c91",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E4",
+          "statement": "The calendar lists Wheat in Pothowar region from 20 October to 15 November.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 10",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "294",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "20",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "320",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/pothowar-region-52ee592c91",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "10",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "11",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E5",
+          "statement": "The calendar lists Rice in Central Punjab from 1 June to 30 June.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 13",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/rice-1b9bc7b737",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "182",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "6",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "6",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/central-punjab-3261b79fdc",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "153",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "30",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E6",
+          "statement": "The calendar lists Cotton in Southern Punjab from 30 May to 15 June.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 95",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/southern-punjab-b9de643af0",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "6",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/cotton-38ba214454",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "151",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "30",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "167",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "5",
+              "explicit",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "My rice leaves have diamond shaped spots",
+      "intent": "diagnose",
+      "decision": "Possible recorded causes:\n- rice blast: 1 recorded symptom association(s) match the reported crop and observations. [E1]\nMissing or limited evidence: Symptoms may have other causes; confirmation requires field assessment.\nFollow-up: Do you also see neck lesions?\nFollow-up: Which plant part is affected?",
+      "explanation": {
+        "status": "evidence_fallback",
+        "text": "Rice blast can produce diamond-shaped leaf lesions with a yellow halo. [E1]",
+        "model": "source evidence renderer",
+        "attempted_model": "ollama:qwen2.5-coder:3b",
+        "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"The diamond-shaped leaf lesions on your rice leaves are likely caused by rice blast.\",\n      \"evidence_ids\": [\"E1\"]\n    },\n    {\n      \"text\": \"Symptoms may have other causes; confirmation requires field assessment.\",\n      \"evidence_ids\": [\"E1\"]\n    }\n  ],\n  \"limitations\": [\n    \"Symptoms may have other causes; confirmation requires field assessment.\"\n  ]\n}",
+        "rejected_narrative": "The diamond-shaped leaf lesions on your rice leaves are likely caused by rice blast. [E1]\nSymptoms may have other causes; confirmation requires field assessment. [E1]\nSymptoms may have other causes; confirmation requires field assessment.",
+        "validation": "Novel model claims were not certified as entailed; the decision and original evidence are retained."
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "statement": "Rice blast can produce diamond-shaped leaf lesions with a yellow halo.",
+          "kind": "inferred",
+          "source": "UC Davis Rice Blast Fact Sheet 10",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast",
+          "url": "https://agronomy-rice.ucdavis.edu/sites/g/files/dgvnsk11966/files/inline-files/363938.pdf",
+          "locator": "Page 1: The Pathogen",
+          "edition": "2020",
+          "checked_on": "2026-11-29T00:00:00",
+          "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+          "rule": "rdfs9-subclass",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+              "supports",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/claimScope",
+              "general",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/recordOf",
+              "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/excerpt",
+              "Paraphrase: Rice blast can produce diamond-shaped leaf lesions with a yellow halo.",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/claimType",
+              "symptom",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+              "source-checked",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+              "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+              "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+              "inferred",
+              "rdfs9-subclass"
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "http://www.w3.org/ns/prov#wasDerivedFrom",
+              "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/rice-1b9bc7b737",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+              "Page 1: The Pathogen",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/claimSymptom",
+              "https://w3id.org/kisan-zindabad/resource/symptom/diamond-shaped-lesions-ccd37a58e0",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/claimKey",
+              "rice/symptom/rice blast",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/claimText",
+              "Rice blast can produce diamond-shaped leaf lesions with a yellow halo.",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/plantPart",
+              "leaf",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+              "https://w3id.org/kisan-zindabad/resource/disease/rice-blast-0a86d63674",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC033",
+              "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+              "2026-11-29T00:00:00",
+              "explicit",
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

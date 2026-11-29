@@ -1,0 +1,8 @@
+crop_label,category,basis
+Cabbage,VegetableCrop,manual: calendar-only crop with no variety-workbook sheet
+Mustard,OilseedCrop,manual: calendar-only crop; workbook lists Rapeseed/Mustard under OIL SEEDS
+Watermelon,VegetableCrop,manual: calendar-only crop; workbook lists other melons under VEGETABLES
+Sweet corn,CerealCrop,iteration-1 explicit CerealCrop typing kept
+Millet,CerealCrop,iteration-1 explicit CerealCrop typing kept (also FodderCrop by workbook sheet)
+Oats,CerealCrop,iteration-1 explicit CerealCrop typing kept (also FodderCrop by workbook sheet)
+Sorghum,CerealCrop,iteration-1 explicit CerealCrop typing kept (also FodderCrop by workbook sheet)

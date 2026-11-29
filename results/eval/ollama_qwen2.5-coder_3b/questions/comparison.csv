@@ -1,0 +1,83 @@
+CQ,question,expected,llm_only,kg_grounded,correct_A,correct_B,check_A,check_B,answer_model_B,generation_note_B,evidence_A,evidence_B,unsupported_numbers_A,unsupported_numbers_B,cited_B,unknown_citations_B,evidence_items_B,gaps_B,category,seconds
+CQ01,"Which crops have a source-listed sowing window covering June 7, and in which zones?","The stored June 7 windows include Cotton, Guar and Rice in source-listed zones. No weather-based suitability is implied.","The crops with a source-listed sowing window covering June 7 are:
+
+1. Wheat
+2. Barley
+3. Maize
+4. Sorghum
+5. Rice
+6. Millet
+7. Jowar
+8. Bajra
+9. Gram
+10. Jute
+11. Cotton
+12. Sugarcane
+13. Oilseeds (pulses)
+14. Sunflower
+15. Mustard
+16. Sesame
+17. Groundnut
+18. Peas
+19. Beans
+20. Cereals (other than wheat, barley, maize, sorghum, rice, millet, jowar, bajra, gram, jute, cotton, sugarcane, oilseeds, sunflower, mustard, sesame, groundnut, peas, and beans)
+
+These crops are typically sownable in the following zones:
+
+- Zone 1: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 2: North-West Frontier Province, Balochistan, and Khyber Pakhtunkhwa
+- Zone 3: Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 4: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 5: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 6: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 7: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 8: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 9: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 10: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 11: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 12: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 13: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 14: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 15: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 16: Punjab, Sindh, Balochistan, and Khyber Pakhtunkhwa
+- Zone 17: Punjab, Sindh, Balochistan","Cotton has a source-listed sowing window covering June 7 in Lower Sindh, Southern Punjab, and Upper Sindh zones. [E1][E2][E3]
+Guar has a source-listed sowing window covering June 7 in Southern Punjab zone. [E4]",No,No,"2/3 key items: ['cotton', 'rice']","2/3 key items: ['cotton', 'guar']",ollama:qwen2.5-coder:3b,,No,Yes,"[""1"", ""10"", ""11"", ""12"", ""13"", ""14"", ""15"", ""16"", ""17"", ""18"", ""19"", ""2"", ""20"", ""3"", ""4"", ""5"", ""6"", ""8"", ""9""]",[],"[""E1"", ""E2"", ""E3"", ""E4""]",[],11,[],filtering,23.4
+CQ02,"Which wheat varieties listed in a calendar window also occur in the variety workbook, and who bred them?","Calendar/workbook joins include AS-2002 and Auqab 2000 (WRI, AARI, Faisalabad), Chakwal 97 (BARI, AARI, Chakwal), Imdad 05 (WRI, Sakrand) and Mehran 89 (ARI, Tandojam).","I'm sorry, but I don't have access to a specific calendar window or variety workbook to provide you with the information you're looking for. However, I can tell you that wheat varieties are often bred by plant breeders who work for agricultural research institutions, universities, or private companies. They use techniques such as crossbreeding, mutation breeding, and genetic engineering to develop new varieties that are more resistant to pests, diseases, and environmental stresses, as well as more productive and nutritious.","The wheat varieties listed in the calendar window also occur in the variety workbook. [E1][E2][E3][E4][E5][E6][E7][E8][E9][E10][E11][E12][E13][E14][E15][E16][E17][E18][E19][E20][E21][E22][E23]
+The breeder for all listed varieties is WRI, AARI, and Faisalabad. [E1][E2][E3][E4][E5][E6][E7][E8][E9][E10][E11][E12][E13][E14][E15][E16][E17][E18][E19][E20][E21][E22][E23]",No,No,0/5 key items: [],0/5 key items: [],ollama:qwen2.5-coder:3b,,No,Yes,[],[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8"", ""E9"", ""E10"", ""E11"", ""E12"", ""E13"", ""E14"", ""E15"", ""E16"", ""E17"", ""E18"", ""E19"", ""E20"", ""E21"", ""E22"", ""E23""]",[],23,[],"multi-hop, kg-dependent",16.9
+CQ03,"Which wheat varieties are listed, with their status and optional registration year?",The workbook contains 196 wheat varieties; entries have preserved rec/disc/unknown status and optional registration year. Display may be limited to recent examples.,"I'm sorry, but I don't have real-time access to specific agricultural databases or information about wheat varieties in Pakistan. To provide accurate and up-to-date information, I would need to consult with a local agricultural extension service, a government agricultural department, or a reliable agricultural research institution in Pakistan. They would have the most current and detailed information on wheat varieties, their status, and any registration years.","The variety workbook lists 196 distinct Wheat varieties. [E1]
+Wheat variety Fakhre NIFA 2023: status rec, released 2023, bred by NIFA Peshawar, listed for Khyber Pakhtunkhwa. [E2]
+Wheat variety Khyber-2023: status rec, released 2023, bred by CCRI Pirsabak, listed for Khyber Pakhtunkhwa. [E3]
+Wheat variety Mansehra-I: status rec, released 2023, bred by ARS Baffa, Manshera, listed for Khyber Pakhtunkhwa. [E4]
+Wheat variety Pirsabak-2023: status rec, released 2023, bred by CCRI Pirsabak, listed for Khyber Pakhtunkhwa. [E5]
+Wheat variety Wafaq-2023: status rec, released 2023, bred by NARC Islamabad, listed for Islamabad Capital Territory. [E6]
+Wheat variety Taskeen-2022: status rec, released 2022, bred by CCRI, Pirsabak, Nowshera, listed for Khyber Pakhtunkhwa. [E7]
+Wheat variety 16C038: status rec, released 2021, bred by BARI, Chakwal, listed for Punjab. [E8]",No,Yes,0/2 key items: [],"2/2 key items: ['196', 'rec']",ollama:qwen2.5-coder:3b,,No,Yes,[],[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8""]",[],16,[],"basic, optional",18.3
+CQ04,How many distinct listed varieties occur for each crop and source status code?,Counts are grouped by crop and source status; Wheat has 174 rec and 22 disc varieties; Cotton has 205 rec varieties. Full groups are in sparql/queries/04_variety_counts.rq outputs.,"I'm sorry, but I don't have specific data on the number of distinct listed varieties for each crop and source status code in Pakistan. This information would typically be available from agricultural databases or reports from the Pakistan Agricultural Research Council (PARC) or other relevant government agencies. To get accurate and up-to-date information, I would recommend checking with these organizations or consulting with a local agricultural extension service.","There are 40 distinct listed varieties for each crop. [E1][E2][E3][E4][E5][E6][E7][E8][E9][E10][E11][E12][E13][E14][E15][E16][E17][E18][E19][E20][E21][E22][E23][E24][E25][E26][E27][E28][E29][E30][E31][E32][E33][E34][E35][E36][E37][E38][E39][E40]
+The knowledge graph does not contain enough evidence to answer the question for crops with unknown status codes.
+
+Missing evidence or scope limits: showing 40 of 105 matching evidence items; narrow the crop or location for the complete list.",No,No,1/4 key items: ['rec'],0/4 key items: [],ollama:qwen2.5-coder:3b,,No,Yes,[],"[""105"", ""40""]","[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8"", ""E9"", ""E10"", ""E11"", ""E12"", ""E13"", ""E14"", ""E15"", ""E16"", ""E17"", ""E18"", ""E19"", ""E20"", ""E21"", ""E22"", ""E23"", ""E24"", ""E25"", ""E26"", ""E27"", ""E28"", ""E29"", ""E30"", ""E31"", ""E32"", ""E33"", ""E34"", ""E35"", ""E36"", ""E37"", ""E38"", ""E39"", ""E40""]",[],40,"[""showing 40 of 105 matching evidence items; narrow the crop or location for the complete list""]",aggregation,16.0
+CQ05,Which wheat-to-variety links are obtained through the inverse of varietyOf?,"The inverse of varietyOf yields wheat hasVariety links; examples include 16C038, AARI-2011, AAS-2011 and ANAJ-2017. Full results are in the SPARQL output; a displayed excerpt is not the full workbook listing.","The inverse of the ""varietyOf"" relationship in the context of wheat-to-variety links would be ""wheatOf"". This means that if a wheat variety is linked to a specific wheat, then the wheat would be linked to that variety.","The wheat-to-variety links obtained through the inverse of varietyOf are listed in the evidence. [E1][E2][E3][E4][E5][E6][E7][E8][E9][E10][E11][E12][E13][E14][E15][E16][E17][E18][E19][E20][E21][E22][E23][E24][E25][E26][E27][E28][E29][E30][E31][E32][E33][E34][E35][E36][E37][E38][E39][E40]
+
+Missing evidence or scope limits: showing 40 of 225 matching evidence items; narrow the crop or location for the complete list.",No,No,0/3 key items: [],0/3 key items: [],ollama:qwen2.5-coder:3b,,No,Yes,[],"[""225"", ""40""]","[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8"", ""E9"", ""E10"", ""E11"", ""E12"", ""E13"", ""E14"", ""E15"", ""E16"", ""E17"", ""E18"", ""E19"", ""E20"", ""E21"", ""E22"", ""E23"", ""E24"", ""E25"", ""E26"", ""E27"", ""E28"", ""E29"", ""E30"", ""E31"", ""E32"", ""E33"", ""E34"", ""E35"", ""E36"", ""E37"", ""E38"", ""E39"", ""E40""]",[],40,"[""showing 40 of 225 matching evidence items; narrow the crop or location for the complete list""]",inference,14.9
+CQ06,Which explicitly typed cereals are also inferred to be crops?,"Eight cereal types are inferred as crops: Barley, Maize, Millet, Oats, Rice, Sorghum, Sweet corn and Wheat.","In Pakistan, explicitly typed cereals that are also inferred to be crops include wheat, barley, rice, and maize. These crops are commonly grown and consumed by farmers in the country.","Barley is an explicitly typed cereal. [E1]
+Maize is an explicitly typed cereal. [E2]
+Millet is an explicitly typed cereal. [E3]
+Oats is an explicitly typed cereal. [E4]
+Rice is an explicitly typed cereal. [E5]
+Sorghum is an explicitly typed cereal. [E6]
+Sweet corn is an explicitly typed cereal. [E7]
+Wheat is an explicitly typed cereal. [E8]",No,Yes,"4/8 key items: ['barley', 'maize', 'rice', 'wheat']","8/8 key items: ['barley', 'maize', 'millet', 'oats', 'rice', 'sorghum', 'sweet corn', 'wheat']",ollama:qwen2.5-coder:3b,,No,Yes,[],[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8""]",[],8,[],inference,13.3
+CQ07,Which disease terms co-occur with wheat in unvalidated Q&A records?,"Unvalidated lexical Q&A co-mentions include yellow rust and its inferred synonym stripe rust (8 records each), and leaf spot (6 records). Counts do not establish diagnosis or treatment.","Based on the unvalidated Q&A records, wheat is often associated with diseases such as wheat rust, wheat stem rust, and wheat leaf rust.","Stripe rust and yellow rust co-occur with wheat in unvalidated Q&A records. [E1][E2]
+Leaf spot co-occurs with wheat in unvalidated Q&A records. [E3]",No,No,0/4 key items: [],"2/4 key items: ['yellow rust', 'leaf spot']",ollama:qwen2.5-coder:3b,,No,Yes,[],[],"[""E1"", ""E2"", ""E3""]",[],3,[],"multi-hop, aggregation",6.6
+CQ08,Which general entity mentions can be inferred from wheat crop mentions?,mentionsCrop is a subproperty of mentionsEntity; archived wheat mentions therefore yield inferred general entity mentions. These are lexical records rather than verified advice.,"From wheat crop mentions, we can infer that wheat is a general entity that is mentioned.",Wheat is a general entity mentioned in the wheat crop mentions. [E1][E2][E3][E4][E5][E6][E7][E8][E9][E10][E11][E12][E13][E14][E15][E16][E17][E18][E19][E20][E21][E22][E23][E24][E25],No,No,"2/3 key items: ['wheat', 'mention']","2/3 key items: ['wheat', 'mention']",ollama:qwen2.5-coder:3b,,No,Yes,[],[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8"", ""E9"", ""E10"", ""E11"", ""E12"", ""E13"", ""E14"", ""E15"", ""E16"", ""E17"", ""E18"", ""E19"", ""E20"", ""E21"", ""E22"", ""E23"", ""E24"", ""E25""]",[],25,[],inference,9.1
+CQ11,Which PDF passages mention wheat and exactly which document pages support them?,"Retrieved PDF passages identify source titles and physical page numbers, including wheat material in the Pakistan Agriculture Year Book 2023-24.","I'm sorry, but I cannot provide specific PDF passages or document pages related to wheat as I do not have access to any particular PDF files or documents. My knowledge is limited to general agricultural information and does not include specific details about wheat production or any particular documents. If you have a specific PDF file or document in mind, I would be happy to try and provide more information about wheat and its production based on general agricultural knowledge.","The Pakistan Ministry of National Food Security and Research (NFS&R) has been actively involved in various agricultural research and development projects. [E1][E2][E3][E4][E5][E6][E7][E8][E9][E10][E11][E12][E13][E14][E15][E16][E17][E18][E19][E20][E21][E22][E23][E24][E25][E26][E27][E28][E29][E30]
+The NFS&R has prepared Annual Policy Analysis Reports on Cotton, Sugarcane, Rice, and Wheat for the 2022-23 crops. [E1]
+The NFS&R has attended regular sessions of the Senate and National Assembly and responded to Senate and National Assembly Questions. [E2]
+The NFS&R has assisted the Sugar Advisory Board and Controller General Prices & Supplies on matters related to sugar. [E3]
+The NFS&R has assisted in the analysis of Food Security Issues and provided technical input as Briefs. [E4]
+The NFS&R has processed Field Survey data to update Cost of Production estimates for Wheat, Cotton, and Rice. [E5]
+The NFS&R has developed new wheat lines through speed breeding and has established a new speed-breeding facility. [E6]
+The NFS&R has disseminated improved wheat varieties and provided production technology to farmers. [E7]",No,No,1/2 key items: ['page'],0/2 key items: [],ollama:qwen2.5-coder:3b,,No,Yes,[],[],"[""E1"", ""E2"", ""E3"", ""E4"", ""E5"", ""E6"", ""E7"", ""E8"", ""E9"", ""E10"", ""E11"", ""E12"", ""E13"", ""E14"", ""E15"", ""E16"", ""E17"", ""E18"", ""E19"", ""E20"", ""E21"", ""E22"", ""E23"", ""E24"", ""E25"", ""E26"", ""E27"", ""E28"", ""E29"", ""E30""]",[],30,[],multi-hop,28.7
+CQ12,"What numeric agriculture indicators are reported for Pakistan in 2023–24, with evidence?","The 2023-24 Year Book reports agriculture share of GDP 24%, agriculture sector growth 6.25%, and labour force employed in agriculture 37.4%.","I'm sorry, but I don't have access to real-time data or specific reports for Pakistan's agriculture indicators for the year 2023–24. To get accurate and up-to-date information, I would recommend checking official government reports, agricultural statistics websites, or contacting local agricultural extension services. These sources typically provide comprehensive data on crop yields, livestock populations, agricultural productivity, and other key indicators.","Agriculture sector growth in Pakistan in 2023–24 was 6.25 percent. [E1]
+Agriculture share of GDP in Pakistan in 2023–24 was 24.0 percent. [E2]
+Labour force employed in agriculture in Pakistan in 2023–24 was 37.4 percent. [E3]",No,Yes,1/3 key items: ['24'],"3/3 key items: ['24', '6.25', '37.4']",ollama:qwen2.5-coder:3b,,No,Yes,[],[],"[""E1"", ""E2"", ""E3""]",[],3,[],filtering,10.0

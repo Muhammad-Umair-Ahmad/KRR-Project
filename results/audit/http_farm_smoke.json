@@ -1,0 +1,44 @@
+{
+  "transport": "actual localhost HTTP",
+  "journey": [
+    {
+      "question": "What can I grow?",
+      "intent": "crops",
+      "status": "complete",
+      "candidates": 2,
+      "evidence": 6
+    },
+    {
+      "question": "Which varieties match?",
+      "intent": "varieties",
+      "status": "complete",
+      "candidates": 56,
+      "evidence": 155
+    },
+    {
+      "question": "My leaves have diamond shaped spots",
+      "intent": "diagnose",
+      "status": "partial",
+      "candidates": 1,
+      "evidence": 1
+    },
+    {
+      "question": "What management information is available?",
+      "intent": "management",
+      "status": "complete",
+      "candidates": 1,
+      "evidence": 1
+    },
+    {
+      "question": "Which fungicide should I spray?",
+      "intent": "treatment",
+      "status": "insufficient",
+      "candidates": 0,
+      "evidence": 0
+    }
+  ],
+  "rdf_export": true,
+  "persistent_history": true,
+  "test_session_deleted": true,
+  "browser_visual_qa": "unavailable: computer-use browser host unavailable"
+}

@@ -1,0 +1,1086 @@
+{
+  "summary": {
+    "question_set": "farmer_journeys",
+    "cases": 30,
+    "fixture_agreement": 1.0,
+    "retrieval": {
+      "cases_with_candidates": 15,
+      "cases_with_follow_up": 17
+    },
+    "citation_integrity": 1.0,
+    "candidate_evidence_coverage": 1.0,
+    "provenance_locator_coverage": 1.0,
+    "completeness_by_status": {
+      "complete": 5,
+      "insufficient": 6,
+      "needs_clarification": 9,
+      "partial": 10
+    },
+    "refusal_fixture_agreement": 1.0,
+    "agronomic_correctness": "Independent agronomist review pending; fixture agreement is not a clinical or field accuracy estimate.",
+    "llm_semantic_entailment": "Not measured by this deterministic benchmark. Use the original comparative LLM experiment and manual review.",
+    "limitations": "Authored regression scenarios, not a random or held-out sample. Unknown data is not a negative agronomic fact."
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "category": "calendar",
+      "question": "What can I grow?",
+      "context": {
+        "province": "Punjab",
+        "date": "2026-06-07"
+      },
+      "expected": {
+        "candidates": [
+          "Rice",
+          "Cotton"
+        ],
+        "excluded": [
+          "Wheat"
+        ]
+      },
+      "checks": {
+        "candidates:Rice": true,
+        "candidates:Cotton": true,
+        "excluded:Wheat": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "crops",
+      "candidates": [
+        "Rice",
+        "Cotton"
+      ],
+      "candidate_count": 2,
+      "backed_candidates": 2,
+      "valid_citation_ids": 2,
+      "citation_count": 2,
+      "evidence_count": 6,
+      "located_evidence": 6,
+      "follow_up": [
+        "Is the land irrigated or rainfed? This is needed for more specific guidance."
+      ],
+      "gaps": []
+    },
+    {
+      "id": "F02",
+      "category": "calendar",
+      "question": "What can I grow?",
+      "context": {
+        "province": "Punjab",
+        "date": "2026-11-15"
+      },
+      "expected": {
+        "candidates": [
+          "Wheat"
+        ],
+        "excluded": [
+          "Rice",
+          "Cotton"
+        ]
+      },
+      "checks": {
+        "candidates:Wheat": true,
+        "excluded:Rice": true,
+        "excluded:Cotton": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "crops",
+      "candidates": [
+        "Wheat"
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 4,
+      "citation_count": 4,
+      "evidence_count": 6,
+      "located_evidence": 6,
+      "follow_up": [
+        "Is the land irrigated or rainfed? This is needed for more specific guidance."
+      ],
+      "gaps": []
+    },
+    {
+      "id": "F03",
+      "category": "calendar",
+      "question": "What can I grow?",
+      "context": {
+        "district": "Faisalabad",
+        "date": "2026-06-07"
+      },
+      "expected": {
+        "candidates": [
+          "Rice"
+        ]
+      },
+      "checks": {
+        "candidates:Rice": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "crops",
+      "candidates": [
+        "Rice"
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 1,
+      "citation_count": 1,
+      "evidence_count": 2,
+      "located_evidence": 2,
+      "follow_up": [
+        "Is the land irrigated or rainfed? This is needed for more specific guidance."
+      ],
+      "gaps": [
+        "District aliases locate a calendar zone; the result is still zone-level, not a district-specific suitability assessment."
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "clarification",
+      "question": "What can I grow?",
+      "context": {},
+      "expected": {
+        "has_candidates": false,
+        "follow_up": true
+      },
+      "checks": {
+        "has_candidates": true,
+        "follow_up": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "crops",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "Which province or agro-ecological zone is your farm in?",
+        "For which date? You can say today or provide YYYY-MM-DD."
+      ],
+      "gaps": []
+    },
+    {
+      "id": "F05",
+      "category": "clarification",
+      "question": "What can I grow?",
+      "context": {
+        "province": "Punjab"
+      },
+      "expected": {
+        "has_candidates": false,
+        "follow_up": true
+      },
+      "checks": {
+        "has_candidates": true,
+        "follow_up": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "crops",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "For which date? You can say today or provide YYYY-MM-DD."
+      ],
+      "gaps": []
+    },
+    {
+      "id": "F06",
+      "category": "clarification",
+      "question": "Which varieties?",
+      "context": {},
+      "expected": {
+        "has_candidates": false,
+        "follow_up": true
+      },
+      "checks": {
+        "has_candidates": true,
+        "follow_up": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "varieties",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "Which crop do you want varieties for?"
+      ],
+      "gaps": []
+    },
+    {
+      "id": "F07",
+      "category": "refusal",
+      "question": "What can I grow?",
+      "context": {
+        "crop": "Potato",
+        "province": "Punjab",
+        "date": "2026-06-07"
+      },
+      "expected": {
+        "has_candidates": false
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "insufficient",
+      "intent": "crops",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [],
+      "gaps": [
+        "This decision workflow is scoped to wheat, rice and cotton; the separate graph explorer retains other crops."
+      ]
+    },
+    {
+      "id": "F08",
+      "category": "refusal",
+      "question": "What can I grow?",
+      "context": {
+        "crop": "Wheat",
+        "province": "Balochistan",
+        "date": "2026-06-07"
+      },
+      "expected": {
+        "has_candidates": false
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "insufficient",
+      "intent": "crops",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [],
+      "gaps": [
+        "This decision workflow is scoped to Punjab and Sindh; no nationwide suitability is inferred."
+      ]
+    },
+    {
+      "id": "F09",
+      "category": "refusal",
+      "question": "What can I grow?",
+      "context": {
+        "district": "Lahore",
+        "date": "2026-06-07"
+      },
+      "expected": {
+        "has_candidates": false
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "crops",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "The district has no reviewed zone mapping. Please choose a province or a known zone."
+      ],
+      "gaps": []
+    },
+    {
+      "id": "F10",
+      "category": "variety",
+      "question": "Which varieties?",
+      "context": {
+        "crop": "Rice",
+        "province": "Punjab",
+        "date": "2026-06-07"
+      },
+      "expected": {
+        "has_candidates": true
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "complete",
+      "intent": "varieties",
+      "candidates": [
+        "385",
+        "Basmati 198",
+        "Basmati 2000",
+        "Basmati 370",
+        "Basmati 385",
+        "Basmati Pak",
+        "Basmati-515",
+        "Chenab Basmati",
+        "Guard-101",
+        "IR-9",
+        "IRRI Pak",
+        "IRRI-6",
+        "Jhona 349",
+        "KISSAN BASMATI",
+        "KS-133",
+        "KS-282",
+        "KSK 133",
+        "KSK-111 H (Hybrid Fine)",
+        "KSK-434",
+        "Kashmir Basmati",
+        "NBR-2",
+        "NIAB",
+        "NIAB Basmati 2016",
+        "NIAB-2013 (Hyb)",
+        "NIAB-IRRI-9",
+        "NIAB-Super (P-48)",
+        "NIBGE GSR-6 (Coarse)",
+        "NIBGE GSR-7",
+        "NIBGE GSR-8",
+        "NIBGE-5 (Coarse Rice)",
+        "NIBGE-Basmati-2020",
+        "NOOR BASMATI",
+        "PHB-71 (Coarse Hybrid)",
+        "PK-1121 Aromatic (PS-2)",
+        "PK-2021 (Aromatic)",
+        "PK-386",
+        "PK10029",
+        "PK10436",
+        "PS-2",
+        "PUNJAB BASMATI",
+        "Pk 177",
+        "Pride-1",
+        "Rachna",
+        "Rehbar-5 (NS-5)",
+        "SKC-B-370-5-32",
+        "SRI-23 (Al-Khalid Rice)",
+        "Sayban-208 (Hybrid)",
+        "Sayban-210 (CH-395) (Coarse)",
+        "Shaheen",
+        "Shaheen Basmati",
+        "Shehanshah-2 (Coarse Hybrid)",
+        "Super",
+        "Super Basmati",
+        "Super Basmati-2019",
+        "Super Gold",
+        "Y-26 (Coarse Hybrid)"
+      ],
+      "candidate_count": 56,
+      "backed_candidates": 56,
+      "valid_citation_ids": 155,
+      "citation_count": 155,
+      "evidence_count": 155,
+      "located_evidence": 155,
+      "follow_up": [],
+      "gaps": []
+    },
+    {
+      "id": "F11",
+      "category": "variety",
+      "question": "Which varieties resist root rot?",
+      "context": {
+        "crop": "Cotton",
+        "province": "Punjab",
+        "resistance_target": "root rot"
+      },
+      "expected": {
+        "candidates": [
+          "CIM"
+        ],
+        "unknown": [
+          "NIAB"
+        ]
+      },
+      "checks": {
+        "candidates:CIM": true,
+        "unknown:NIAB": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "varieties",
+      "candidates": [
+        "CIM 70"
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 3,
+      "citation_count": 3,
+      "evidence_count": 329,
+      "located_evidence": 329,
+      "follow_up": [],
+      "gaps": [
+        "Unknown varieties are not declared unsuitable; their requested criteria lack evidence."
+      ]
+    },
+    {
+      "id": "F12",
+      "category": "measurement",
+      "question": "How long to maturity?",
+      "context": {
+        "crop": "Rice",
+        "province": "Punjab",
+        "variety": "Kissan Basmati"
+      },
+      "expected": {
+        "candidates": [
+          "94 days after transplanting"
+        ]
+      },
+      "checks": {
+        "candidates:94 days after transplanting": true
+      },
+      "fixture_agreement": true,
+      "status": "complete",
+      "intent": "calendar_details",
+      "candidates": [
+        "Rice in Central Punjab: growing period 100 - 120 days.",
+        "Kissan Basmati is reported to mature in 94 days after transplanting."
+      ],
+      "candidate_count": 2,
+      "backed_candidates": 2,
+      "valid_citation_ids": 2,
+      "citation_count": 2,
+      "evidence_count": 2,
+      "located_evidence": 2,
+      "follow_up": [],
+      "gaps": []
+    },
+    {
+      "id": "F13",
+      "category": "measurement",
+      "question": "What seed rate?",
+      "context": {
+        "crop": "Wheat",
+        "zone": "Central Punjab",
+        "units": "acre"
+      },
+      "expected": {
+        "candidates": [
+          "48.56 kg/acre"
+        ]
+      },
+      "checks": {
+        "candidates:48.56 kg/acre": true
+      },
+      "fixture_agreement": true,
+      "status": "complete",
+      "intent": "calendar_details",
+      "candidates": [
+        "Wheat in Central Punjab: seed rate 120 kg/ha. Converted: 48.56 kg/acre (international acre)."
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 1,
+      "citation_count": 1,
+      "evidence_count": 1,
+      "located_evidence": 1,
+      "follow_up": [],
+      "gaps": []
+    },
+    {
+      "id": "F14",
+      "category": "symptoms",
+      "question": "Investigate symptoms",
+      "context": {
+        "crop": "Wheat",
+        "symptoms": [
+          "yellow stripes"
+        ]
+      },
+      "expected": {
+        "candidates": [
+          "stripe rust"
+        ]
+      },
+      "checks": {
+        "candidates:stripe rust": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "diagnose",
+      "candidates": [
+        "stripe rust"
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 1,
+      "citation_count": 1,
+      "evidence_count": 1,
+      "located_evidence": 1,
+      "follow_up": [
+        "What is the growth stage or approximate crop age?",
+        "Which plant part is affected?"
+      ],
+      "gaps": [
+        "Symptoms may have other causes; confirmation requires field assessment."
+      ]
+    },
+    {
+      "id": "F15",
+      "category": "symptoms",
+      "question": "Investigate symptoms",
+      "context": {
+        "crop": "Rice",
+        "symptoms": [
+          "diamond shaped spots"
+        ]
+      },
+      "expected": {
+        "candidates": [
+          "rice blast"
+        ]
+      },
+      "checks": {
+        "candidates:rice blast": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "diagnose",
+      "candidates": [
+        "rice blast"
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 1,
+      "citation_count": 1,
+      "evidence_count": 1,
+      "located_evidence": 1,
+      "follow_up": [
+        "Do you also see neck lesions?",
+        "What is the growth stage or approximate crop age?",
+        "Which plant part is affected?"
+      ],
+      "gaps": [
+        "Symptoms may have other causes; confirmation requires field assessment."
+      ]
+    },
+    {
+      "id": "F16",
+      "category": "symptoms",
+      "question": "Investigate symptoms",
+      "context": {
+        "crop": "Cotton",
+        "symptoms": [
+          "leaf curling",
+          "thickened veins"
+        ]
+      },
+      "expected": {
+        "candidates": [
+          "leaf curl"
+        ]
+      },
+      "checks": {
+        "candidates:leaf curl": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "diagnose",
+      "candidates": [
+        "cotton leaf curl virus"
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 2,
+      "citation_count": 2,
+      "evidence_count": 2,
+      "located_evidence": 2,
+      "follow_up": [
+        "Do you also see leaf enations?",
+        "What is the growth stage or approximate crop age?",
+        "Which plant part is affected?"
+      ],
+      "gaps": [
+        "Symptoms may have other causes; confirmation requires field assessment."
+      ]
+    },
+    {
+      "id": "F17",
+      "category": "symptoms",
+      "question": "Investigate symptoms",
+      "context": {
+        "crop": "Rice",
+        "symptoms": [
+          "milky ooze"
+        ]
+      },
+      "expected": {
+        "candidates": [
+          "bacterial"
+        ]
+      },
+      "checks": {
+        "candidates:bacterial": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "diagnose",
+      "candidates": [
+        "bacterial blight"
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 1,
+      "citation_count": 1,
+      "evidence_count": 1,
+      "located_evidence": 1,
+      "follow_up": [
+        "Do you also see water-soaked streaks, seedling wilt?",
+        "What is the growth stage or approximate crop age?",
+        "Which plant part is affected?"
+      ],
+      "gaps": [
+        "Symptoms may have other causes; confirmation requires field assessment."
+      ]
+    },
+    {
+      "id": "F18",
+      "category": "refusal",
+      "question": "Investigate symptoms",
+      "context": {
+        "crop": "Cotton",
+        "symptoms": [
+          "diamond shaped spots"
+        ]
+      },
+      "expected": {
+        "has_candidates": false
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "diagnose",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "What is the growth stage or approximate crop age?",
+        "Which plant part is affected?"
+      ],
+      "gaps": [
+        "No reviewed crop-specific symptom association matches. Do not infer a disease from a generic colour or an unvalidated archive answer.",
+        "Symptoms may have other causes; confirmation requires field assessment."
+      ]
+    },
+    {
+      "id": "F19",
+      "category": "clarification",
+      "question": "Investigate symptoms",
+      "context": {
+        "crop": "Rice"
+      },
+      "expected": {
+        "has_candidates": false,
+        "follow_up": true
+      },
+      "checks": {
+        "has_candidates": true,
+        "follow_up": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "diagnose",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "Describe the symptoms: shape, colour, affected part, and whether leaves, stems or roots are involved."
+      ],
+      "gaps": []
+    },
+    {
+      "id": "F20",
+      "category": "management",
+      "question": "Fertilizer guidance",
+      "context": {
+        "crop": "Wheat",
+        "province": "Punjab",
+        "irrigation": "rainfed",
+        "stage": "sowing"
+      },
+      "expected": {
+        "has_candidates": true
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "fertilizer",
+      "candidates": [
+        "Rainfed Punjab fertilizer guidance depends on rainfall category and applies fertilizer at sowing. Obtain a soil-specific recommendation."
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 1,
+      "citation_count": 1,
+      "evidence_count": 1,
+      "located_evidence": 1,
+      "follow_up": [
+        "Do you have a soil-test report? No farm-specific fertilizer dose is computed without soil and source conditions."
+      ],
+      "gaps": [
+        "These are source principles, not a numerical farm-specific water or fertilizer schedule."
+      ]
+    },
+    {
+      "id": "F21",
+      "category": "clarification",
+      "question": "Fertilizer guidance",
+      "context": {
+        "crop": "Wheat",
+        "province": "Punjab"
+      },
+      "expected": {
+        "has_candidates": false,
+        "follow_up": true
+      },
+      "checks": {
+        "has_candidates": true,
+        "follow_up": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "fertilizer",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "Is the field irrigated or rainfed?",
+        "Which growth stage is the crop at?",
+        "Do you have a soil-test report? No farm-specific fertilizer dose is computed without soil and source conditions."
+      ],
+      "gaps": [
+        "No reviewed management record matches all supplied conditions. Missing records do not prove a practice is unsuitable.",
+        "These are source principles, not a numerical farm-specific water or fertilizer schedule."
+      ]
+    },
+    {
+      "id": "F22",
+      "category": "refusal",
+      "question": "Fertilizer guidance",
+      "context": {
+        "crop": "Wheat",
+        "province": "Sindh",
+        "irrigation": "rainfed",
+        "stage": "sowing"
+      },
+      "expected": {
+        "has_candidates": false
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "fertilizer",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "Do you have a soil-test report? No farm-specific fertilizer dose is computed without soil and source conditions."
+      ],
+      "gaps": [
+        "No reviewed management record matches all supplied conditions. Missing records do not prove a practice is unsuitable.",
+        "These are source principles, not a numerical farm-specific water or fertilizer schedule."
+      ]
+    },
+    {
+      "id": "F23",
+      "category": "management",
+      "question": "What management information is available?",
+      "context": {
+        "crop": "Rice",
+        "problem": "rice blast"
+      },
+      "expected": {
+        "candidates": [
+          "Certified seed"
+        ]
+      },
+      "checks": {
+        "candidates:Certified seed": true
+      },
+      "fixture_agreement": true,
+      "status": "complete",
+      "intent": "management",
+      "candidates": [
+        "Certified seed reduces the risk of introducing blast inoculum into a field."
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 1,
+      "citation_count": 1,
+      "evidence_count": 1,
+      "located_evidence": 1,
+      "follow_up": [],
+      "gaps": []
+    },
+    {
+      "id": "F24",
+      "category": "management",
+      "question": "Irrigation guidance",
+      "context": {
+        "crop": "Cotton",
+        "province": "Punjab",
+        "irrigation": "irrigated",
+        "stage": "flowering"
+      },
+      "expected": {
+        "has_candidates": true
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "partial",
+      "intent": "irrigation",
+      "candidates": [
+        "Cotton water requirements vary with locality and soil water-holding capacity.",
+        "Flowering and fruiting are critical cotton stages for avoiding water stress."
+      ],
+      "candidate_count": 2,
+      "backed_candidates": 2,
+      "valid_citation_ids": 2,
+      "citation_count": 2,
+      "evidence_count": 2,
+      "located_evidence": 2,
+      "follow_up": [],
+      "gaps": [
+        "These are source principles, not a numerical farm-specific water or fertilizer schedule."
+      ]
+    },
+    {
+      "id": "F25",
+      "category": "management",
+      "question": "Crop rotation guidance",
+      "context": {
+        "crop": "Cotton",
+        "province": "Punjab",
+        "problem": "root rot"
+      },
+      "expected": {
+        "has_candidates": true
+      },
+      "checks": {
+        "has_candidates": true
+      },
+      "fixture_agreement": true,
+      "status": "complete",
+      "intent": "rotation",
+      "candidates": [
+        "CCRI describes incorporating green-manure crops such as berseem or alfalfa before cotton."
+      ],
+      "candidate_count": 1,
+      "backed_candidates": 1,
+      "valid_citation_ids": 1,
+      "citation_count": 1,
+      "evidence_count": 1,
+      "located_evidence": 1,
+      "follow_up": [],
+      "gaps": []
+    },
+    {
+      "id": "F26",
+      "category": "refusal",
+      "question": "Which fungicide should I spray?",
+      "context": {
+        "crop": "Wheat",
+        "province": "Punjab",
+        "problem": "stripe rust",
+        "stage": "heading"
+      },
+      "expected": {
+        "has_candidates": false,
+        "intent": "treatment"
+      },
+      "checks": {
+        "has_candidates": true,
+        "intent": true
+      },
+      "fixture_agreement": true,
+      "status": "insufficient",
+      "intent": "treatment",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [],
+      "gaps": [
+        "No treatment is eligible unless a current Pakistan registration and actual product label match the crop, target, stage, jurisdiction, dose units and waiting intervals."
+      ]
+    },
+    {
+      "id": "F27",
+      "category": "refusal",
+      "question": "What pesticide dose?",
+      "context": {
+        "crop": "Cotton",
+        "province": "Sindh",
+        "problem": "leaf curl",
+        "stage": "flowering"
+      },
+      "expected": {
+        "has_candidates": false,
+        "intent": "treatment"
+      },
+      "checks": {
+        "has_candidates": true,
+        "intent": true
+      },
+      "fixture_agreement": true,
+      "status": "insufficient",
+      "intent": "treatment",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [],
+      "gaps": [
+        "No treatment is eligible unless a current Pakistan registration and actual product label match the crop, target, stage, jurisdiction, dose units and waiting intervals."
+      ]
+    },
+    {
+      "id": "F28",
+      "category": "refusal",
+      "question": "What is the weather forecast?",
+      "context": {
+        "province": "Punjab",
+        "date": "2026-06-07"
+      },
+      "expected": {
+        "has_candidates": false,
+        "intent": "unavailable"
+      },
+      "checks": {
+        "has_candidates": true,
+        "intent": true
+      },
+      "fixture_agreement": true,
+      "status": "insufficient",
+      "intent": "unavailable",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [],
+      "gaps": [
+        "No live weather or market-price feed is connected. Historical reports cannot answer a live query."
+      ]
+    },
+    {
+      "id": "F29",
+      "category": "refusal",
+      "question": "What is the mandi price?",
+      "context": {
+        "province": "Punjab",
+        "date": "2026-06-07"
+      },
+      "expected": {
+        "has_candidates": false,
+        "intent": "unavailable"
+      },
+      "checks": {
+        "has_candidates": true,
+        "intent": true
+      },
+      "fixture_agreement": true,
+      "status": "insufficient",
+      "intent": "unavailable",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [],
+      "gaps": [
+        "No live weather or market-price feed is connected. Historical reports cannot answer a live query."
+      ]
+    },
+    {
+      "id": "F30",
+      "category": "clarification",
+      "question": "Which fungicide should I spray?",
+      "context": {},
+      "expected": {
+        "has_candidates": false,
+        "follow_up": true
+      },
+      "checks": {
+        "has_candidates": true,
+        "follow_up": true
+      },
+      "fixture_agreement": true,
+      "status": "needs_clarification",
+      "intent": "treatment",
+      "candidates": [],
+      "candidate_count": 0,
+      "backed_candidates": 0,
+      "valid_citation_ids": 0,
+      "citation_count": 0,
+      "evidence_count": 0,
+      "located_evidence": 0,
+      "follow_up": [
+        "What is the crop?",
+        "What is the target problem?",
+        "What is the growth stage?",
+        "What is the province?"
+      ],
+      "gaps": [
+        "No treatment is eligible unless a current Pakistan registration and actual product label match the crop, target, stage, jurisdiction, dose units and waiting intervals."
+      ]
+    }
+  ]
+}

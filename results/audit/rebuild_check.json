@@ -1,0 +1,8 @@
+{
+  "raw_sources_sha256_identical_between_folders": 6,
+  "iteration1_old_triples": 308064,
+  "iteration1_rebuilt_triples": 308064,
+  "missing_triples": 0,
+  "additional_triples": 0,
+  "method": "RDFLib set comparison between the pre-rebuild compressed snapshot and graph reconstructed by recovered Builder"
+}

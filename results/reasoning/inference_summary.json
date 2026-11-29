@@ -1,0 +1,46 @@
+{
+  "explicit_triples": 198356,
+  "inferred_triples": 62038,
+  "rounds": 3,
+  "by_rule": {
+    "rdfs9-subclass": 30667,
+    "rdfs7-subproperty": 23012,
+    "owl-inverse": 4216,
+    "rdfs3-range": 1369,
+    "owl-sameas": 15,
+    "owl-transitive": 16,
+    "owl-property-chain": 2743
+  },
+  "top_inferred_predicates": {
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 32036,
+    "https://w3id.org/kisan-zindabad/ontology/mentionsEntity": 23005,
+    "https://w3id.org/kisan-zindabad/ontology/hasRecord": 1369,
+    "https://w3id.org/kisan-zindabad/ontology/hasVariety": 1346,
+    "https://w3id.org/kisan-zindabad/ontology/describedBy": 1267,
+    "https://w3id.org/kisan-zindabad/ontology/varietyBredBy": 1243,
+    "https://w3id.org/kisan-zindabad/ontology/varietyListedInRegion": 1218,
+    "https://w3id.org/kisan-zindabad/ontology/listedInCalendar": 192,
+    "https://w3id.org/kisan-zindabad/ontology/varietyListedInZone": 189,
+    "https://w3id.org/kisan-zindabad/ontology/cropHasWindowInZone": 93,
+    "https://w3id.org/kisan-zindabad/ontology/affectedBy": 41,
+    "https://w3id.org/kisan-zindabad/ontology/locatedIn": 23,
+    "https://w3id.org/kisan-zindabad/ontology/mentionsDisease": 9,
+    "https://w3id.org/kisan-zindabad/ontology/symptomOf": 2,
+    "https://w3id.org/kisan-zindabad/ontology/claimDisease": 2
+  },
+  "rules": {
+    "rdfs9-subclass": "x rdf:type C and C rdfs:subClassOf D, therefore x rdf:type D",
+    "rdfs7-subproperty": "x p y and p rdfs:subPropertyOf q, therefore x q y",
+    "rdfs2-domain": "x p y and p rdfs:domain C, therefore x rdf:type C",
+    "rdfs3-range": "x p y and p rdfs:range C, therefore y rdf:type C",
+    "owl-inverse": "x p y and p owl:inverseOf q, therefore y q x",
+    "owl-transitive": "x p y and y p z and p is transitive, therefore x p z",
+    "owl-property-chain": "x p1 y and y p2 z and q owl:propertyChainAxiom (p1 p2), therefore x q z",
+    "owl-sameas": "a owl:sameAs b and x p a, therefore x p b (and symmetric sameAs)"
+  },
+  "disjointness_violations": [],
+  "disjointness_violation_count": 0,
+  "functional_violations": [],
+  "functional_violation_count": 0,
+  "seconds": 5.6
+}

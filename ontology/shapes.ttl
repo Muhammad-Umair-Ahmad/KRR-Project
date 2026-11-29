@@ -1,0 +1,126 @@
+@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# ---- v1.0 shapes (unchanged) ----
+kz:WindowShape a sh:NodeShape ; sh:targetClass kz:PlantingWindow ;
+ sh:property [ sh:path kz:forCrop ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:Crop ] ;
+ sh:property [ sh:path kz:inZone ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:AgroEcologicalZone ] ;
+ sh:property [ sh:path kz:startMonth ; sh:minInclusive 1 ; sh:maxInclusive 12 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path kz:endMonth ; sh:minInclusive 1 ; sh:maxInclusive 12 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path kz:sourceRow ; sh:minCount 1 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path kz:recordOf ; sh:minCount 1 ; sh:class kz:SourceDocument ] .
+
+kz:VarietyShape a sh:NodeShape ; sh:targetClass kz:SeedVariety ;
+ sh:property [ sh:path kz:varietyOf ; sh:minCount 1 ; sh:class kz:Crop ] .
+
+kz:QAShape a sh:NodeShape ; sh:targetClass kz:QAPair ;
+ sh:property [ sh:path kz:question ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:answer ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:recordOf ; sh:minCount 1 ; sh:class kz:SourceDocument ] ;
+ sh:property [ sh:path kz:evidenceStatus ; sh:hasValue "unvalidated-qa" ] .
+
+kz:PageShape a sh:NodeShape ; sh:targetClass kz:DocumentPage ;
+ sh:property [ sh:path kz:pageNumber ; sh:minCount 1 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path kz:pageOf ; sh:minCount 1 ; sh:class kz:SourceDocument ] .
+
+# ---- v1.1 shapes ----
+kz:VarietyRecordShape a sh:NodeShape ; sh:targetClass kz:VarietyRecord ;
+ sh:property [ sh:path kz:describesVariety ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:SeedVariety ] ;
+ sh:property [ sh:path kz:forCrop ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:Crop ] ;
+ sh:property [ sh:path kz:bredBy ; sh:maxCount 1 ; sh:class kz:Organization ] ;
+ sh:property [ sh:path kz:listedForRegion ; sh:class kz:Province ] ;
+ sh:property [ sh:path kz:listedForRegionRaw ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:regionResolution ; sh:minCount 1 ; sh:maxCount 1 ;
+   sh:in ( "exact" "spelling-variant" "region-with-sector" "multi-region" "multi-region-with-sector"
+           "partially-resolved" "sector-only" "organization-in-region-column" ) ] ;
+ sh:property [ sh:path kz:listingSector ; sh:in ( "private" ) ] .
+
+kz:ProvinceShape a sh:NodeShape ; sh:targetClass kz:Province ;
+ sh:property [ sh:path rdfs:label ; sh:minCount 1 ] ;
+ sh:property [ sh:path kz:inCountry ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:Country ] .
+
+kz:ZoneShape a sh:NodeShape ; sh:targetClass kz:AgroEcologicalZone ;
+ sh:property [ sh:path kz:locatedIn ; sh:minCount 1 ;
+   sh:message "Every agro-ecological zone must be linked to a province (or to Pakistan for national zones)." ] .
+
+kz:ProtectionEvidenceShape a sh:NodeShape ; sh:targetClass kz:ProtectionEvidence ;
+ sh:property [ sh:path kz:evidenceSubject ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path kz:evidenceProperty ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path kz:evidenceObject ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path kz:recordOf ; sh:minCount 1 ; sh:class kz:SourceDocument ] ;
+ sh:property [ sh:path kz:sourceLocator ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:evidenceStatus ; sh:minCount 1 ;
+   sh:in ( "dataset-label" "source-text-curated" "external-reference-curated" ) ] .
+
+kz:ProblemShape a sh:NodeShape ; sh:targetClass kz:Disease, kz:Pest ;
+ sh:property [ sh:path kz:affectsCrop ; sh:class kz:Crop ] .
+
+kz:CropCategoryShape a sh:NodeShape ; sh:targetClass kz:Crop ; sh:severity sh:Warning ;
+ sh:property [ sh:path rdfs:label ; sh:minCount 1 ] .
+
+# v1.2 scoped claims and application-decision evidence
+kz:AdvisoryClaimShape a sh:NodeShape ; sh:targetClass kz:AdvisoryClaim ;
+ sh:property [ sh:path kz:claimCrop ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:Crop ] ;
+ sh:property [ sh:path kz:claimType ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ("symptom" "resistance" "maturity" "regional_listing" "irrigation" "fertilizer" "rotation" "nonchemical") ] ;
+ sh:property [ sh:path kz:claimText ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:claimKey ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:claimPolarity ; sh:minCount 1 ; sh:in ("supports" "opposes") ] ;
+ sh:property [ sh:path kz:claimScope ; sh:minCount 1 ; sh:in ("Pakistan" "general") ] ;
+ sh:property [ sh:path kz:recordOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:SourceDocument ] ;
+ sh:property [ sh:path kz:sourceLocator ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:checkedOn ; sh:minCount 1 ; sh:datatype xsd:dateTime ] ;
+ sh:property [ sh:path kz:reviewStatus ; sh:minCount 1 ; sh:hasValue "source-checked" ] ;
+ sh:property [ sh:path kz:appliesInProvince ; sh:class kz:Province ] ;
+ sh:property [ sh:path kz:validFrom ; sh:datatype xsd:dateTime ] ;
+ sh:property [ sh:path kz:validUntil ; sh:datatype xsd:dateTime ] ;
+ sh:sparql [ sh:message "Validity end must not precede validity start." ;
+  sh:select """PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+   SELECT $this WHERE { $this kz:validFrom ?a ; kz:validUntil ?b . FILTER(?a > ?b) }""" ] ;
+ sh:sparql [ sh:message "Measured values require a unit and time/measurement origin." ;
+  sh:select """PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+   SELECT $this WHERE { $this kz:measurementValue ?v .
+   FILTER NOT EXISTS { $this kz:measurementUnit ?u ; kz:measurementBase ?base } }""" ] .
+
+kz:FarmContextShape a sh:NodeShape ; sh:targetClass kz:FarmContext ;
+ sh:property [ sh:path kz:contextJSON ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:evidenceStatus ; sh:hasValue "user-provided" ] .
+
+kz:RecommendationShape a sh:NodeShape ; sh:targetClass kz:Recommendation ;
+ sh:property [ sh:path kz:forContext ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:FarmContext ] ;
+ sh:property [ sh:path kz:decisionStatus ; sh:minCount 1 ; sh:in ("complete" "partial" "insufficient" "needs_clarification") ] ;
+ sh:sparql [ sh:message "A complete recommendation needs an evaluated criterion." ;
+  sh:select """PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+   SELECT $this WHERE { $this kz:decisionStatus "complete" . FILTER NOT EXISTS { $this kz:hasCriterion ?c } }""" ] .
+
+kz:CriterionShape a sh:NodeShape ; sh:targetClass kz:CriterionEvaluation ;
+ sh:property [ sh:path kz:criterionName ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:criterionStatus ; sh:minCount 1 ; sh:datatype xsd:string ] .
+
+kz:TreatmentAuthorizationShape a sh:NodeShape ; sh:targetClass kz:TreatmentAuthorization ;
+ sh:property [ sh:path kz:authorizationCrop ; sh:minCount 1 ; sh:class kz:Crop ] ;
+ sh:property [ sh:path kz:authorizationProblem ; sh:minCount 1 ; sh:class kz:PlantHealthProblem ] ;
+ sh:property [ sh:path kz:appliesInProvince ; sh:minCount 1 ; sh:class kz:Province ] ;
+ sh:property [ sh:path kz:authorizationStage ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:registrationSource ; sh:minCount 1 ; sh:class kz:SourceDocument ] ;
+ sh:property [ sh:path kz:labelSource ; sh:minCount 1 ; sh:class kz:SourceDocument ] ;
+ sh:property [ sh:path kz:registrationIdentifier ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:productName ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:activeIngredientName ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:doseValue ; sh:minCount 1 ; sh:datatype xsd:decimal ; sh:minExclusive 0 ] ;
+ sh:property [ sh:path kz:doseUnit ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:waitingInterval ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:validFrom ; sh:minCount 1 ; sh:datatype xsd:dateTime ] ;
+ sh:property [ sh:path kz:validUntil ; sh:minCount 1 ; sh:datatype xsd:dateTime ] ;
+ sh:property [ sh:path kz:reviewStatus ; sh:hasValue "source-checked" ] .
+
+# Documents used as treatment authority must identify their purpose and jurisdiction.
+kz:RegistrationDocumentShape a sh:NodeShape ; sh:targetObjectsOf kz:registrationSource ;
+ sh:property [ sh:path kz:sourcePurpose ; sh:hasValue "pesticide-registration" ; sh:maxCount 1 ] ;
+ sh:property [ sh:path kz:sourceJurisdiction ; sh:hasValue "Pakistan" ; sh:maxCount 1 ] ;
+ sh:property [ sh:path kz:checkedOn ; sh:minCount 1 ; sh:datatype xsd:dateTime ] .
+kz:LabelDocumentShape a sh:NodeShape ; sh:targetObjectsOf kz:labelSource ;
+ sh:property [ sh:path kz:sourcePurpose ; sh:hasValue "product-label" ; sh:maxCount 1 ] ;
+ sh:property [ sh:path kz:sourceJurisdiction ; sh:hasValue "Pakistan" ; sh:maxCount 1 ] ;
+ sh:property [ sh:path kz:checkedOn ; sh:minCount 1 ; sh:datatype xsd:dateTime ] .

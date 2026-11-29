@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+      "kind": "Planting window",
+      "label": "Calendar row 8"
+    },
+    {
+      "id": "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+      "kind": "Crop",
+      "label": "Wheat"
+    },
+    {
+      "id": "https://w3id.org/kisan-zindabad/resource/zone/central-punjab-3261b79fdc",
+      "kind": "Agroecological zone",
+      "label": "Central Punjab"
+    },
+    {
+      "id": "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-as2002-f2624a330e",
+      "kind": "Seed variety",
+      "label": "AS 2002"
+    },
+    {
+      "id": "https://w3id.org/kisan-zindabad/resource/variety-record/wheat-81-80e7935508",
+      "kind": "Variety record",
+      "label": "Workbook row 81"
+    },
+    {
+      "id": "https://w3id.org/kisan-zindabad/resource/organization/wri-aari-faisalabad-1114034764",
+      "kind": "Breeding organization",
+      "label": "WRI, AARI, Faisalabad"
+    },
+    {
+      "id": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+      "kind": "Calendar source",
+      "label": "Crop calendar workbook"
+    },
+    {
+      "id": "https://w3id.org/kisan-zindabad/resource/source/10be6983ab9e",
+      "kind": "Variety source",
+      "label": "Registered varieties workbook"
+    }
+  ],
+  "edges": [
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/forCrop",
+      "target": "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+      "inferred": false
+    },
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/inZone",
+      "target": "https://w3id.org/kisan-zindabad/resource/zone/central-punjab-3261b79fdc",
+      "inferred": false
+    },
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/listsVariety",
+      "target": "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-as2002-f2624a330e",
+      "inferred": false
+    },
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/variety-record/wheat-81-80e7935508",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/describesVariety",
+      "target": "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-as2002-f2624a330e",
+      "inferred": false
+    },
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-as2002-f2624a330e",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/varietyOf",
+      "target": "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+      "inferred": false
+    },
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/variety-record/wheat-81-80e7935508",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/bredBy",
+      "target": "https://w3id.org/kisan-zindabad/resource/organization/wri-aari-faisalabad-1114034764",
+      "inferred": false
+    },
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/recordOf",
+      "target": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+      "inferred": false
+    },
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/variety-record/wheat-81-80e7935508",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/recordOf",
+      "target": "https://w3id.org/kisan-zindabad/resource/source/10be6983ab9e",
+      "inferred": false
+    },
+    {
+      "source": "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+      "predicate": "https://w3id.org/kisan-zindabad/ontology/hasVariety",
+      "target": "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-as2002-f2624a330e",
+      "inferred": true
+    }
+  ]
+}

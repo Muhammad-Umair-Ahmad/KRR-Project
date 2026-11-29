@@ -1,0 +1,556 @@
+{
+  "checked_on": "2026-11-29",
+  "sources": [
+    {
+      "id": "ccri-agronomy",
+      "title": "CCRI Multan Agronomy",
+      "url": "https://ccri.gov.pk/agronomy.html",
+      "edition": "undated",
+      "scope_note": "Historical Pakistan cotton guidance; soil and water conditions matter. Chemical directions were not ingested.",
+      "snapshot": "data/sources/ccri_agronomy.txt",
+      "sha256": "c19a056a0865fb1af4972520216c8d471d830036b90fb4016d2116c8aad863de"
+    },
+    {
+      "id": "ccri-pathology",
+      "title": "CCRI Multan Plant Pathology",
+      "url": "https://ccri.gov.pk/pathology.html",
+      "edition": "undated historical studies",
+      "scope_note": "Pakistan cotton symptom and historical trait claims; not current pesticide authorization.",
+      "snapshot": "data/sources/ccri_pathology.txt",
+      "sha256": "2df9ac8bd3933a00fa8fc7794250c52841a6625d7570f602f1b49f5c45116118"
+    },
+    {
+      "id": "fao-rusts",
+      "title": "FAO Bread Wheat chapter The wheat rusts",
+      "url": "https://www.fao.org/4/y4011e/y4011e0g.htm",
+      "edition": "2002",
+      "scope_note": "General wheat biology and nonchemical principles; not Pakistan product-label advice.",
+      "snapshot": "data/sources/fao_wheat_rusts.txt",
+      "sha256": "c1399f05992e0bd992fb53c392dc85864bfcf3d85880c8dcb59101af5f240cfe"
+    },
+    {
+      "id": "bari-wheat",
+      "title": "BARI Wheat Production Technology in Rainfed Punjab",
+      "url": "https://barichakwal.punjab.gov.pk/system/files/Wheat%20Production%20Technology_0.pdf",
+      "edition": "undated",
+      "scope_note": "Rainfed Punjab only. Checked against indexed official document text; direct download unavailable with certificate verification. Source link and section locators retained."
+    },
+    {
+      "id": "philrice-blight",
+      "title": "PhilRice Bacterial Leaf Blight",
+      "url": "https://dbmp.philrice.gov.ph/CPD/BLB/BLB.html",
+      "edition": "undated",
+      "scope_note": "Philippines rice guidance: symptoms are biological associations; management is general information, not locally validated Pakistan directions."
+    },
+    {
+      "id": "ucdavis-blast",
+      "title": "UC Davis Rice Blast Fact Sheet 10",
+      "url": "https://agronomy-rice.ucdavis.edu/sites/g/files/dgvnsk11966/files/inline-files/363938.pdf",
+      "edition": "2020",
+      "scope_note": "California rice source. Only biology and general nonchemical principles ingested; California varieties and pesticide registrations explicitly excluded."
+    },
+    {
+      "id": "punjab-rice",
+      "title": "Government of Punjab Rice Research Institute Achievements",
+      "url": "https://agripunjab.punjab.gov.pk/index.php/node/11314",
+      "edition": "undated page including 2025 achievements",
+      "scope_note": "Reported maturity values are days after transplanting, not seed-to-harvest duration or a farm-specific forecast."
+    }
+  ],
+  "claims": [
+    {
+      "id": "AC001",
+      "source": "fao-rusts",
+      "crop": "Wheat",
+      "type": "symptom",
+      "text": "Stripe rust can produce narrow yellow stripes on leaves.",
+      "locator": "Stripe rust: Life cycle",
+      "disease": "stripe rust",
+      "symptom": "yellow stripes",
+      "part": "leaf",
+      "scope": "general",
+      "key": "wheat/symptom/stripe rust"
+    },
+    {
+      "id": "AC002",
+      "source": "fao-rusts",
+      "crop": "Wheat",
+      "type": "symptom",
+      "text": "Leaf rust produces scattered red to orange-red pustules.",
+      "locator": "Leaf rust: Life cycle",
+      "disease": "leaf rust",
+      "symptom": "scattered orange pustules",
+      "part": "leaf",
+      "scope": "general",
+      "key": "wheat/symptom/leaf rust"
+    },
+    {
+      "id": "AC003",
+      "source": "fao-rusts",
+      "crop": "Wheat",
+      "type": "symptom",
+      "text": "Stem rust pustules are elongated with torn epidermal margins.",
+      "locator": "Stem rust: Life cycle",
+      "disease": "stem rust",
+      "symptom": "elongated reddish pustules",
+      "part": "stem",
+      "scope": "general",
+      "key": "wheat/symptom/stem rust"
+    },
+    {
+      "id": "AC004",
+      "source": "fao-rusts",
+      "crop": "Wheat",
+      "type": "nonchemical",
+      "text": "Controlling volunteer wheat between crops can interrupt the rust green bridge.",
+      "locator": "Disease control: Cultural methods",
+      "disease": "stripe rust",
+      "scope": "general",
+      "key": "wheat/nonchemical/stripe rust"
+    },
+    {
+      "id": "AC005",
+      "source": "fao-rusts",
+      "crop": "Wheat",
+      "type": "nonchemical",
+      "text": "Rust management uses resistant cultivars, but pathogen populations can overcome resistance.",
+      "locator": "Disease control: Genetic resistance",
+      "scope": "general",
+      "key": "wheat/nonchemical/5"
+    },
+    {
+      "id": "AC006",
+      "source": "bari-wheat",
+      "crop": "Wheat",
+      "type": "fertilizer",
+      "text": "Rainfed Punjab fertilizer guidance depends on rainfall category and applies fertilizer at sowing. Obtain a soil-specific recommendation.",
+      "locator": "Fertilizers table",
+      "provinces": [
+        "Punjab"
+      ],
+      "irrigation": "rainfed",
+      "stage": "sowing",
+      "key": "wheat/fertilizer/6"
+    },
+    {
+      "id": "AC007",
+      "source": "bari-wheat",
+      "crop": "Wheat",
+      "type": "irrigation",
+      "text": "For rainfed Punjab, pre-monsoon deep ploughing is described for conserving soil moisture.",
+      "locator": "Preparation of Land",
+      "provinces": [
+        "Punjab"
+      ],
+      "irrigation": "rainfed",
+      "key": "wheat/irrigation/7"
+    },
+    {
+      "id": "AC008",
+      "source": "bari-wheat",
+      "crop": "Wheat",
+      "type": "nonchemical",
+      "text": "Hoeing and a bar-harrow are listed as nonchemical weed methods for rainfed wheat.",
+      "locator": "Weed Eradication",
+      "provinces": [
+        "Punjab"
+      ],
+      "irrigation": "rainfed",
+      "key": "wheat/nonchemical/8"
+    },
+    {
+      "id": "AC009",
+      "source": "bari-wheat",
+      "crop": "Wheat",
+      "type": "regional_listing",
+      "text": "Ihsan-2016 is listed for rainfed Punjab in the BARI guide.",
+      "locator": "Recommended Varieties",
+      "variety": "Ihsan-2016",
+      "provinces": [
+        "Punjab"
+      ],
+      "irrigation": "rainfed",
+      "key": "wheat/regional_listing/Ihsan-2016"
+    },
+    {
+      "id": "AC010",
+      "source": "bari-wheat",
+      "crop": "Wheat",
+      "type": "regional_listing",
+      "text": "Fatehjang-2016 is listed for rainfed Punjab in the BARI guide.",
+      "locator": "Recommended Varieties",
+      "variety": "Fatehjang-2016",
+      "provinces": [
+        "Punjab"
+      ],
+      "irrigation": "rainfed",
+      "key": "wheat/regional_listing/Fatehjang-2016"
+    },
+    {
+      "id": "AC011",
+      "source": "bari-wheat",
+      "crop": "Wheat",
+      "type": "regional_listing",
+      "text": "Dharabi-11 is listed for rainfed Punjab in the BARI guide.",
+      "locator": "Recommended Varieties",
+      "variety": "Dharabi-11",
+      "provinces": [
+        "Punjab"
+      ],
+      "irrigation": "rainfed",
+      "key": "wheat/regional_listing/Dharabi-11"
+    },
+    {
+      "id": "AC012",
+      "source": "bari-wheat",
+      "crop": "Wheat",
+      "type": "regional_listing",
+      "text": "Chakwal-50 is listed for rainfed Punjab in the BARI guide.",
+      "locator": "Recommended Varieties",
+      "variety": "Chakwal-50",
+      "provinces": [
+        "Punjab"
+      ],
+      "irrigation": "rainfed",
+      "key": "wheat/regional_listing/Chakwal-50"
+    },
+    {
+      "id": "AC013",
+      "source": "bari-wheat",
+      "crop": "Wheat",
+      "type": "regional_listing",
+      "text": "BARS-09 is listed for rainfed Punjab in the BARI guide.",
+      "locator": "Recommended Varieties",
+      "variety": "BARS-09",
+      "provinces": [
+        "Punjab"
+      ],
+      "irrigation": "rainfed",
+      "key": "wheat/regional_listing/BARS-09"
+    },
+    {
+      "id": "AC014",
+      "source": "ccri-agronomy",
+      "crop": "Cotton",
+      "type": "fertilizer",
+      "text": "CCRI bases cotton fertilizer use on a soil-analysis report.",
+      "locator": "Fertilizer management",
+      "key": "cotton/fertilizer/14"
+    },
+    {
+      "id": "AC015",
+      "source": "ccri-agronomy",
+      "crop": "Cotton",
+      "type": "irrigation",
+      "text": "Cotton water requirements vary with locality and soil water-holding capacity.",
+      "locator": "Irrigation",
+      "key": "cotton/irrigation/15"
+    },
+    {
+      "id": "AC016",
+      "source": "ccri-agronomy",
+      "crop": "Cotton",
+      "type": "irrigation",
+      "text": "Flowering and fruiting are critical cotton stages for avoiding water stress.",
+      "locator": "Irrigation",
+      "irrigation": "irrigated",
+      "stage": "flowering",
+      "key": "cotton/irrigation/16"
+    },
+    {
+      "id": "AC017",
+      "source": "ccri-agronomy",
+      "crop": "Cotton",
+      "type": "rotation",
+      "text": "CCRI describes incorporating green-manure crops such as berseem or alfalfa before cotton.",
+      "locator": "Soil Fertility Management",
+      "key": "cotton/rotation/17"
+    },
+    {
+      "id": "AC018",
+      "source": "ccri-agronomy",
+      "crop": "Cotton",
+      "type": "nonchemical",
+      "text": "Mechanical weed control should avoid damaging cotton roots.",
+      "locator": "Mechanical Control",
+      "key": "cotton/nonchemical/18"
+    },
+    {
+      "id": "AC019",
+      "source": "ccri-pathology",
+      "crop": "Cotton",
+      "type": "symptom",
+      "text": "Cotton leaf curl can cause upward or downward leaf curling.",
+      "locator": "Cotton Leaf Curl: Symptoms",
+      "disease": "cotton leaf curl virus",
+      "symptom": "leaf curling",
+      "part": "leaf",
+      "key": "cotton/symptom/cotton leaf curl virus"
+    },
+    {
+      "id": "AC020",
+      "source": "ccri-pathology",
+      "crop": "Cotton",
+      "type": "symptom",
+      "text": "Cotton leaf curl can thicken leaf veins.",
+      "locator": "Cotton Leaf Curl: Symptoms",
+      "disease": "cotton leaf curl virus",
+      "symptom": "thickened veins",
+      "part": "leaf",
+      "key": "cotton/symptom/cotton leaf curl virus"
+    },
+    {
+      "id": "AC021",
+      "source": "ccri-pathology",
+      "crop": "Cotton",
+      "type": "symptom",
+      "text": "Leaf-like enations may occur under leaves affected by cotton leaf curl.",
+      "locator": "Cotton Leaf Curl: Symptoms",
+      "disease": "cotton leaf curl virus",
+      "symptom": "leaf enations",
+      "part": "leaf",
+      "key": "cotton/symptom/cotton leaf curl virus"
+    },
+    {
+      "id": "AC022",
+      "source": "ccri-pathology",
+      "crop": "Cotton",
+      "type": "symptom",
+      "text": "Cotton root rot can cause sudden wilting and rotted roots.",
+      "locator": "Root rot: Symptoms",
+      "disease": "root rot",
+      "symptom": "sudden wilting",
+      "part": "plant",
+      "key": "cotton/symptom/root rot"
+    },
+    {
+      "id": "AC023",
+      "source": "ccri-pathology",
+      "crop": "Cotton",
+      "type": "symptom",
+      "text": "Cotton bacterial blight can produce angular dark leaf lesions.",
+      "locator": "Bacterial Blight: Symptoms",
+      "disease": "bacterial blight",
+      "symptom": "angular dark lesions",
+      "part": "leaf",
+      "key": "cotton/symptom/bacterial blight"
+    },
+    {
+      "id": "AC024",
+      "source": "ccri-pathology",
+      "crop": "Cotton",
+      "type": "resistance",
+      "text": "CIM-70 was reported resistant to cotton root rot in the cited historical work.",
+      "locator": "Root rot: Control",
+      "variety": "CIM 70",
+      "disease": "root rot",
+      "strength": "reported_resistant",
+      "key": "cotton/resistance/CIM 70"
+    },
+    {
+      "id": "AC025",
+      "source": "ccri-pathology",
+      "crop": "Cotton",
+      "type": "resistance",
+      "text": "NIAB-78 was reported tolerant, rather than resistant, to cotton root rot.",
+      "locator": "Root rot: Control",
+      "variety": "NIAB 78",
+      "disease": "root rot",
+      "strength": "reported_tolerant",
+      "key": "cotton/resistance/NIAB 78"
+    },
+    {
+      "id": "AC026",
+      "source": "ccri-pathology",
+      "crop": "Cotton",
+      "type": "nonchemical",
+      "text": "Disease-free seed and crop rotation are described as parts of integrated cotton disease management.",
+      "locator": "Plant Pathology introduction",
+      "key": "cotton/nonchemical/26"
+    },
+    {
+      "id": "AC027",
+      "source": "philrice-blight",
+      "crop": "Rice",
+      "type": "symptom",
+      "text": "Bacterial blight can cause water-soaked streaks extending from leaf tips with wavy margins.",
+      "locator": "Symptoms",
+      "disease": "bacterial blight",
+      "symptom": "water-soaked streaks",
+      "part": "leaf",
+      "scope": "general",
+      "key": "rice/symptom/bacterial blight"
+    },
+    {
+      "id": "AC028",
+      "source": "philrice-blight",
+      "crop": "Rice",
+      "type": "symptom",
+      "text": "Milky bacterial ooze may occur on young blight lesions.",
+      "locator": "Symptoms",
+      "disease": "bacterial blight",
+      "symptom": "bacterial ooze",
+      "part": "leaf",
+      "scope": "general",
+      "key": "rice/symptom/bacterial blight"
+    },
+    {
+      "id": "AC029",
+      "source": "philrice-blight",
+      "crop": "Rice",
+      "type": "symptom",
+      "text": "Bacterial blight may cause seedling wilt, called kresek.",
+      "locator": "Symptoms",
+      "disease": "bacterial blight",
+      "symptom": "seedling wilt",
+      "part": "plant",
+      "scope": "general",
+      "key": "rice/symptom/bacterial blight"
+    },
+    {
+      "id": "AC030",
+      "source": "philrice-blight",
+      "crop": "Rice",
+      "type": "nonchemical",
+      "text": "Removing weed hosts and volunteer rice is described as field sanitation for bacterial blight.",
+      "locator": "Management Options: Cultural",
+      "disease": "bacterial blight",
+      "scope": "general",
+      "key": "rice/nonchemical/bacterial blight"
+    },
+    {
+      "id": "AC031",
+      "source": "philrice-blight",
+      "crop": "Rice",
+      "type": "irrigation",
+      "text": "The source describes shallow nursery water and drainage during severe flooding.",
+      "locator": "Management Options: Cultural",
+      "stage": "nursery",
+      "scope": "general",
+      "key": "rice/irrigation/31"
+    },
+    {
+      "id": "AC032",
+      "source": "philrice-blight",
+      "crop": "Rice",
+      "type": "fertilizer",
+      "text": "Proper nitrogen management and plant spacing are described for bacterial blight management.",
+      "locator": "Management Options: Cultural",
+      "disease": "bacterial blight",
+      "scope": "general",
+      "key": "rice/fertilizer/bacterial blight"
+    },
+    {
+      "id": "AC033",
+      "source": "ucdavis-blast",
+      "crop": "Rice",
+      "type": "symptom",
+      "text": "Rice blast can produce diamond-shaped leaf lesions with a yellow halo.",
+      "locator": "Page 1: The Pathogen",
+      "disease": "rice blast",
+      "symptom": "diamond-shaped lesions",
+      "part": "leaf",
+      "scope": "general",
+      "key": "rice/symptom/rice blast"
+    },
+    {
+      "id": "AC034",
+      "source": "ucdavis-blast",
+      "crop": "Rice",
+      "type": "symptom",
+      "text": "Rice neck blast can affect the node below the panicle around heading.",
+      "locator": "Page 1: The Pathogen",
+      "disease": "rice blast",
+      "symptom": "neck lesions",
+      "part": "panicle",
+      "scope": "general",
+      "key": "rice/symptom/rice blast"
+    },
+    {
+      "id": "AC035",
+      "source": "ucdavis-blast",
+      "crop": "Rice",
+      "type": "nonchemical",
+      "text": "Certified seed reduces the risk of introducing blast inoculum into a field.",
+      "locator": "Page 2: Management, Seed",
+      "disease": "rice blast",
+      "scope": "general",
+      "key": "rice/nonchemical/rice blast"
+    },
+    {
+      "id": "AC036",
+      "source": "ucdavis-blast",
+      "crop": "Rice",
+      "type": "fertilizer",
+      "text": "Excess nitrogen can increase rice susceptibility to blast.",
+      "locator": "Page 2: Fertility",
+      "disease": "rice blast",
+      "scope": "general",
+      "key": "rice/fertilizer/rice blast"
+    },
+    {
+      "id": "AC037",
+      "source": "punjab-rice",
+      "crop": "Rice",
+      "type": "maturity",
+      "text": "Basmati 198 is reported to mature in 130 days after transplanting.",
+      "locator": "Achievements: maturity period after transplanting",
+      "variety": "Basmati 198",
+      "value": 130,
+      "unit": "days",
+      "base": "after transplanting",
+      "provinces": [
+        "Punjab"
+      ],
+      "key": "rice/maturity/Basmati 198"
+    },
+    {
+      "id": "AC038",
+      "source": "punjab-rice",
+      "crop": "Rice",
+      "type": "maturity",
+      "text": "Kissan Basmati is reported to mature in 94 days after transplanting.",
+      "locator": "Achievements: maturity period after transplanting",
+      "variety": "Kissan Basmati",
+      "value": 94,
+      "unit": "days",
+      "base": "after transplanting",
+      "provinces": [
+        "Punjab"
+      ],
+      "key": "rice/maturity/Kissan Basmati"
+    },
+    {
+      "id": "AC039",
+      "source": "punjab-rice",
+      "crop": "Rice",
+      "type": "maturity",
+      "text": "KSK 434 is reported to mature in 111 days after transplanting.",
+      "locator": "Achievements: maturity period after transplanting",
+      "variety": "KSK 434",
+      "value": 111,
+      "unit": "days",
+      "base": "after transplanting",
+      "provinces": [
+        "Punjab"
+      ],
+      "key": "rice/maturity/KSK 434"
+    },
+    {
+      "id": "AC040",
+      "source": "punjab-rice",
+      "crop": "Rice",
+      "type": "maturity",
+      "text": "KS 282 is reported to mature in 100 days after transplanting.",
+      "locator": "Achievements: maturity period after transplanting",
+      "variety": "KS 282",
+      "value": 100,
+      "unit": "days",
+      "base": "after transplanting",
+      "provinces": [
+        "Punjab"
+      ],
+      "key": "rice/maturity/KS 282"
+    }
+  ]
+}

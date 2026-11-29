@@ -1,0 +1,8 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?crop ?type ?claim ?scope ?locator ?edition ?checked ?source WHERE {
+ ?record a kz:AdvisoryClaim ; kz:claimCrop/rdfs:label ?crop ; kz:claimType ?type ;
+  kz:claimText ?claim ; kz:claimScope ?scope ; kz:recordOf ?source ;
+  kz:sourceLocator ?locator ; kz:checkedOn ?checked .
+ OPTIONAL { ?source kz:sourceEdition ?edition }
+} ORDER BY ?crop ?type

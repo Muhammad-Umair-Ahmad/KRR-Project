@@ -1,0 +1,185 @@
+{
+  "question": "wheat production Pakistan",
+  "mode": "source-retrieval",
+  "answer": "5 source passages retrieved. These are evidence excerpts, not validated recommendations.",
+  "records": [
+    {
+      "uri": "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-104-1-8d467574cb",
+      "kind": "pdf",
+      "text": "policy development to enhance wheat productivity and profitability in the province. Addressing these gaps can significantly improve wheat yields and contribute to the socio-economic development of Khyber Pakhtunkhwa. Trend analysis of area, production and yield of major food crops in Khyber Pakhtunkhwa of Pakistan The primary food crops cultivated in Khyber Pakhtunkhwa province include wheat, maize, rice and sugarcane. However, investing in modern agricultural technologies and infrastructure in the province presents challenges due to recent economic crises, small landholdings and financial constraints faced by farmers. The government requires precise and advanced information regarding the status of key food crops. Growth and decline trends serve as common summaries of time series data trends. The insights into the growth performance of these selected food commodities would assist the policymakers in implementing appropriate policy measures. The production and yield of wheat crop increased significantly at 1.11 percent and 1.10 percent, respectively, while the area was non-significant during 2009-10 to 2021-22 in the province. Major districts like Swat, Mansehra, Dera Ismail Khan, Mardan, Charsadda, Swabi, Peshawar and Buner collectively contributing 57 percent of total wheat production. From 2009-10 to 2021-22, wheat production and yield have shown moderate but consistent growth rates. However, there are variations within districts, while the area has remained relatively stable. Similarly, production and yield of maize crop increased significantly at 1.06 percent and 0.62 percent, respectively, while the area remained non-significant during 2009-10 to 2021-22 in the province. Major districts like Swat, Mansehra, Mardan, Bunir, Swabi, Shangla and Kohistan collectively Samira Ameen contributing 61 percent of total maize production. From 2009 RO (EC-II)-10 to 2021-22, maize production and yield have seen significant increases, showcasing the province's commendable efforts in sustaining maize cultivation. Factors influencing wheat and maize production include water availability, impacted by rainfall patterns and the supply of essential",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101",
+      "locator": "PDF page 104, passage 1",
+      "status": "source-text-unstructured",
+      "supporting_triples": [
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-104-1-8d467574cb",
+          "https://w3id.org/kisan-zindabad/ontology/chunkOf",
+          "https://w3id.org/kisan-zindabad/resource/pdf-page/year-book-23-24-pdf-104-e9cd97f16a"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-104-1-8d467574cb",
+          "https://w3id.org/kisan-zindabad/ontology/evidenceStatus",
+          "source-text-unstructured"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-104-1-8d467574cb",
+          "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+          "https://w3id.org/kisan-zindabad/resource/crop/maize-637a42a546"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-104-1-8d467574cb",
+          "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+          "https://w3id.org/kisan-zindabad/resource/crop/rice-1b9bc7b737"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-104-1-8d467574cb",
+          "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+          "https://w3id.org/kisan-zindabad/resource/crop/sugarcane-ad32d6a383"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-104-1-8d467574cb",
+          "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+          "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-104-1-8d467574cb",
+          "https://w3id.org/kisan-zindabad/ontology/recordOf",
+          "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101"
+        ]
+      ]
+    },
+    {
+      "uri": "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-18-2-7e98d1b576",
+      "kind": "pdf",
+      "text": "the country. 5. Reduction of import bill and saving of foreign exchange reserves. 6. A considerable amount is injected into the rural economy. Production 2023-24: Samira Ameen High Powered Federal Committee on Agriculture (FCA) in its meeting held on 31 RO (EC-II) st October, 2023 fixed wheat production target at the tune of 32.12 million tons from an area of 8.997 million hectares as given below: Province / Crop Targets proposed by FCA 2022-23 Area Production Yield (000 ha) (000 MT) (Kg/ha) Wheat Punjab 6475 25000 3861 Sindh 1199 4000 3336 Khyber Pakhtunkhwa 781 1600 2049 Balochistan Tuesday, 04 February, 2025, 4:33:58 PM542 1520 2804 Pakistan 8997 32120 3570 Page 13 of 173",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101",
+      "locator": "PDF page 18, passage 2",
+      "status": "source-text-unstructured",
+      "supporting_triples": [
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-18-2-7e98d1b576",
+          "https://w3id.org/kisan-zindabad/ontology/chunkOf",
+          "https://w3id.org/kisan-zindabad/resource/pdf-page/year-book-23-24-pdf-18-6aaaa946ec"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-18-2-7e98d1b576",
+          "https://w3id.org/kisan-zindabad/ontology/evidenceStatus",
+          "source-text-unstructured"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-18-2-7e98d1b576",
+          "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+          "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-18-2-7e98d1b576",
+          "https://w3id.org/kisan-zindabad/ontology/recordOf",
+          "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101"
+        ]
+      ]
+    },
+    {
+      "uri": "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-17-2-f89cc0e4cb",
+      "kind": "pdf",
+      "text": "4:33:58 PM Ramazan-ul-Mubarik. 11. Initiated issuance of Phyto certificates electronically through Pakistan Single Window (PSW) 12. Replies to all the relevant writ petitions filed in different courts were got vetted from Law & Justice Division. 13. Effective supervision of POD, FWMC, PARC, PTB and DPP in all technical matters. 14. During the year more than 60 Assembly and Senate Starred, Un-Starred, Motions and Briefs were furnished by the Technical Wing FOOD SECURITY COMMISSIONER Samira Ameen RO (EC-II) –II FSC-II Wing deals with main issue of wheat crop and its production and other issues: - Importance: Wheat is the staple crop and it ensures food security of the country. During 2023-24 wheat was cultivated on 9,741 thousand hectares against last year area of 8,977 thousand hectares recorded increase of 7.84%. Wheat contributes 8.2 percent value added in agriculture and 1.9 percent to GDP. The production of wheat stood at 31.81 million tons compared to 28.16 million tons last year, a growth of 12.96% was observed in wheat production. Wheat production increased as Government has announced minimum support price (MSP) to Rs. 3900/40 kg ensuring better economic returns to mitigate higher input cost. Self Tuesday, 04 February, 2025, 4:33:58 PM-sufficiency in wheat has been an objective of every Government and thus always challenges for the agriculture experts and policy makers to meet 80% of the dietary needs with 38% share in calorie intake. Page 12 of 173",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101",
+      "locator": "PDF page 17, passage 2",
+      "status": "source-text-unstructured",
+      "supporting_triples": [
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-17-2-f89cc0e4cb",
+          "https://w3id.org/kisan-zindabad/ontology/chunkOf",
+          "https://w3id.org/kisan-zindabad/resource/pdf-page/year-book-23-24-pdf-17-2ce7adf031"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-17-2-f89cc0e4cb",
+          "https://w3id.org/kisan-zindabad/ontology/evidenceStatus",
+          "source-text-unstructured"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-17-2-f89cc0e4cb",
+          "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+          "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-17-2-f89cc0e4cb",
+          "https://w3id.org/kisan-zindabad/ontology/recordOf",
+          "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101"
+        ]
+      ]
+    },
+    {
+      "uri": "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-59-1-38fcdf8509",
+      "kind": "pdf",
+      "text": "lines were contributed for testing in the National Uniform Wheat Trials (NUWYT). Two advance lines (NR 683 and NR 682) performed well in first year of NUWYT and got first and 8th position at Pakistan level under rain fed conditions. These lines will be released as varieties next year. Speed breeding:Pakistan’s first Speed Breeding facility rapidly developed more than 1000 new wheat lines for future wheat varieties. To fast-track the development of more productive and climate-resilient wheat varieties, PARC has established a new speed-breeding facility at the Wheat Programme NARC, Islamabad. Through this facility, we have advanced 310 wheat populations from F0 to F6 generations rapidly. These wheat generations just took 12 to 14 months from the first filial generation to the sixth filial generation through this speed breeding facility, otherwise, they take 6 years in the field. Rapidly developed 800 wheat lines through this technology having different valuable traits are now under field trials for evaluation and selection. CROP MANAGEMENT Development of Production Technologies 10 different types of crop management experiments were conducted during crop season 2023-24, to find out the most suitable planting window, planting density, optimum fertilizers levels, Biochar, Effect of Mg, Climate Smart Agriculture, Seed Production of latest wheat cultivars, dissemination and popularization of Samira Ameen RO (EC-II) wheat varieties at the farmer’s fields, Foliar application of Urea and conservation agriculture etc. to find out the best management practices. Wheat planting during the first week of November had maximum Grain yield (7871 kg/ha) in comparison with the last week of December (2610 kg/ha). Moreover, Maximum Grain yield (3134 kg/ha) was recorded with seed rate 100 kg/ha. Dissemination of improved varieties and Production technology: During crop season 2023-24, under various projects 222 demonstration plots were planted on farmer fields/ research centres throughout the country. It’s worth mentioning",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101",
+      "locator": "PDF page 59, passage 1",
+      "status": "source-text-unstructured",
+      "supporting_triples": [
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-59-1-38fcdf8509",
+          "https://w3id.org/kisan-zindabad/ontology/chunkOf",
+          "https://w3id.org/kisan-zindabad/resource/pdf-page/year-book-23-24-pdf-59-dea02e062d"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-59-1-38fcdf8509",
+          "https://w3id.org/kisan-zindabad/ontology/evidenceStatus",
+          "source-text-unstructured"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-59-1-38fcdf8509",
+          "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+          "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-59-1-38fcdf8509",
+          "https://w3id.org/kisan-zindabad/ontology/recordOf",
+          "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101"
+        ]
+      ]
+    },
+    {
+      "uri": "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-103-3-22b80c048c",
+      "kind": "pdf",
+      "text": "wheat yield in the province remains below the national average. The data sourced from FSC&RD Peshawar shows that during 2023-24, the province yielded 17,762.15 tonnes of wheat seed, with the private sector contributing 70 percent. Major Samira Ameen varieties grown were Pirsabak-13, Gulzar-19 and Pirsabak RO (EC-II)-19 that together dominated both cultivated area and production. Four-fifths of the area and production of wheat seed from the pre-basic category were attributed to Agriculture Research Department while basic, certified and approved wheat seed were predominantly produced by the Agriculture Extension department. The private sector plays a critical role in tackling the farmers’ challenges in accessing improved seeds. According to FSC&RD records, 62 percent of the inspected area and 70 percent of the production was originated from the private sector. Private seed companies possessed substantial land for wheat seed production and collaboration with farmers, however, these companies were grapped with financial challenges, exacerbated by the current price hikes, high mark-up on interest that hindered their expansion in the business. The companies highlighted the need in terms of policy support, financial mechanism and trainings along with subsidy provision on inputs and for regular meetings. The total wheat seed requirement for the province was 92,817 tonnes with 52 percent for unirrigated land. Tuesday, 04 February, 2025, 4:33:58 PM There was deficit in certified seed availability, necessitating an additional 18,354 hectares of wheat production area to meet target given by Federal Committee of Agriculture for 2023-24.The findings emphasize the need for effective public-private collaboration, increased research funding, expansion of extension services and Page 98 of 173",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101",
+      "locator": "PDF page 103, passage 3",
+      "status": "source-text-unstructured",
+      "supporting_triples": [
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-103-3-22b80c048c",
+          "https://w3id.org/kisan-zindabad/ontology/chunkOf",
+          "https://w3id.org/kisan-zindabad/resource/pdf-page/year-book-23-24-pdf-103-af3df12f71"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-103-3-22b80c048c",
+          "https://w3id.org/kisan-zindabad/ontology/evidenceStatus",
+          "source-text-unstructured"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-103-3-22b80c048c",
+          "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+          "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f"
+        ],
+        [
+          "https://w3id.org/kisan-zindabad/resource/pdf-chunk/year-book-23-24-pdf-103-3-22b80c048c",
+          "https://w3id.org/kisan-zindabad/ontology/recordOf",
+          "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "uri": "https://w3id.org/kisan-zindabad/resource/source/3eab9cb4d101",
+      "title": "Pakistan Ministry of National Food Security and Research Year Book 2023-24",
+      "path": "Data/Year Book 23-24.pdf",
+      "note": "Historical ministry report; page numbers in this graph are physical PDF pages."
+    }
+  ],
+  "reasoning_path": "Lexical candidate retrieval → RDF subject verification → recordOf/sourceRow or chunkOf/pageOf evidence",
+  "limitations": [
+    "Q&A archive is excluded by default; use --include-archive for clearly labeled unvalidated source examples.",
+    "Lexical OR retrieval may return partial matches. Text co-mentions do not establish biological relationships."
+  ]
+}

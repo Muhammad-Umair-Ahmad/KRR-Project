@@ -1,0 +1,15 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Iteration 2 | multi-hop + inference (two property chains)
+# Wheat varieties named in calendar windows of zones in Punjab, with their breeder.
+# varietyListedInZone = listedInCalendar o inZone ; varietyBredBy = describedBy o bredBy (both inferred only)
+SELECT DISTINCT ?varietyName ?zoneName ?breederName
+WHERE {
+ ?crop rdfs:label "Wheat" .
+ ?variety kz:varietyOf ?crop ; rdfs:label ?varietyName ; kz:varietyListedInZone ?zone .
+ ?zone kz:locatedIn/rdfs:label "Punjab" ; rdfs:label ?zoneName .
+ OPTIONAL { ?variety kz:varietyBredBy/rdfs:label ?breederName }
+} ORDER BY ?zoneName ?varietyName

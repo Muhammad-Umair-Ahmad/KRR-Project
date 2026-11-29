@@ -1,4 +1,167 @@
-# KRR-Project
-Muhammad Umair Ahmad - 24i-2545
+# Kisan Zindabad
 
-Malaika Malaika - 24i-2025
+Knowledge-graph grounded agriculture advisor for Pakistan, AI-3001 KRR, Fall 2026.
+Team: Muhammad Umair Ahmad (24i-2545) and Malaika (24i-2025), AI-C.
+Repository: https://github.com/Muhammad-Umair-Ahmad/KRR-Project
+
+The app retrieves source-backed agriculture facts, applies symbolic reasoning, and asks a local or
+API-hosted language model to explain the evidence. It shows stored facts, inferred facts, predictions,
+source passages and generated wording separately. No image data is ingested.
+
+## What it can answer
+
+- Source-listed sowing windows by crop, date, province or agro-ecological zone.
+- Seed rates, growing periods and harvest windows already present in the crop calendar.
+- Variety listings, breeders, release/registration years and province counts.
+- Calendar-to-variety-workbook joins, crop-specific symptom differentials, scoped resistance and maturity facts.
+- Persistent farm context with follow-ups, explainable candidates, exclusions and unknown/conflicting evidence.
+- Wheat, rice and cotton decisions in Punjab and Sindh; the wider graph remains available in Explore graph.
+- Historical report indicators and source passages, with provenance.
+- All 15 original competency questions through graph retrieval and mapped SPARQL queries.
+
+District names are accepted only for the 23 cities/districts explicitly named in calendar zone descriptions;
+answers remain zone-level. Missing locations prompt clarification. ISO dates, English month names,
+“today”/“tomorrow” in Asia/Karachi, and a small Roman Urdu vocabulary are supported.
+
+The connected advisor provides scoped irrigation/fertilizer principles and a small set of nonchemical
+management and rotation records. Farm-specific numerical schedules, verified spray products/doses,
+current weather and current market prices remain unsupported and report missing evidence. Historical variety lists
+are not proof of current registration or farm suitability. This is a bounded advisory prototype: it is not
+yet demonstrated to answer most arbitrary farmer questions. See [capabilities and next work](docs/project_status.md).
+
+## Setup
+
+Python 3.10+; Java is optional for HermiT. The redesigned React frontend also uses Node/npm. From this repository root:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install -e .
+cp config/config.example.yaml config/config.yaml
+```
+
+The requirements include the CLI, FastAPI website, Streamlit, raw-data ingestion, tests and optional OWL
+validation. For a minimal installation, use `pip install -e .` and select extras `web`, `app`, `ingest`, `owl`, `dev`.
+The project uses local data paths; run from this checkout with an editable installation.
+
+Install Ollama separately and pull the model named in your config, for example:
+
+```bash
+ollama pull qwen2.5-coder:3b
+ollama serve                       # only if the Ollama application is not already serving
+```
+
+The model must actually be installed. The website health indicator reports a missing model or unreachable
+Ollama service. Change `llm.model` for another local model. For an OpenAI-compatible provider, set
+`backend: openai`, its `base_url` and `model`, and put the key in `LLM_API_KEY`; keys do not belong in YAML.
+`config/config.yaml` is ignored by Git. `KZ_LLM_BACKEND` and `KZ_LLM_MODEL` override model settings.
+The locally verified default is the installed 3B model. Qwen 7B was also downloaded, but its full live
+comparison did not complete; its partial diagnostic output is not a completed evaluation or accuracy claim.
+
+## Run
+
+```bash
+npm --prefix web/frontend ci                  # first frontend setup
+npm --prefix web/frontend run build           # rebuild after frontend changes
+python web/server.py                           # http://localhost:8000, API docs /api/docs
+streamlit run app/streamlit_app.py              # alternative teaching/demo UI
+python -m kisan ask "What seed rate does wheat need in Central Punjab?"
+python -m kisan chat
+python -m kisan farm "What can I grow?" --province Punjab --date 2026-06-07
+python -m kisan ask "Which crops can be sown on June 7 in Punjab?" --mode both
+```
+
+The React website opens with four warm, native-scroll chapters and a procedural growing leaf, then the
+**Kisan Assistant**: save your location/date/water supply, choose a crop,
+explore varieties, describe symptoms and inspect management evidence. Follow-up questions reuse saved
+context. Sources, why/why-not criteria and downloadable decision RDF are included. The local session
+is stored in `.runtime/advisory.sqlite3`; the browser retains only its opaque session ID. Reset removes
+that session and its history. This is a local demo, without multi-user authentication.
+
+Explore graph, Compare, Sowing Planner and Inside the Graph remain available at `/explorer`.
+The complete React/Tailwind/Three.js/GSAP implementation and development instructions are in
+[web/frontend/README.md](web/frontend/README.md). Without a frontend build, the server serves the earlier UI. The connected advisor
+and planner need no LLM. Optional AI explanation can display only sentences matching cited source text;
+unverified model wording stays in the technical audit. This conservative policy can cause frequent source
+fallbacks and does not constitute a general semantic-entailment validator. `KZ_LLM_BACKEND=offline` enables an explicitly labelled evidence template for tests; it must
+not be reported as an LLM experiment. Ollama grounding uses structured claim/citation output; citation
+checks verify evidence IDs, not semantic entailment. Invalid citations can trigger a visible evidence-template
+fallback. Raw model responses and the displayed answer remain separate in JSON results.
+
+## Rebuild and verify
+
+All six raw files and the original ingestion source are present. No sibling folder is required at runtime.
+
+```bash
+python -m kisan rebuild-v1       # raw files -> compressed Iteration 1 graph; needs pypdf
+python -m kisan build            # ontology -> upgrade -> reason -> queries -> validate -> TransE
+python -m pytest -q
+python scripts/audit_app.py      # declared farmer-question sample; retrieval coverage, not LLM accuracy
+```
+
+The recovered ingestion runs in a temporary directory, retaining the v1.0 graph and source audit. Its
+rebuild was checked against the previous snapshot: 308,064 triples, with no added or missing triples.
+The current graph contains 311,877 explicit instance triples; the app loads 198,356 structured/schema
+triples and 62,038 inferred triples. It includes 99 crops, 1,346 varieties, 1,267 variety records, 102 calendar
+windows, 17 zones, 429 PDF passages and 25,410 unvalidated Q&A records.
+
+Build commands can also run separately: `build-ontology`, `upgrade`, `reason`, `queries`, `validate`, `linkpred`.
+SHACL/HermiT results are in `results/validation/`; HermiT is optional and a skipped check is recorded as such.
+
+## Evaluation and explainability
+
+```bash
+python -m kisan eval                              # ten verbatim original Iteration 1 CQs
+python -m kisan eval --questions eval/extended_questions.yaml  # additional farmer-facing cases
+python -m kisan explain                           # four evidence/reasoning examples
+python -m kisan eval-journey                      # 30 authored rule-workflow cases
+python scripts/check_advisory_sources.py           # checked-in snapshot hash integrity
+```
+
+Evaluation uses the same model/settings for LLM-only and grounded conditions. Results are stored under
+`results/eval/<model>/<question-set>/`, with raw responses, expected facts, comparison CSV/Markdown and
+blank human-review verdicts. Automatic substring checks are suggestions, not final correctness. Template
+fallbacks and deterministic refusals are counted separately from actual grounded LLM answers. Older flat
+result folders are historical experiments with the former question set and code, not current performance.
+
+The new farmer-workflow benchmark is saved separately in `results/farmer_journeys/`. It reports
+fixture agreement, retrieval, completeness, citation/provenance coverage and refusal behavior separately.
+All 30 authored cases currently match their fixtures; this is regression coverage, not an estimate of
+unseen farmer-question accuracy. Independent agronomic and semantic review remain pending.
+
+## Protégé and GraphDB
+
+Open `ontology/kisan_zindabad_with_data.owl` in Protégé and run HermiT. Import
+`ontology/kisan_zindabad.ttl` and `rdf/instances.ttl` into GraphDB with OWL2-RL. Never import
+`rdf/inferred.nq` as explicit facts: GraphDB should derive its own conclusions.
+
+With a running GraphDB server, `python scripts/graphdb.py` creates/imports the dedicated Iteration 2
+repository and runs all queries with inference off/on. Replacing nonempty project repositories requires
+`--replace`; unrelated repositories are refused. GraphDB was not running during consolidation; historical
+Iteration 1 server results are kept separately and are not presented as fresh Iteration 2 execution.
+
+## Repository map
+
+| Path | Purpose |
+|---|---|
+| `src/kisan/` | Current build, rules, TransE, retrieval, prompts, evaluation and CLI |
+| `src/iteration1/` | Recovered original ingestion and legacy source, plus rebuild adapter |
+| `web/frontend/`, `web/server.py`, `web/static/`, `app/` | React frontend, FastAPI API, preserved research UI and Streamlit |
+| `data/raw/`, `data/curated/` | Six unchanged sources and traceable correction/extension tables |
+| `ontology/`, `rdf/` | Current schema, SHACL, explicit data, separate inferred delta and text index |
+| `sparql/queries/` | 27 executable queries |
+| `results/` | Actual build, reasoning, validation, prediction and evaluation outputs |
+| `docs/iteration1/` | Original CQs/mapping, reports, URI/model documentation and visualizations |
+| `docs/briefs/` | User-supplied project and Iteration 2 briefs |
+| `docs/competency_questions.md` | Original 15 CQs mapped to the consolidated query paths |
+| `docs/consolidation_manifest.json` | Recovered files, duplicate handling and excluded generated bundles |
+| `docs/requirements_checklist.md` | Implementation evidence and remaining submission work |
+
+The sibling `Old code` folder is retained as an untouched backup. Duplicate raw data, nested submission
+ZIPs, redundant historical CSVs and the duplicate website dependency list are not copied into this repo.
+Local virtual environments/runtime databases are ignored and retained locally.
+
+Code and documentation use AI assistance. Methods and data references are in `docs/references.md`.
+Team members must review, understand and defend their own contributions; no retrospective contribution
+history or submission claims are manufactured.

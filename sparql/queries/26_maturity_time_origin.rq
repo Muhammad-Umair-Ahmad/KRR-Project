@@ -1,0 +1,6 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?variety ?value ?unit ?timeOrigin ?claim WHERE {
+ ?record a kz:AdvisoryClaim ; kz:claimType "maturity" ; kz:claimVariety/rdfs:label ?variety ;
+ kz:measurementValue ?value ; kz:measurementUnit ?unit ; kz:measurementBase ?timeOrigin ; kz:claimText ?claim .
+}

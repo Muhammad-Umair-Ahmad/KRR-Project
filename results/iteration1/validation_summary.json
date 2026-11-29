@@ -1,0 +1,15 @@
+{
+  "qa_count_matches_original": true,
+  "calendar_count_matches_original": true,
+  "pdf_page_count_matches_original": true,
+  "all_nonempty_spreadsheet_rows_preserved": true,
+  "more_than_500_instance_triples": true,
+  "more_than_500_structured_triples": true,
+  "at_least_eight_queries": true,
+  "every_query_executed": true,
+  "every_query_has_results": true,
+  "shacl_conforms": true,
+  "no_asserted_diagnosis_or_treatment": true,
+  "all_sources_present": true,
+  "all_rdf_subjects_are_iris_or_blank_nodes": true
+}

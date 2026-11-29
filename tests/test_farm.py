@@ -1,0 +1,176 @@
+"""Connected farmer journey, open-world gaps and provenance regressions."""
+import importlib.util
+import json
+from pathlib import Path
+from types import SimpleNamespace
+
+import pytest
+from rdflib import Graph, Literal, URIRef
+from rdflib.namespace import RDF
+
+from kisan.advisory.context import FarmContext
+from kisan.advisory.engine import AdvisoryEngine
+from kisan.advisory.service import AdvisoryService
+from kisan.advisory.store import SessionStore
+from kisan.common import KZ, ONTOLOGY_TTL, SHAPES_TTL, load_graph
+from kisan.qa.kg import get_kg
+from kisan.qa.llm import LLM, load_config
+
+
+@pytest.fixture(scope='module')
+def engine():return AdvisoryEngine(get_kg())
+
+
+@pytest.fixture
+def service(tmp_path):
+    cfg=load_config();cfg['llm']['backend']='offline'
+    return AdvisoryService(SimpleNamespace(kg=get_kg(),llm=LLM(cfg)),SessionStore(tmp_path/'farm.sqlite3'))
+
+
+def test_full_farmer_journey_and_session_restore(service):
+    sid=service.create({'province':'Punjab','date':'2026-06-07','irrigation':'irrigated'})['session_id']
+    r=service.ask(sid,'What can I grow?')
+    assert {c['name'] for c in r['candidates']}=={'Cotton','Rice'}
+    assert any(c['name']=='Wheat' for c in r['excluded'])
+    r=service.ask(sid,'Which varieties match?',{'crop':'Rice'})
+    assert r['candidates'] and all('Historical' in ' '.join(c['limitations']) for c in r['candidates'])
+    r=service.ask(sid,'My leaves have diamond shaped spots',{'stage':'tillering'})
+    assert any(c['name']=='rice blast' for c in r['candidates'])
+    assert all(c['state']=='possible' for c in r['candidates'])
+    r=service.ask(sid,'What management information is available?',{'problem':'rice blast'})
+    assert any('Certified seed' in c['name'] for c in r['candidates'])
+    r=service.ask(sid,'Which fungicide should I spray?')
+    assert not r['candidates'] and r['knowledge_state']=='unknown' and r['authorization_records_loaded']==0
+    reloaded=AdvisoryService(service.qa,SessionStore(service.store.path))
+    assert reloaded.store.get(sid)[0].crop=='Rice'
+    assert len(reloaded.store.history(sid))==5
+    assert 'urn:kisan:decision:' in r['trace_ttl']
+
+
+def test_context_isolation_clear_and_crop_change(service):
+    a=service.create({'crop':'Wheat','symptoms':['yellow stripes'],'variety':'AS-2002'})['session_id']
+    b=service.create({'crop':'Cotton'})['session_id']
+    service.update(a,{'crop':'Rice'})
+    ctx,_=service.store.get(a)
+    assert ctx.symptoms==[] and ctx.variety==''
+    assert service.store.get(b)[0].crop=='Cotton'
+    service.store.delete(a)
+    with pytest.raises(KeyError):service.store.get(a)
+    assert service.store.get(b)[0].crop=='Cotton'
+
+
+def test_pending_question_continues_with_short_answer(service):
+    sid=service.create()['session_id']
+    assert service.ask(sid,'What can I grow?')['status']=='needs_clarification'
+    r=service.ask(sid,'Punjab')
+    assert r['intent']=='crops' and r['status']=='needs_clarification'
+    r=service.ask(sid,'2026-06-07')
+    assert {c['name'] for c in r['candidates']}=={'Cotton','Rice'}
+
+
+@pytest.mark.parametrize('ctx',[{'date':'2026-02-30'},{'irrigation':'maybe'},{'units':'bucket'},{'soil_test':'yes'},{'symptoms':'yellow'},{'extra':'x'}])
+def test_invalid_context_rejected(ctx):
+    with pytest.raises((ValueError,TypeError)):FarmContext.from_dict(ctx)
+
+
+def test_scope_and_unknown_geography(engine):
+    for ctx in [dict(crop='Potato',province='Punjab',date='2026-06-07'),dict(crop='Wheat',province='Balochistan',date='2026-06-07'),dict(crop='Wheat',district='Lahore',date='2026-06-07')]:
+        r=engine.evaluate('What can I grow?',FarmContext.from_dict(ctx))
+        assert not r['candidates'] and (r['gaps'] or r['follow_up'])
+
+
+def test_district_alias_preserves_zone_granularity(engine):
+    r=engine.evaluate('What can I grow?',FarmContext.from_dict(dict(district='Faisalabad',date='2026-06-07')))
+    assert {c['name'] for c in r['candidates']}=={'Rice'}
+    assert 'zone-level' in ' '.join(r['gaps'])
+
+
+def test_resistance_tolerance_and_missing_traits_are_distinct(engine):
+    r=engine.evaluate('Which varieties resist root rot?',FarmContext.from_dict(dict(crop='Cotton',province='Punjab',resistance_target='root rot')))
+    assert any(c['name'].replace(' ','')=='CIM70' for c in r['candidates'])
+    assert any(c['name'].replace(' ','')=='NIAB78' for c in r['unknown'])
+    assert not any('NIAB' in c['name'] for c in r['excluded'])
+
+
+def test_conflicting_resistance_claims_are_not_accepted(engine,monkeypatch):
+    claims=list(engine.claims)
+    positive=next(c for c in claims if c['type']=='resistance' and c['strength']=='reported_resistant')
+    monkeypatch.setattr(engine,'claims',claims+[dict(positive,polarity='opposes')])
+    r=engine.evaluate('Which varieties resist root rot?',FarmContext.from_dict(dict(crop='Cotton',province='Punjab',resistance_target='root rot')))
+    assert any(c['name'].replace(' ','')=='CIM70' for c in r['conflicts'])
+    assert not any(c['name'].replace(' ','')=='CIM70' for c in r['candidates'])
+
+
+def test_symptom_matching_is_crop_specific_and_not_diagnosis(engine):
+    r=engine.evaluate('Investigate symptoms',FarmContext.from_dict(dict(crop='Cotton',symptoms=['diamond shaped spots'])))
+    assert not r['candidates']
+    r=engine.evaluate('Investigate symptoms',FarmContext.from_dict(dict(crop='Cotton',symptoms=['leaf curling','thickened veins'])))
+    assert any('leaf curl' in c['name'] for c in r['candidates'])
+    assert all('not a confirmed diagnosis' in ' '.join(c['limitations']) for c in r['candidates'])
+
+
+def test_management_requires_scoped_conditions(engine):
+    unknown=engine.evaluate('Fertilizer guidance',FarmContext.from_dict(dict(crop='Wheat',province='Punjab')))
+    assert not unknown['candidates'] and unknown['follow_up']
+    scoped=engine.evaluate('Fertilizer guidance',FarmContext.from_dict(dict(crop='Wheat',province='Punjab',irrigation='rainfed',stage='sowing')))
+    assert scoped['candidates']
+    other=engine.evaluate('Fertilizer guidance',FarmContext.from_dict(dict(crop='Wheat',province='Sindh',irrigation='rainfed',stage='sowing')))
+    assert not other['candidates']
+
+
+def test_maturity_origin_and_unit_conversion(engine):
+    r=engine.evaluate('How long to maturity?',FarmContext.from_dict(dict(crop='Rice',province='Punjab',variety='Kissan Basmati')))
+    assert any('94 days after transplanting' in c['name'] for c in r['candidates'])
+    r=engine.evaluate('What seed rate?',FarmContext.from_dict(dict(crop='Wheat',zone='Central Punjab',units='acre')))
+    assert any('48.56 kg/acre' in c['name'] for c in r['candidates'])
+    assert any(rule['id']=='UNIT-01' for rule in r['rules'])
+
+
+def test_denied_symptom_does_not_count_as_positive(engine):
+    r=engine.evaluate('There are no yellow stripes',FarmContext.from_dict(dict(crop='Wheat',symptoms=['yellow stripes'])))
+    assert r['context']['symptoms']==[]
+    assert not r['candidates']
+
+
+def test_trace_is_rdf_and_passes_recommendation_shapes(engine):
+    from pyshacl import validate
+    r=engine.evaluate('What can I grow?',FarmContext.from_dict(dict(province='Punjab',date='2026-06-07',irrigation='irrigated')))
+    g=Graph().parse(data=r['trace_ttl'],format='turtle')
+    conforms,_,report=validate(g,shacl_graph=load_graph(SHAPES_TTL),ont_graph=load_graph(ONTOLOGY_TTL),inference='rdfs')
+    assert conforms,report
+
+
+def test_incomplete_treatment_record_fails_validation():
+    from pyshacl import validate
+    g=Graph();g.add((URIRef('urn:test:incomplete'),RDF.type,KZ.TreatmentAuthorization))
+    conforms,_,_=validate(g,shacl_graph=load_graph(SHAPES_TTL),ont_graph=load_graph(ONTOLOGY_TTL),inference='rdfs')
+    assert not conforms
+
+
+def test_fabricated_model_claim_does_not_replace_authoritative_result(service,monkeypatch):
+    sid=service.create({'province':'Punjab','date':'2026-06-07','irrigation':'irrigated'})['session_id']
+    monkeypatch.setattr(service.qa.llm,'grounded',lambda *a:('FakeCrop is best and yields 999 kg. [E1]','raw fabricated output'))
+    r=service.ask(sid,'What can I grow?',generate=True)
+    assert r['explanation']['status']=='evidence_fallback'
+    assert 'FakeCrop' not in r['answer'] and 'FakeCrop' not in r['explanation']['text']
+    assert r['explanation']['raw_model_output']=='raw fabricated output'
+
+
+def test_farm_http_sessions_and_rdf_export(service):
+    from fastapi.testclient import TestClient
+    path=Path(__file__).resolve().parents[1]/'web/server.py'
+    spec=importlib.util.spec_from_file_location('farm_web',path);web=importlib.util.module_from_spec(spec);spec.loader.exec_module(web)
+    web._qa=service.qa;web._advisor=service
+    with TestClient(web.app) as client:
+        created=client.post('/api/session',json={'context':{'province':'Punjab','date':'2026-06-07'}})
+        sid=created.json()['session_id']
+        result=client.post('/api/ask',json={'question':'What can I grow?','session_id':sid})
+        assert result.status_code==200,result.text
+        r=result.json();assert r['candidates']
+        trace=client.get(f"/api/session/{sid}/trace/{r['turn_id']}")
+        assert trace.status_code==200 and 'text/turtle' in trace.headers['content-type']
+        assert len(Graph().parse(data=trace.text,format='turtle'))>10
+        assert client.get(f'/api/session/{sid}/trace/999999').status_code==404
+        assert client.post('/api/context',json={'session_id':sid,'context':{'crop':None}}).status_code==422
+        assert client.delete(f'/api/session/{sid}').json()['deleted']
+        assert client.get(f'/api/session/{sid}/history').status_code==404

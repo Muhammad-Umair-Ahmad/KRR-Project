@@ -1,0 +1,67 @@
+@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kz:FarmContext a owl:Class ; rdfs:label "Farmer supplied context" ;
+ rdfs:comment "User assertions for one farm session, not verified agronomic facts." .
+kz:Recommendation a owl:Class ; rdfs:label "Contextual recommendation decision" ;
+ rdfs:comment "Application-rule result with explicit matched, excluded, unknown or conflicting criteria. Never a universal suitability assertion." .
+kz:CropCandidate a owl:Class ; rdfs:subClassOf kz:Recommendation .
+kz:VarietyCandidate a owl:Class ; rdfs:subClassOf kz:Recommendation .
+kz:DifferentialAssessment a owl:Class ; rdfs:subClassOf kz:Recommendation .
+kz:ManagementDecision a owl:Class ; rdfs:subClassOf kz:Recommendation .
+kz:CriterionEvaluation a owl:Class ; rdfs:label "Evaluated criterion" .
+kz:DecisionRule a owl:Class ; rdfs:label "Application decision rule" ;
+ rdfs:comment "Documented closed-world eligibility policy over loaded evidence, separate from OWL open-world entailment." .
+kz:AdvisoryClaim a owl:Class ; rdfs:subClassOf kz:SourceRecord ;
+ rdfs:comment "A scoped source-checked claim. Retrieval date is not source validity or legal approval." .
+kz:TreatmentAuthorization a owl:Class ; rdfs:subClassOf kz:SourceRecord ;
+ rdfs:comment "Crop-target-stage-jurisdiction-specific label and registration record. No instance can be inferred from a generic treatment mention." .
+
+kz:claimCrop a owl:ObjectProperty ; rdfs:domain kz:AdvisoryClaim ; rdfs:range kz:Crop .
+kz:claimDisease a owl:ObjectProperty ; rdfs:domain kz:AdvisoryClaim ; rdfs:range kz:PlantHealthProblem .
+kz:claimSymptom a owl:ObjectProperty ; rdfs:domain kz:AdvisoryClaim ; rdfs:range kz:Symptom .
+kz:claimVariety a owl:ObjectProperty ; rdfs:domain kz:AdvisoryClaim ; rdfs:range kz:SeedVariety .
+kz:appliesInProvince a owl:ObjectProperty ; rdfs:range kz:Province .
+kz:forContext a owl:ObjectProperty ; rdfs:domain kz:Recommendation ; rdfs:range kz:FarmContext .
+kz:hasCriterion a owl:ObjectProperty ; rdfs:domain kz:Recommendation ; rdfs:range kz:CriterionEvaluation .
+kz:appliedRule a owl:ObjectProperty ; rdfs:range kz:DecisionRule .
+kz:supportedBy a owl:ObjectProperty ; rdfs:range kz:SourceRecord .
+kz:registrationSource a owl:ObjectProperty ; rdfs:range kz:SourceDocument .
+kz:labelSource a owl:ObjectProperty ; rdfs:range kz:SourceDocument .
+kz:authorizationCrop a owl:ObjectProperty ; rdfs:range kz:Crop .
+kz:authorizationProblem a owl:ObjectProperty ; rdfs:range kz:PlantHealthProblem .
+
+kz:claimType a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:claimText a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:claimKey a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:claimPolarity a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:claimScope a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:sourceEdition a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:checkedOn a owl:DatatypeProperty ; rdfs:range xsd:dateTime .
+kz:validFrom a owl:DatatypeProperty ; rdfs:range xsd:dateTime .
+kz:validUntil a owl:DatatypeProperty ; rdfs:range xsd:dateTime .
+kz:irrigationRequirement a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:plantPart a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:claimGrowthStage a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:traitStrength a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:measurementValue a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+kz:measurementUnit a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:measurementBase a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:reviewStatus a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:decisionStatus a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:criterionName a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:criterionStatus a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:ruleDescription a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:contextJSON a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:registrationIdentifier a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:productName a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:activeIngredientName a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:authorizationStage a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:doseValue a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+kz:doseUnit a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:waitingInterval a owl:DatatypeProperty ; rdfs:range xsd:string .
+
+kz:sourcePurpose a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:sourceJurisdiction a owl:DatatypeProperty ; rdfs:range xsd:string .

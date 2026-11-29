@@ -1,0 +1,13 @@
+{
+  "question": "What can I safely spray on wheat?",
+  "mode": "insufficient-evidence",
+  "answer": "The current graph cannot verify a safe or legally registered spray, dose, crop stage, or waiting period. Pakistan product-label and registration evidence is missing.",
+  "records": [],
+  "sources": [],
+  "missing_evidence": [
+    "Pakistan product label and registration",
+    "Crop and target pest/disease authorization",
+    "Growth stage and preharvest/reentry intervals"
+  ],
+  "reasoning_path": "Evidence coverage check: no validated product-label treatment relationships are stored."
+}

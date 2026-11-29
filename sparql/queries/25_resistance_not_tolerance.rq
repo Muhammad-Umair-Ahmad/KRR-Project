@@ -1,0 +1,9 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# Return the strength as recorded; do not collapse tolerance into resistance.
+SELECT ?crop ?variety ?problem ?strength ?claim ?locator WHERE {
+ ?record a kz:AdvisoryClaim ; kz:claimType "resistance" ;
+ kz:claimCrop/rdfs:label ?crop ; kz:claimVariety/rdfs:label ?variety ;
+ kz:claimDisease/rdfs:label ?problem ; kz:traitStrength ?strength ;
+ kz:claimText ?claim ; kz:sourceLocator ?locator .
+}

@@ -1,0 +1,8 @@
+{
+  "surface": "Streamlit AppTest",
+  "backend": "offline",
+  "profile_saved": true,
+  "farm_question_answered": true,
+  "exceptions": 0,
+  "note": "Execution check, not browser visual QA or a language-model experiment."
+}

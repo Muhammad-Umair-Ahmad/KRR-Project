@@ -1,0 +1,10 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?cropName ?varietyName
+WHERE {
+ ?window a kz:PlantingWindow ; kz:forCrop/rdfs:label ?cropName ; kz:listsVariety ?variety .
+ ?variety rdfs:label ?varietyName .
+ FILTER NOT EXISTS { ?record a kz:VarietyRecord ; kz:describesVariety ?variety }
+} ORDER BY ?cropName ?varietyName

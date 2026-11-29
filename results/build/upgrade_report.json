@@ -1,0 +1,77 @@
+{
+  "input_triples": 308064,
+  "zones_mapped": 17,
+  "regions": {
+    "raw_region_values": 46,
+    "old_location_nodes_removed": 46,
+    "triples_removed_with_old_nodes": 187,
+    "resolution_counts": {
+      "exact": 1010,
+      "region-with-sector": 49,
+      "multi-region": 23,
+      "multi-region-with-sector": 4,
+      "sector-only": 18,
+      "spelling-variant": 129,
+      "partially-resolved": 1,
+      "organization-in-region-column": 33
+    },
+    "kp_records_before_fix_exact_label_only": 183,
+    "kp_records_after_fix": 319,
+    "records_per_province": {
+      "Punjab": 732,
+      "Sindh": 146,
+      "Khyber Pakhtunkhwa": 319,
+      "Balochistan": 22,
+      "Gilgit-Baltistan": 0,
+      "Azad Jammu and Kashmir": 0,
+      "Islamabad Capital Territory": 24
+    }
+  },
+  "crop_categories": {
+    "FodderCrop": 15,
+    "MedicinalCrop": 4,
+    "SugarCrop": 1,
+    "FruitCrop": 28,
+    "VegetableCrop": 23,
+    "OilseedCrop": 10,
+    "PulseCrop": 8,
+    "CerealCrop": 8,
+    "FibreCrop": 3,
+    "FlowerCrop": 2
+  },
+  "uncategorised_crops": [
+    "Bean"
+  ],
+  "term_merges": [
+    "jassids -> jassid",
+    "aphids -> aphid",
+    "whiteflies -> whitefly"
+  ],
+  "protection": {
+    "facts": 61,
+    "by_status": {
+      "dataset-label": 37,
+      "source-text-curated": 18,
+      "external-reference-curated": 6
+    },
+    "by_predicate": {
+      "affectsCrop": 54,
+      "causedBy": 4,
+      "resistantTo": 1,
+      "sameAs": 1,
+      "hasSymptom": 1
+    },
+    "new_entities": {
+      "Disease": 22,
+      "Pest": 1,
+      "Pathogen": 4
+    }
+  },
+  "advisory": {
+    "sources": 7,
+    "claims": 40
+  },
+  "output_triples": 311877,
+  "structured_triples": 197600,
+  "text_index_rows": 25839
+}

@@ -1,0 +1,660 @@
+{
+  "head": {
+    "vars": [
+      "zoneName",
+      "varietyName",
+      "breeder",
+      "status",
+      "calendarRow",
+      "varietyRow"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "AS 2002"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "81"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "AS-2002"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "81"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Auqab 2000"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "72"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pasban 90"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "40"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Lower Sindh"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Imdad 05"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, Sakrand"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "100"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Lower Sindh"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Mehran 89"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "ARI, Tandojam"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "39"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "NWFP"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Daman 98"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "ARI, D.I. Khan"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "12"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "66"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "NWFP"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Khyber 87"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "CCRI, Pirsabak"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "12"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "35"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "NWFP"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Khyber 87"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "CCRI, Pirsabak"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "11"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "35"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "NWFP"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Saleem 2000"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "CCRI, Pirsabak"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "12"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "79"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Plains of Balochistan"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Zarghoon 79"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "ARI, Sariab, Quetta"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "16"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Plains of Balochistan"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Zarlashta 99"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "ARI, Sariab, Quetta"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "71"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "AS 2002"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "9"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "81"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "AS-2002"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "9"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "81"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Auqab 2000"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "9"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "72"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Chakwal 97"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "BARI, AARI, Chakwal"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "10"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "60"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "AS 2002"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "81"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "AS-2002"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "81"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Auqab 2000"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "72"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pasban 90"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "40"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Upland Balochistan"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Sariab 92"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "ARI, Sariab, Quetta"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "46"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Upper Sindh"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Imdad 05"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "WRI, Sakrand"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "100"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Upper Sindh"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Mehran 89"
+        },
+        "breeder": {
+          "type": "literal",
+          "value": "ARI, Tandojam"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "calendarRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "varietyRow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "39"
+        }
+      }
+    ]
+  }
+}

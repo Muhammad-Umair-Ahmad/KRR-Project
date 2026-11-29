@@ -1,0 +1,36 @@
+{
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q --disable-warnings",
+    "passed": 57,
+    "failed": 0
+  },
+  "full_build": {
+    "command": "python -m kisan build",
+    "completed": true,
+    "ontology_classes": 39,
+    "explicit_instances": 311200,
+    "inferred_triples": 61981,
+    "sparql_queries_executed": 23,
+    "shacl_conforms": true,
+    "hermit_consistent": true,
+    "disjointness_violations": 0,
+    "functional_violations": 0
+  },
+  "raw_rebuild": "exact triple-set match; see rebuild_check.json",
+  "python_dependencies": "pip check: no broken requirements",
+  "javascript_syntax": "node --check web/static/app.js passed",
+  "browser_visual_qa": "unavailable: browser access host unavailable",
+  "graphdb_current_execution": "unavailable: localhost:7200 not running",
+  "notes": "These are execution checks, not a claim that every generated answer is semantically correct.",
+  "ollama_model": "qwen2.5-coder:3b is the verified local default; qwen2.5:7b installed, full comparison incomplete",
+  "current_explainability": {
+    "examples": 4,
+    "models": [
+      "ollama:qwen2.5-coder:3b",
+      "ollama:qwen2.5-coder:3b",
+      "ollama:qwen2.5-coder:3b",
+      "none (no LLM call: insufficient evidence)"
+    ],
+    "path": "results/explainability/ollama_qwen2.5-coder_3b/explainability.json"
+  }
+}

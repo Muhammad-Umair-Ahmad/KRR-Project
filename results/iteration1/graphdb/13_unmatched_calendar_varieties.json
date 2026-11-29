@@ -1,0 +1,1062 @@
+{
+  "head": {
+    "vars": [
+      "cropName",
+      "varietyName"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Bean"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "C 42"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Bean"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Y-84 and PARC MS-1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Berseem"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Agaiti"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Berseem"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pachaiti"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Berseem"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Peshawari"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Bitter gourd"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Local-Faisalabad No.1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cabbage"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Drum head"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cabbage"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Golden acre"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Chickpea"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Bittle-98. Apart from this NIFA-95"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cowpea"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "N0. 411 and 82"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cucumber"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Sialkot No.1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Eggplant"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "PP long"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Eggplant"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Posaprel- Multan selection"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Garlic"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Garlic pink"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Garlic"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Garlic white and chinese garlic"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Lentil"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "NIAB Masoor-2002"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Lentil"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Ratta Kalachi-2004"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mustard"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Dunkald"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mustard"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Oscer"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mustard"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pakola"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mustard"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Rainbow"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mustard"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Raya"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mustard"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Raya and Pakola"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mustard"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Sherali"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Oats"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "PD2-LV 65 Scott and S-2000"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Oats"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "PD2-LV 65 and S-2000"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Okra"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pusa green"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Okra"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pusa krinti"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Okra"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "T-13"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Onion"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Desi"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Onion"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Early Grenu"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Onion"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Red"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Onion"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Texas"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Radish"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Desi"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Radish"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Korean four"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Radish"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Muno"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Radish"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Shamora"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Radish"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Yokohama"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "385"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "83"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "KS-133"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "NIAB"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Rachna"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Shaheen"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Super"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Safflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Gilla"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Safflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "US- 10"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Safflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "US-10"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sesame"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "TS-3 P 37-40 and S-17"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sorghum"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "DS-97"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sorghum"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "PARC-SS-1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sorghum"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "PARC-SS-2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sorghum-sudan hybrid"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pak-Sudax"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sorghum-sudan hybrid"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Sadabahar"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sugarcane"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "COJ-84 Fall Planting also practiced successfully"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sugarcane"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "COL-54"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sugarcane"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "L-116 BF-162"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "64 A 93"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Hysun-33"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Hysun-38"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "LG-3580"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "LG-5660"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "NK 278"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Parsun-2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "31-R-88"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Gohar/Azam"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "K 3304"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Kashmir Gold"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Kisan/Islamabad Gold"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pahari"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "R 2207"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "R 2303"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Turnip"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Desi"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Turnip"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Golden ball"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Turnip"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Milan red top"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Turnip"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Purple top"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Watermelon"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Sugar Baby"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Bakhtawar 92"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Bhakar 2001"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Bhitai 04"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Fakhar sarhad Saleem 2000 Ghaznavi 98"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Farid 06"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "GA-2002"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Haider 2002"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Inqalab 91"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Khirman 06"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Manthar 03"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Marvi 2002"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Marwat J-1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Momal 2002"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Naseer 2000"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Panjnad-1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Pirsabak 2005"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Raskoh 06"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "SKD 01"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Sarsabz 86"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Sehar 06"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Shafaq 06"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "TD 01"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Tandojam 83"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Tatar 981"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Ufaq 2000"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Wafaq 2001"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Zam 2004"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "varietyName": {
+          "type": "literal",
+          "value": "Zameendar 80"
+        }
+      }
+    ]
+  }
+}

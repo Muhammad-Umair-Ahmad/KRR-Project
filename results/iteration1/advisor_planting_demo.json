@@ -1,0 +1,76 @@
+{
+  "question": "What can be sown in Central Punjab on 2026-11-14?",
+  "mode": "structured-graph",
+  "answer": "4 source-listed planting windows match Central Punjab on 2026-11-14.",
+  "records": [
+    {
+      "window": "https://w3id.org/kisan-zindabad/resource/calendar/row-0099",
+      "crop": "https://w3id.org/kisan-zindabad/resource/crop/berseem-0575a74c51",
+      "cropName": "Berseem",
+      "zoneName": "Central Punjab",
+      "startMonth": "9",
+      "startDay": "1",
+      "endMonth": "11",
+      "endDay": "30",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+      "row": "99",
+      "note": "Reccommended varieties are:Agaiti, Pachaiti, Peshawari"
+    },
+    {
+      "window": "https://w3id.org/kisan-zindabad/resource/calendar/row-0033",
+      "crop": "https://w3id.org/kisan-zindabad/resource/crop/oats-4e1648f201",
+      "cropName": "Oats",
+      "zoneName": "Central Punjab",
+      "startMonth": "10",
+      "startDay": "15",
+      "endMonth": "11",
+      "endDay": "30",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+      "row": "33",
+      "note": "Mostly irrigated. Reccommended varieties are PD2-LV 65 Scott and S-2000"
+    },
+    {
+      "window": "https://w3id.org/kisan-zindabad/resource/calendar/row-0072",
+      "crop": "https://w3id.org/kisan-zindabad/resource/crop/safflower-68fb999734",
+      "cropName": "Safflower",
+      "zoneName": "Central Punjab",
+      "startMonth": "10",
+      "startDay": "20",
+      "endMonth": "11",
+      "endDay": "30",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+      "row": "72",
+      "note": "Irrigation. Commercial reccommended varieties are Gilla, US- 10, S-208(Spiny) Thori-78 and Pawari-95 (spineless)"
+    },
+    {
+      "window": "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+      "crop": "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+      "cropName": "Wheat",
+      "zoneName": "Central Punjab",
+      "startMonth": "11",
+      "startDay": "1",
+      "endMonth": "12",
+      "endDay": "15",
+      "source": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+      "row": "8",
+      "note": "Reccommended varieties are:Pasban 90, Ufaq 2000, Sehar 06,Inqalab 91, Auqab 2000, Bhakar 2001, AS-2002, Shafaq 06"
+    }
+  ],
+  "sources": [
+    {
+      "uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+      "title": "Crop calendar export supplied by the team",
+      "path": "Data/Crop_Calendar_Data_All.xlsx",
+      "note": "Export date not supplied. Historical source windows, not current weather forecasts."
+    }
+  ],
+  "reasoning_path": "PlantingWindow → inZone → zone label; date FILTER; forCrop → Crop; recordOf → SourceDocument",
+  "limitations": [
+    "Zone-level historical calendar; no district-level extrapolation, weather, soil, or irrigation suitability is inferred."
+  ],
+  "sparql": "PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?window ?crop ?cropName ?zoneName ?startMonth ?startDay ?endMonth ?endDay ?source ?row ?note\nWHERE {\n ?window a kz:PlantingWindow ; kz:forCrop ?crop ; kz:inZone/rdfs:label ?zoneName ;\n  kz:startOrdinal ?start ; kz:endOrdinal ?end ; kz:allYear ?allYear ;\n  kz:startMonth ?startMonth ; kz:startDay ?startDay ; kz:endMonth ?endMonth ; kz:endDay ?endDay ;\n  kz:recordOf ?source ; kz:sourceRow ?row .\n ?crop rdfs:label ?cropName .\n OPTIONAL { ?window kz:additionalInformation ?note }\n FILTER(LCASE(STR(?zoneName)) = LCASE(STR(?selectedZone)))\n FILTER(?allYear || (?start <= ?end && ?start <= ?today && ?end >= ?today) ||\n       (?start > ?end && (?today >= ?start || ?today <= ?end)))\n} ORDER BY ?cropName ?window",
+  "parameters": {
+    "zone": "Central Punjab",
+    "leap_year_ordinal": 319
+  }
+}

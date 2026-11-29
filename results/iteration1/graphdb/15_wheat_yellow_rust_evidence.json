@@ -1,0 +1,158 @@
+{
+  "head": {
+    "vars": [
+      "qa",
+      "question",
+      "status",
+      "source"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-005713"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding yellow rust diseases in wheat in South Asia context"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unvalidated-qa"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-006095"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding yellow rust diseases in wheat in Pakistan agriculture"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unvalidated-qa"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-006865"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding yellow rust diseases in wheat in Pakistan agriculture in Pakistan agriculture in Pakistan agriculture"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unvalidated-qa"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-007884"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding yellow rust diseases in wheat in Pakistan agriculture in Pakistan agriculture"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unvalidated-qa"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-012604"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding yellow rust diseases in wheat"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unvalidated-qa"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-016329"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding yellow rust diseases in wheat in South Asia context in Pakistan agriculture"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unvalidated-qa"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-016418"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding yellow rust diseases in wheat in South Asia context in Pakistan agriculture in Pakistan agriculture"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unvalidated-qa"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-024673"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding yellow rust diseases in wheat in South Asia context in Pakistan agriculture in Pakistan agriculture in Pakistan agriculture"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unvalidated-qa"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        }
+      }
+    ]
+  }
+}

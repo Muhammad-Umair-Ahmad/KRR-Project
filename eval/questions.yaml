@@ -1,0 +1,172 @@
+# Ten verbatim original Iteration 1 questions. Expected facts checked against saved query outputs.
+- id: CQ01
+  original_cq: CQ01
+  question: Which crops have a source-listed sowing window covering June 7, and in
+    which zones?
+  category:
+  - filtering
+  expected: The stored June 7 windows include Cotton, Guar and Rice in source-listed
+    zones. No weather-based suitability is implied.
+  must_include:
+  - cotton
+  - guar
+  - rice
+  min_ratio: 1
+  verified_by: sparql/queries/01_planting_on_june_7.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ02
+  original_cq: CQ02
+  question: Which wheat varieties listed in a calendar window also occur in the variety
+    workbook, and who bred them?
+  category:
+  - multi-hop
+  - kg-dependent
+  expected: Calendar/workbook joins include AS-2002 and Auqab 2000 (WRI, AARI, Faisalabad),
+    Chakwal 97 (BARI, AARI, Chakwal), Imdad 05 (WRI, Sakrand) and Mehran 89 (ARI,
+    Tandojam).
+  must_include:
+  - as-2002|as 2002
+  - auqab
+  - chakwal
+  - imdad
+  - mehran
+  min_ratio: 0.8
+  verified_by: sparql/queries/02_calendar_variety_breeder.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ03
+  original_cq: CQ03
+  question: Which wheat varieties are listed, with their status and optional registration
+    year?
+  category:
+  - basic
+  - optional
+  expected: The workbook contains 196 wheat varieties; entries have preserved rec/disc/unknown
+    status and optional registration year. Display may be limited to recent examples.
+  must_include:
+  - '196'
+  - rec
+  min_ratio: 1
+  verified_by: sparql/queries/03_wheat_variety_details.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ04
+  original_cq: CQ04
+  question: How many distinct listed varieties occur for each crop and source status
+    code?
+  category:
+  - aggregation
+  expected: Counts are grouped by crop and source status; Wheat has 174 rec and 22
+    disc varieties; Cotton has 205 rec varieties. Full groups are in sparql/queries/04_variety_counts.rq
+    outputs.
+  must_include:
+  - wheat
+  - cotton
+  - rec
+  - disc
+  min_ratio: 1
+  verified_by: sparql/queries/04_variety_counts.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ05
+  original_cq: CQ05
+  question: Which wheat-to-variety links are obtained through the inverse of varietyOf?
+  category:
+  - inference
+  expected: The inverse of varietyOf yields wheat hasVariety links; examples include
+    16C038, AARI-2011, AAS-2011 and ANAJ-2017. Full results are in the SPARQL output;
+    a displayed excerpt is not the full workbook listing.
+  must_include:
+  - 16c038
+  - aari
+  - aas
+  min_ratio: 0.67
+  verified_by: sparql/queries/05_inferred_has_variety.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ06
+  original_cq: CQ06
+  question: Which explicitly typed cereals are also inferred to be crops?
+  category:
+  - inference
+  expected: 'Eight cereal types are inferred as crops: Barley, Maize, Millet, Oats,
+    Rice, Sorghum, Sweet corn and Wheat.'
+  must_include:
+  - barley
+  - maize
+  - millet
+  - oats
+  - rice
+  - sorghum
+  - sweet corn
+  - wheat
+  min_ratio: 1
+  verified_by: sparql/queries/06_inferred_cereal_crops.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ07
+  original_cq: CQ07
+  question: Which disease terms co-occur with wheat in unvalidated Q&A records?
+  category:
+  - multi-hop
+  - aggregation
+  expected: Unvalidated lexical Q&A co-mentions include yellow rust and its inferred
+    synonym stripe rust (8 records each), and leaf spot (6 records). Counts do not
+    establish diagnosis or treatment.
+  must_include:
+  - yellow rust
+  - '8'
+  - leaf spot
+  - '6'
+  min_ratio: 1
+  verified_by: sparql/queries/07_qa_disease_mentions.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ08
+  original_cq: CQ08
+  question: Which general entity mentions can be inferred from wheat crop mentions?
+  category:
+  - inference
+  expected: mentionsCrop is a subproperty of mentionsEntity; archived wheat mentions
+    therefore yield inferred general entity mentions. These are lexical records rather
+    than verified advice.
+  must_include:
+  - wheat
+  - inferred
+  - mention
+  min_ratio: 1
+  verified_by: sparql/queries/08_inferred_mentions.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ11
+  original_cq: CQ11
+  question: Which PDF passages mention wheat and exactly which document pages support
+    them?
+  category:
+  - multi-hop
+  expected: Retrieved PDF passages identify source titles and physical page numbers,
+    including wheat material in the Pakistan Agriculture Year Book 2023-24.
+  must_include:
+  - year book
+  - page
+  min_ratio: 1
+  verified_by: sparql/queries/11_pdf_provenance.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.
+- id: CQ12
+  original_cq: CQ12
+  question: What numeric agriculture indicators are reported for Pakistan in 2023–24,
+    with evidence?
+  category:
+  - filtering
+  expected: The 2023-24 Year Book reports agriculture share of GDP 24%, agriculture
+    sector growth 6.25%, and labour force employed in agriculture 37.4%.
+  must_include:
+  - '24'
+  - '6.25'
+  - '37.4'
+  min_ratio: 1
+  verified_by: sparql/queries/12_report_observations.rq
+  scope: Ten verbatim original Iteration 1 CQs; archive questions evaluate metadata,
+    never treatment advice.

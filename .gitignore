@@ -1,0 +1,14 @@
+.venv/
+.runtime/
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+*.log
+config/config.yaml
+*.egg-info/
+.pytest_cache/
+node_modules/
+web/dist/
+*.tsbuildinfo
+

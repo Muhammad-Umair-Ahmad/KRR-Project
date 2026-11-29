@@ -1,0 +1,11 @@
+CQ,auto_correct_A,auto_correct_B,final_correct_A,final_correct_B,hallucinated_or_unsupported_claims_A,hallucinated_or_unsupported_claims_B,grounding_helped,notes
+CQ-01,No,Yes,No,Yes,2; 4; 6; 7,,,
+CQ-02,No,Yes,No,Yes,10; 101; 102; 103; 104; 105; 106; 107; 108; 109; 110; 3; 6; 7,,,
+CQ-03,No,Yes,No,Yes,,,,
+CQ-04,No,Yes,No,Yes,,,,
+CQ-05,No,Yes,No,Yes,10; 101; 102; 103; 104; 105; 106; 107; 108; 109; 110; 3; 4; 5; 8,,,
+CQ-06,No,Yes,No,Yes,467,,,
+CQ-07,No,Yes,No,Yes,,,,
+CQ-08,No,Yes,No,Yes,,,,
+CQ-09,Yes,Yes,Yes,Yes,22,,,
+CQ-10,No,Yes,No,Yes,2.5; 25,,,

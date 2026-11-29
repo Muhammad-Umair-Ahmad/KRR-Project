@@ -1,0 +1,26 @@
+{
+  "engine": "Kisan documented RDFS/OWL forward-chaining subset",
+  "supported_rules": [
+    "subClassOf instance propagation",
+    "subPropertyOf",
+    "domain",
+    "range",
+    "inverseOf",
+    "TransitiveProperty"
+  ],
+  "not_implemented": [
+    "complete OWL DL reasoning",
+    "existential witness generation",
+    "all OWL2-RL rules",
+    "diagnosis or treatment rules"
+  ],
+  "explicit_schema_and_instance_triples": 308388,
+  "inferred_triples": 55076,
+  "materialized_union_triples": 363464,
+  "rules_used": {
+    "rdfs9 subclass": 30565,
+    "rdfs7 subproperty": 23064,
+    "owl inverse": 1345,
+    "rdfs2 domain": 102
+  }
+}

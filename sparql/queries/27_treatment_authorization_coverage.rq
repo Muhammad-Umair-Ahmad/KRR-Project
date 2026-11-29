@@ -1,0 +1,3 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+# Zero is missing evidence, not an assertion that all treatments are forbidden.
+SELECT (COUNT(?record) AS ?loadedAuthorizationRecords) WHERE { ?record a kz:TreatmentAuthorization }

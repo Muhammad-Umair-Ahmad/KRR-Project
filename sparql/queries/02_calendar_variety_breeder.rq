@@ -1,0 +1,12 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?zoneName ?varietyName ?breeder ?status ?calendarRow ?varietyRow
+WHERE {
+ ?window a kz:PlantingWindow ; kz:forCrop/rdfs:label "Wheat" ;
+  kz:inZone/rdfs:label ?zoneName ; kz:listsVariety ?variety ; kz:sourceRow ?calendarRow .
+ ?variety rdfs:label ?varietyName .
+ ?record a kz:VarietyRecord ; kz:describesVariety ?variety ; kz:sourceRow ?varietyRow ;
+  kz:statusCode ?status ; kz:bredBy/rdfs:label ?breeder .
+} ORDER BY ?zoneName ?varietyName ?varietyRow
