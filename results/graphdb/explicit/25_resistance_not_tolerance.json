@@ -1,0 +1,68 @@
+{
+  "head": {
+    "vars": [
+      "crop",
+      "variety",
+      "problem",
+      "strength",
+      "claim",
+      "locator"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "variety": {
+          "type": "literal",
+          "value": "CIM 70"
+        },
+        "problem": {
+          "type": "literal",
+          "value": "root rot"
+        },
+        "strength": {
+          "type": "literal",
+          "value": "reported_resistant"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "CIM-70 was reported resistant to cotton root rot in the cited historical work."
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Root rot: Control"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "variety": {
+          "type": "literal",
+          "value": "NIAB 78"
+        },
+        "problem": {
+          "type": "literal",
+          "value": "root rot"
+        },
+        "strength": {
+          "type": "literal",
+          "value": "reported_tolerant"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "NIAB-78 was reported tolerant, rather than resistant, to cotton root rot."
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Root rot: Control"
+        }
+      }
+    ]
+  }
+}

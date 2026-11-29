@@ -1,0 +1,3 @@
+# Disable inference in GraphDB for the explicit import count: expected 313691.
+SELECT (COUNT(*) AS ?triples)
+WHERE { ?s ?p ?o }

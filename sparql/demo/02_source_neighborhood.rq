@@ -1,0 +1,11 @@
+# A small graph around the traced calendar row; the repository contains the full graph.
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+CONSTRUCT { ?window ?p ?o . ?o ?detail ?value }
+WHERE {
+  VALUES ?window { <https://w3id.org/kisan-zindabad/resource/calendar/row-0003> }
+  ?window ?p ?o .
+  OPTIONAL {
+    FILTER(isIRI(?o))
+    ?o ?detail ?value .
+  }
+}

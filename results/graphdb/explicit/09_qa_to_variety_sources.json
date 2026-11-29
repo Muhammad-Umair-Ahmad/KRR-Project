@@ -1,0 +1,17 @@
+{
+  "head": {
+    "vars": [
+      "sourceName"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Registered and released varieties workbook supplied by the team"
+        }
+      }
+    ]
+  }
+}

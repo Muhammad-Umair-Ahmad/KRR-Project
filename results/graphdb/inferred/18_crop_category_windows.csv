@@ -1,0 +1,9 @@
+categoryLabel,cropsWithWindow,crops
+Crop,35,"Safflower, Sugarcane, Wheat, Rice, Potato, Cotton, Mung bean, Mustard, Sesame, Sunflower, Bean, Garlic, Sweet corn, Lentil, Berseem, Onion, Cowpea, Sorghum-sudan hybrid, Cucumber, Radish, Oats, Alfalfa, Okra, Eggplant, Guar, Barley, Watermelon, Cabbage, Sorghum, Chickpea, Tomato, Turnip, Castor bean, Carrot, Bitter gourd"
+Vegetable crop,13,"Potato, Garlic, Onion, Cucumber, Radish, Okra, Eggplant, Watermelon, Cabbage, Tomato, Turnip, Carrot, Bitter gourd"
+Fodder crop,7,"Berseem, Cowpea, Sorghum-sudan hybrid, Oats, Alfalfa, Guar, Sorghum"
+Cereal crop,6,"Wheat, Rice, Sweet corn, Oats, Barley, Sorghum"
+Oilseed crop,5,"Safflower, Mustard, Sesame, Sunflower, Castor bean"
+Pulse crop,3,"Mung bean, Lentil, Chickpea"
+Sugar crop,1,Sugarcane
+Fibre crop,1,Cotton

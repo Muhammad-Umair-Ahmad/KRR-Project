@@ -1,0 +1,125 @@
+{
+  "head": {
+    "vars": [
+      "provinceName",
+      "records",
+      "privateSector"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "provinceName": {
+          "type": "literal",
+          "value": "Punjab"
+        },
+        "records": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "732"
+        },
+        "privateSector": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "42"
+        }
+      },
+      {
+        "provinceName": {
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        },
+        "records": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "319"
+        },
+        "privateSector": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "provinceName": {
+          "type": "literal",
+          "value": "Sindh"
+        },
+        "records": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "146"
+        },
+        "privateSector": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "11"
+        }
+      },
+      {
+        "provinceName": {
+          "type": "literal",
+          "value": "Islamabad Capital Territory"
+        },
+        "records": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "24"
+        },
+        "privateSector": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "0"
+        }
+      },
+      {
+        "provinceName": {
+          "type": "literal",
+          "value": "Balochistan"
+        },
+        "records": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "22"
+        },
+        "privateSector": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "0"
+        }
+      },
+      {
+        "provinceName": {
+          "type": "literal",
+          "value": "Azad Jammu and Kashmir"
+        },
+        "records": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "0"
+        },
+        "privateSector": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "0"
+        }
+      },
+      {
+        "provinceName": {
+          "type": "literal",
+          "value": "Gilgit-Baltistan"
+        },
+        "records": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "0"
+        },
+        "privateSector": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "0"
+        }
+      }
+    ]
+  }
+}

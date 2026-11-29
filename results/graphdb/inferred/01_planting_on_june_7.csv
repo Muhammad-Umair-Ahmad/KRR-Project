@@ -1,0 +1,12 @@
+cropName,zoneName,startMonth,startDay,endMonth,endDay,window
+Cotton,Lower Sindh,5,30,6,15,https://w3id.org/kisan-zindabad/resource/calendar/row-0097
+Cotton,Southern Punjab,5,30,6,15,https://w3id.org/kisan-zindabad/resource/calendar/row-0095
+Cotton,Upper Sindh,5,30,6,15,https://w3id.org/kisan-zindabad/resource/calendar/row-0096
+Guar,Southern Punjab,3,1,7,31,https://w3id.org/kisan-zindabad/resource/calendar/row-0098
+Rice,Central Punjab,6,1,6,30,https://w3id.org/kisan-zindabad/resource/calendar/row-0013
+Rice,Lower Sindh,4,25,6,10,https://w3id.org/kisan-zindabad/resource/calendar/row-0015
+Rice,Upper Sindh,5,15,6,30,https://w3id.org/kisan-zindabad/resource/calendar/row-0014
+Sweet corn,Azad Jammu and kashmir,5,15,6,15,https://w3id.org/kisan-zindabad/resource/calendar/row-0023
+Sweet corn,Irrigated areas of NWFP (Plains of NWFP),5,15,6,15,https://w3id.org/kisan-zindabad/resource/calendar/row-0021
+Sweet corn,Plains of Balochistan,5,15,6,30,https://w3id.org/kisan-zindabad/resource/calendar/row-0022
+Sweet corn,Sindh,5,15,6,15,https://w3id.org/kisan-zindabad/resource/calendar/row-0019

@@ -1,0 +1,42 @@
+{
+  "head": {
+    "vars": [
+      "symptomName",
+      "diseaseName",
+      "cropName",
+      "resistantVariety"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "symptomName": {
+          "type": "literal",
+          "value": "yellow stripes"
+        },
+        "diseaseName": {
+          "type": "literal",
+          "value": "stripe rust"
+        },
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        }
+      },
+      {
+        "symptomName": {
+          "type": "literal",
+          "value": "yellow stripes"
+        },
+        "diseaseName": {
+          "type": "literal",
+          "value": "yellow rust"
+        },
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        }
+      }
+    ]
+  }
+}

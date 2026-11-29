@@ -1,4 +1,5 @@
 export interface FarmContext {
+  planning_month?: string;
   province: string; zone: string; district: string; date: string; crop: string;
   variety: string; irrigation: string; stage: string; plant_part: string;
   case_id?: string; field_name?: string; language?: 'en'|'ur-Latn'|'ur'; onset?: string; crop_age?: string;
@@ -16,6 +17,7 @@ export interface Candidate {
   criteria?: { name: string; state: string; value?: string }[]; limitations?: string[];
 }
 export interface Decision {
+  conversation?: {status:string;text:string;model:string;mode:string;notice?:string;detail?:string};
   language?: string; localized_summary?: string;
   follow_up_action?: {kind:string;target:string;question:string;options:string[]}|null;
   next_steps?: {for_problem:string;text:string;evidence_ids:string[];scope:string;conditional:boolean}[];
@@ -29,6 +31,6 @@ export interface Decision {
   explanation: { status: string; text: string; validation?: string; detail?: string; raw_model_output?: string };
 }
 export interface Turn { turn_id: number; question: string; result: Decision; created_at: string }
-export interface ImageAssessment {status:string;crop:string;label:string;score:number;message:string;revision:string;top_predictions?:{label:string;score:number}[]}
+export interface ImageAssessment {status:string;crop:string;selected_crop?:string;problem?:string|null;label:string;score:number;message:string;revision:string;top_predictions?:{label:string;score:number}[]}
 export interface Options { health_crops?:string[]; image_assistance?:{ready:boolean;message:string}; core_provinces: string[]; core_crops: string[]; today: string; zones: {name: string; provinces: string[]}[] }
 export const emptyContext: FarmContext = { field_name:'',language:'en',onset:'',crop_age:'',spread:'unknown',severity:'unknown',absent_symptoms:[],uncertain_symptoms:[],province:'', zone:'', district:'', date:'', crop:'', variety:'', irrigation:'unknown', stage:'', plant_part:'', symptoms:[], problem:'', resistance_target:'', soil_test:false, units:'source' };

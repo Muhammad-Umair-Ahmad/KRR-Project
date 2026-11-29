@@ -1,0 +1,1186 @@
+{
+  "head": {
+    "vars": [
+      "cropLabel",
+      "problemLabel",
+      "symptomLabel",
+      "part",
+      "source",
+      "locator"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "bacterial blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "angular dark lesions"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Bacterial Blight: Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "cotton leaf curl virus"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "leaf curling"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Cotton Leaf Curl: Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "cotton leaf curl virus"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "leaf enations"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Cotton Leaf Curl: Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "cotton leaf curl virus"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "thickened veins"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Cotton Leaf Curl: Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "root rot"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "root decay"
+        },
+        "part": {
+          "type": "literal",
+          "value": "root"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Root rot: Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "root rot"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "sudden wilting"
+        },
+        "part": {
+          "type": "literal",
+          "value": "plant"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Root rot: Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "bacterial soft rot"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "soft wet tuber rot"
+        },
+        "part": {
+          "type": "literal",
+          "value": "tuber"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "blackleg"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "black stem base"
+        },
+        "part": {
+          "type": "literal",
+          "value": "stem"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "blackleg"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "leaf curling"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "blackleg"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "stunted growth"
+        },
+        "part": {
+          "type": "literal",
+          "value": "plant"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "blackleg"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "yellow leaves"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "early blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "brown leaf spots"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "early blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "concentric rings"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "early blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "older leaves affected"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "early blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "yellow leaves"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "late blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "brown leaf spots"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "late blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "rapid spread"
+        },
+        "part": {
+          "type": "literal",
+          "value": "plant"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "late blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "water-soaked blotches"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "late blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "white growth underneath"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "bacterial blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "bacterial ooze"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "bacterial blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "seedling wilt"
+        },
+        "part": {
+          "type": "literal",
+          "value": "plant"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "bacterial blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "water-soaked streaks"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "rice blast"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "diamond-shaped lesions"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Page 1: The Pathogen"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "rice blast"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "neck lesions"
+        },
+        "part": {
+          "type": "literal",
+          "value": "panicle"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Page 1: The Pathogen"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "bacterial spot"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "brown leaf spots"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "bacterial spot"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "older leaves affected"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "bacterial spot"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "scabby fruit spots"
+        },
+        "part": {
+          "type": "literal",
+          "value": "fruit"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "blossom-end rot"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "dark blossom-end patch"
+        },
+        "part": {
+          "type": "literal",
+          "value": "fruit"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "blossom-end rot"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "papery fruit lesion"
+        },
+        "part": {
+          "type": "literal",
+          "value": "fruit"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "early blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "brown leaf spots"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "early blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "concentric rings"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "early blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "older leaves affected"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "early blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "yellow leaves"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "late blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "brown leaf spots"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "late blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "rapid spread"
+        },
+        "part": {
+          "type": "literal",
+          "value": "plant"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "late blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "water-soaked blotches"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "late blight"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "white growth underneath"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "spider mites"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "fine webbing"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "spider mites"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "leaf stippling"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "tomato yellow leaf curl"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "leaf curling"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "tomato yellow leaf curl"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "stunted growth"
+        },
+        "part": {
+          "type": "literal",
+          "value": "plant"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "tomato yellow leaf curl"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "yellow leaves"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "leaf rust"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "scattered orange pustules"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Leaf rust: Life cycle"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "stem rust"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "elongated reddish pustules"
+        },
+        "part": {
+          "type": "literal",
+          "value": "stem"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Stem rust: Life cycle"
+        }
+      },
+      {
+        "cropLabel": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "problemLabel": {
+          "type": "literal",
+          "value": "stripe rust"
+        },
+        "symptomLabel": {
+          "type": "literal",
+          "value": "yellow stripes"
+        },
+        "part": {
+          "type": "literal",
+          "value": "leaf"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Stripe rust: Life cycle"
+        }
+      }
+    ]
+  }
+}

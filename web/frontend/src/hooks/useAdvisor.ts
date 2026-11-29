@@ -73,14 +73,23 @@ export function useAdvisor() {
     }catch(err){setError(err instanceof Error?err.message:'Could not switch investigation.');}
     finally{working.current=false;setBusy(false);}
   }
-  async function uploadImage(file:File){
+  async function uploadImage(file:File,generate=true){
     if(working.current||!ready)return;working.current=true;setBusy(true);setError('');
+    const question=`Check my ${context.crop.toLowerCase()} leaf photo`;
+    setPending(question);setNotice('');
+    let uploaded=false;
     try{
       const id=await persist(context);const data=new FormData();data.append('file',file);
       const response=await fetch(`/api/session/${encodeURIComponent(id)}/image`,{method:'POST',body:data});
       const result=await response.json();if(!response.ok)throw new Error(result.detail||'Photo could not be checked.');setImage(result);
-    }catch(err){setError(err instanceof Error?err.message:'Photo could not be checked.');}
-    finally{working.current=false;setBusy(false);}
+      uploaded=true;
+      const assessment=await api<Decision>('/api/ask',{question,session_id:id,mode:'grounded',generate_explanation:generate});
+      setImage(assessment.image_assessment||null);
+      setContext(assessment.context);
+      setTurns(previous=>[...previous,{turn_id:assessment.turn_id,question,result:assessment,created_at:new Date().toISOString()}]);
+      setNotice('Photo checked. The assessment and next questions are in your conversation.');
+    }catch(err){setError((uploaded?'Photo prediction saved, but the conversation assessment failed. Ask “Investigate my photo” to retry. ':'')+(err instanceof Error?err.message:'Photo could not be checked.'));}
+    finally{working.current=false;setBusy(false);setPending('');}
   }
   async function removeImage(){
     if(working.current)return;working.current=true;setBusy(true);setError('');

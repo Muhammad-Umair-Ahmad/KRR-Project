@@ -1,0 +1,331 @@
+{
+  "head": {
+    "vars": [
+      "varietyName",
+      "zoneName",
+      "breederName"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "AS 2002"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "AS-2002"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Auqab 2000"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Bhakar 2001"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Inqalab 91"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Pasban 90"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Sehar 06"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Shafaq 06"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Ufaq 2000"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "AS 2002"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "AS-2002"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Auqab 2000"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Chakwal 97"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "BARI, AARI, Chakwal"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "GA-2002"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Sehar 06"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Ufaq 2000"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Wafaq 2001"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "AS 2002"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "AS-2002"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Auqab 2000"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Bhakar 2001"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Farid 06"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Inqalab 91"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Manthar 03"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Panjnad-1"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Pasban 90"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "WRI, AARI, Faisalabad"
+        }
+      },
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "Ufaq 2000"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        }
+      }
+    ]
+  }
+}

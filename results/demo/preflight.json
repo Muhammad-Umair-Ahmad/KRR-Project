@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-11-29T11:45:06.304689+00:00",
-  "audited_commit": "d448b2126821c1d07a58e35c2fece1ef68d6586f",
+  "checked_at_utc": "2026-11-29T15:30:15.897878+00:00",
+  "audited_commit": "638b4e7a14a7148d994617abda1e5918b3c30c89",
   "full_instance_triples": 312852,
   "ontology_triples": 839,
   "full_explicit_union_triples": 313691,
@@ -388,13 +388,13 @@
           "triple": [
             "<https://w3id.org/kisan-zindabad/ontology/varietyBredBy>",
             "<http://www.w3.org/2002/07/owl#propertyChainAxiom>",
-            "_:naf58c09ebf274d669edc268db78f3e40b5"
+            "_:nc69666529f184d11b000c01c988cbd19b5"
           ],
           "explicit": true
         },
         {
           "triple": [
-            "_:naf58c09ebf274d669edc268db78f3e40b5",
+            "_:nc69666529f184d11b000c01c988cbd19b5",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#first>",
             "<https://w3id.org/kisan-zindabad/ontology/describedBy>"
           ],
@@ -402,15 +402,15 @@
         },
         {
           "triple": [
-            "_:naf58c09ebf274d669edc268db78f3e40b5",
+            "_:nc69666529f184d11b000c01c988cbd19b5",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#rest>",
-            "_:naf58c09ebf274d669edc268db78f3e40b6"
+            "_:nc69666529f184d11b000c01c988cbd19b6"
           ],
           "explicit": true
         },
         {
           "triple": [
-            "_:naf58c09ebf274d669edc268db78f3e40b6",
+            "_:nc69666529f184d11b000c01c988cbd19b6",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#first>",
             "<https://w3id.org/kisan-zindabad/ontology/bredBy>"
           ],
@@ -418,7 +418,7 @@
         },
         {
           "triple": [
-            "_:naf58c09ebf274d669edc268db78f3e40b6",
+            "_:nc69666529f184d11b000c01c988cbd19b6",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#rest>",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#nil>"
           ],

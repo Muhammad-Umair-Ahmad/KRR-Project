@@ -1,0 +1,43 @@
+{
+  "head": {
+    "vars": [
+      "varietyName",
+      "cropName",
+      "breederName",
+      "problemName",
+      "pageNumber",
+      "excerpt"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "varietyName": {
+          "type": "literal",
+          "value": "CRIS 467"
+        },
+        "cropName": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "breederName": {
+          "type": "literal",
+          "value": "CCRI, PCCC, Sakrand"
+        },
+        "problemName": {
+          "type": "literal",
+          "value": "cotton leaf curl virus"
+        },
+        "pageNumber": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "143"
+        },
+        "excerpt": {
+          "type": "literal",
+          "value": "CCRI Sakrand has developed CLCuV resistant varieties viz CRIS-467"
+        }
+      }
+    ]
+  }
+}

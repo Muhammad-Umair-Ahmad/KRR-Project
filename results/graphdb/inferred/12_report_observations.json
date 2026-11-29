@@ -1,0 +1,84 @@
+{
+  "head": {
+    "vars": [
+      "metric",
+      "value",
+      "unit",
+      "period",
+      "source"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "metric": {
+          "type": "literal",
+          "value": "Agriculture sector growth"
+        },
+        "value": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "6.25"
+        },
+        "unit": {
+          "type": "literal",
+          "value": "percent"
+        },
+        "period": {
+          "type": "literal",
+          "value": "2023-24"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        }
+      },
+      {
+        "metric": {
+          "type": "literal",
+          "value": "Agriculture share of GDP"
+        },
+        "value": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "24.0"
+        },
+        "unit": {
+          "type": "literal",
+          "value": "percent"
+        },
+        "period": {
+          "type": "literal",
+          "value": "2023-24"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        }
+      },
+      {
+        "metric": {
+          "type": "literal",
+          "value": "Labour force employed in agriculture"
+        },
+        "value": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "37.4"
+        },
+        "unit": {
+          "type": "literal",
+          "value": "percent"
+        },
+        "period": {
+          "type": "literal",
+          "value": "2023-24"
+        },
+        "source": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        }
+      }
+    ]
+  }
+}

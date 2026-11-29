@@ -1,0 +1,769 @@
+[
+  {
+    "question": "what to grow in september 2027",
+    "seconds": 2.7,
+    "result": {
+      "decision_id": "27babf9631d247dd93d6451fc12be8de",
+      "question": "what to grow in september 2027",
+      "context": {
+        "province": "",
+        "zone": "",
+        "district": "",
+        "date": "",
+        "planning_month": "2027-09",
+        "crop": "",
+        "variety": "",
+        "irrigation": "unknown",
+        "stage": "",
+        "plant_part": "",
+        "case_id": "949d03e44b8e4a5f952d71314f859400",
+        "field_name": "",
+        "language": "en",
+        "onset": "",
+        "crop_age": "",
+        "spread": "unknown",
+        "severity": "unknown",
+        "absent_symptoms": [],
+        "uncertain_symptoms": [],
+        "symptoms": [],
+        "problem": "",
+        "resistance_target": "",
+        "soil_test": false,
+        "units": "source"
+      },
+      "intent": "crops",
+      "status": "needs_clarification",
+      "candidates": [],
+      "excluded": [],
+      "unknown": [],
+      "conflicts": [],
+      "evidence": [],
+      "follow_up": [
+        "Which province or agro-ecological zone is your farm in?"
+      ],
+      "gaps": [],
+      "rules": [],
+      "knowledge_state": "unknown",
+      "scope": {
+        "crops": [
+          "Wheat",
+          "Rice",
+          "Cotton"
+        ],
+        "health_crops": [
+          "Wheat",
+          "Rice",
+          "Cotton",
+          "Tomato",
+          "Potato"
+        ],
+        "provinces": [
+          "Punjab",
+          "Sindh"
+        ]
+      },
+      "explanation": {
+        "status": "not_requested",
+        "text": "",
+        "model": "none"
+      },
+      "answer": "General guidance:\nIn September 2027, the crops you can grow vary by climate and zone. To determine what to grow, you need to know the province or agro-ecological zone of your farm. This information will help you select crops that are suitable for the local climate and soil conditions.",
+      "language": "en",
+      "trace_ttl": "@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .\n\n<urn:kisan:decision:27babf9631d247dd93d6451fc12be8de> a kz:CropCandidate ;\n    kz:decisionStatus \"needs_clarification\" ;\n    kz:forContext <urn:kisan:decision:27babf9631d247dd93d6451fc12be8de:context> .\n\n<urn:kisan:decision:27babf9631d247dd93d6451fc12be8de:context> a kz:FarmContext ;\n    kz:contextJSON \"{\\\"absent_symptoms\\\": [], \\\"case_id\\\": \\\"949d03e44b8e4a5f952d71314f859400\\\", \\\"crop\\\": \\\"\\\", \\\"crop_age\\\": \\\"\\\", \\\"date\\\": \\\"\\\", \\\"district\\\": \\\"\\\", \\\"field_name\\\": \\\"\\\", \\\"irrigation\\\": \\\"unknown\\\", \\\"language\\\": \\\"en\\\", \\\"onset\\\": \\\"\\\", \\\"planning_month\\\": \\\"2027-09\\\", \\\"plant_part\\\": \\\"\\\", \\\"problem\\\": \\\"\\\", \\\"province\\\": \\\"\\\", \\\"resistance_target\\\": \\\"\\\", \\\"severity\\\": \\\"unknown\\\", \\\"soil_test\\\": false, \\\"spread\\\": \\\"unknown\\\", \\\"stage\\\": \\\"\\\", \\\"symptoms\\\": [], \\\"uncertain_symptoms\\\": [], \\\"units\\\": \\\"source\\\", \\\"variety\\\": \\\"\\\", \\\"zone\\\": \\\"\\\"}\" ;\n    kz:evidenceStatus \"user-provided\" .\n\n",
+      "conversation": {
+        "status": "generated",
+        "text": "General guidance:\nIn September 2027, the crops you can grow vary by climate and zone. To determine what to grow, you need to know the province or agro-ecological zone of your farm. This information will help you select crops that are suitable for the local climate and soil conditions.",
+        "model": "ollama:qwen2.5-coder:3b",
+        "mode": "general",
+        "notice": "AI-generated answer. General guidance is not verified by the project graph; inspect cited records for graph evidence."
+      },
+      "rule_answer": "I need a little more context to check the right records for your farm.\nFollow-up: Which province or agro-ecological zone is your farm in?",
+      "session_id": "LlKtCQGrB6J1ZtDQIWCCblcRVCnnUcNj",
+      "turn_id": 35
+    }
+  },
+  {
+    "question": "Punjab",
+    "seconds": 4.3,
+    "result": {
+      "decision_id": "628010f867bd4dba827907e35368cd16",
+      "question": "Punjab",
+      "context": {
+        "province": "Punjab",
+        "zone": "",
+        "district": "",
+        "date": "",
+        "planning_month": "2027-09",
+        "crop": "",
+        "variety": "",
+        "irrigation": "unknown",
+        "stage": "",
+        "plant_part": "",
+        "case_id": "949d03e44b8e4a5f952d71314f859400",
+        "field_name": "",
+        "language": "en",
+        "onset": "",
+        "crop_age": "",
+        "spread": "unknown",
+        "severity": "unknown",
+        "absent_symptoms": [],
+        "uncertain_symptoms": [],
+        "symptoms": [],
+        "problem": "",
+        "resistance_target": "",
+        "soil_test": false,
+        "units": "source"
+      },
+      "intent": "crops",
+      "status": "needs_clarification",
+      "candidates": [],
+      "excluded": [
+        {
+          "name": "Wheat",
+          "state": "excluded",
+          "rule": "CR-01",
+          "reason": "The requested date is outside the loaded matching windows. This does not prove planting is impossible.",
+          "evidence_ids": [
+            "E1",
+            "E2",
+            "E3",
+            "E4"
+          ],
+          "criteria": [],
+          "limitations": []
+        },
+        {
+          "name": "Rice",
+          "state": "excluded",
+          "rule": "CR-01",
+          "reason": "The requested date is outside the loaded matching windows. This does not prove planting is impossible.",
+          "evidence_ids": [
+            "E5"
+          ],
+          "criteria": [],
+          "limitations": []
+        },
+        {
+          "name": "Cotton",
+          "state": "excluded",
+          "rule": "CR-01",
+          "reason": "The requested date is outside the loaded matching windows. This does not prove planting is impossible.",
+          "evidence_ids": [
+            "E6"
+          ],
+          "criteria": [],
+          "limitations": []
+        }
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "evidence": [
+        {
+          "id": "E1",
+          "statement": "The calendar lists Wheat in Southern irrigated Plain from 1 November to 15 December.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 7",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "350",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "11",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "306",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "12",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/southern-irrigated-plain-79d9565937",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0007",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "1",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E2",
+          "statement": "The calendar lists Wheat in Central Punjab from 1 November to 15 December.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 8",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "12",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/central-punjab-3261b79fdc",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "306",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "11",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0008",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "350",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E3",
+          "statement": "The calendar lists Wheat in Pothowar region from 1 November to 15 December.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 9",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/pothowar-region-52ee592c91",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "11",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "350",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "12",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0009",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "306",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E4",
+          "statement": "The calendar lists Wheat in Pothowar region from 20 October to 15 November.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 10",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/pothowar-region-52ee592c91",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "294",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "10",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "320",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "11",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0010",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "20",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E5",
+          "statement": "The calendar lists Rice in Central Punjab from 1 June to 30 June.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 13",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "30",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "182",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "6",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "153",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "6",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/central-punjab-3261b79fdc",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0013",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/rice-1b9bc7b737",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E6",
+          "statement": "The calendar lists Cotton in Southern Punjab from 30 May to 15 June.",
+          "kind": "explicit",
+          "source": "Crop calendar export supplied by the team",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f",
+          "url": "https://cropcalendar.apps.fao.org/",
+          "locator": "calendar row 95",
+          "edition": "historical source; edition unverified",
+          "checked_on": "",
+          "claim_uri": "",
+          "rule": "",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/inZone",
+              "https://w3id.org/kisan-zindabad/resource/zone/southern-punjab-b9de643af0",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/forCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/cotton-38ba214454",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/startMonth",
+              "5",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/endDay",
+              "15",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+              "167",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/endMonth",
+              "6",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+              "151",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/allYear",
+              "false",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/calendar/row-0095",
+              "https://w3id.org/kisan-zindabad/ontology/startDay",
+              "30",
+              "explicit",
+              ""
+            ]
+          ]
+        }
+      ],
+      "follow_up": [
+        "Is the land irrigated or rainfed? This is needed for more specific guidance."
+      ],
+      "gaps": [],
+      "rules": [
+        {
+          "id": "CR-01",
+          "description": "A loaded crop calendar window in the selected geography covers the requested recurring date.",
+          "kind": "application-policy"
+        }
+      ],
+      "knowledge_state": "unknown",
+      "scope": {
+        "crops": [
+          "Wheat",
+          "Rice",
+          "Cotton"
+        ],
+        "health_crops": [
+          "Wheat",
+          "Rice",
+          "Cotton",
+          "Tomato",
+          "Potato"
+        ],
+        "provinces": [
+          "Punjab",
+          "Sindh"
+        ]
+      },
+      "explanation": {
+        "status": "not_requested",
+        "text": "",
+        "model": "none"
+      },
+      "answer": "Based on the information provided in the crop calendar, there are no specific crops listed for September 2027 in Punjab. The calendar shows that Wheat is planted in Southern Punjab from November to December, and in Central Punjab from November to December. However, there are no specific dates for September in the calendar. Therefore, without knowing if the land is irrigated or rainfed, it is not possible to provide a specific recommendation for crops to grow in September 2027 in Punjab.",
+      "language": "en",
+      "trace_ttl": "@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16> a kz:CropCandidate ;\n    kz:appliedRule <urn:kisan:rule:CR-01> ;\n    kz:decisionStatus \"needs_clarification\" ;\n    kz:forContext <urn:kisan:decision:628010f867bd4dba827907e35368cd16:context> ;\n    kz:hasCriterion <urn:kisan:decision:628010f867bd4dba827907e35368cd16:criterion:0>,\n        <urn:kisan:decision:628010f867bd4dba827907e35368cd16:criterion:1>,\n        <urn:kisan:decision:628010f867bd4dba827907e35368cd16:criterion:2> .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:E1> a kz:SourceRecord ;\n    kz:claimText \"The calendar lists Wheat in Southern irrigated Plain from 1 November to 15 December.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;\n    kz:sourceLocator \"calendar row 7\" .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:E2> a kz:SourceRecord ;\n    kz:claimText \"The calendar lists Wheat in Central Punjab from 1 November to 15 December.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;\n    kz:sourceLocator \"calendar row 8\" .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:E3> a kz:SourceRecord ;\n    kz:claimText \"The calendar lists Wheat in Pothowar region from 1 November to 15 December.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;\n    kz:sourceLocator \"calendar row 9\" .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:E4> a kz:SourceRecord ;\n    kz:claimText \"The calendar lists Wheat in Pothowar region from 20 October to 15 November.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;\n    kz:sourceLocator \"calendar row 10\" .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:E5> a kz:SourceRecord ;\n    kz:claimText \"The calendar lists Rice in Central Punjab from 1 June to 30 June.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;\n    kz:sourceLocator \"calendar row 13\" .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:E6> a kz:SourceRecord ;\n    kz:claimText \"The calendar lists Cotton in Southern Punjab from 30 May to 15 June.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;\n    kz:sourceLocator \"calendar row 95\" .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:context> a kz:FarmContext ;\n    kz:contextJSON \"{\\\"absent_symptoms\\\": [], \\\"case_id\\\": \\\"949d03e44b8e4a5f952d71314f859400\\\", \\\"crop\\\": \\\"\\\", \\\"crop_age\\\": \\\"\\\", \\\"date\\\": \\\"\\\", \\\"district\\\": \\\"\\\", \\\"field_name\\\": \\\"\\\", \\\"irrigation\\\": \\\"unknown\\\", \\\"language\\\": \\\"en\\\", \\\"onset\\\": \\\"\\\", \\\"planning_month\\\": \\\"2027-09\\\", \\\"plant_part\\\": \\\"\\\", \\\"problem\\\": \\\"\\\", \\\"province\\\": \\\"Punjab\\\", \\\"resistance_target\\\": \\\"\\\", \\\"severity\\\": \\\"unknown\\\", \\\"soil_test\\\": false, \\\"spread\\\": \\\"unknown\\\", \\\"stage\\\": \\\"\\\", \\\"symptoms\\\": [], \\\"uncertain_symptoms\\\": [], \\\"units\\\": \\\"source\\\", \\\"variety\\\": \\\"\\\", \\\"zone\\\": \\\"\\\"}\" ;\n    kz:evidenceStatus \"user-provided\" .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:criterion:0> a kz:CriterionEvaluation ;\n    kz:criterionName \"Wheat\" ;\n    kz:criterionStatus \"excluded\" ;\n    kz:supportedBy <urn:kisan:decision:628010f867bd4dba827907e35368cd16:E1>,\n        <urn:kisan:decision:628010f867bd4dba827907e35368cd16:E2>,\n        <urn:kisan:decision:628010f867bd4dba827907e35368cd16:E3>,\n        <urn:kisan:decision:628010f867bd4dba827907e35368cd16:E4> .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:criterion:1> a kz:CriterionEvaluation ;\n    kz:criterionName \"Rice\" ;\n    kz:criterionStatus \"excluded\" ;\n    kz:supportedBy <urn:kisan:decision:628010f867bd4dba827907e35368cd16:E5> .\n\n<urn:kisan:decision:628010f867bd4dba827907e35368cd16:criterion:2> a kz:CriterionEvaluation ;\n    kz:criterionName \"Cotton\" ;\n    kz:criterionStatus \"excluded\" ;\n    kz:supportedBy <urn:kisan:decision:628010f867bd4dba827907e35368cd16:E6> .\n\n<urn:kisan:rule:CR-01> a kz:DecisionRule ;\n    kz:ruleDescription \"A loaded crop calendar window in the selected geography covers the requested recurring date.\" .\n\n",
+      "conversation": {
+        "status": "generated",
+        "text": "Based on the information provided in the crop calendar, there are no specific crops listed for September 2027 in Punjab. The calendar shows that Wheat is planted in Southern Punjab from November to December, and in Central Punjab from November to December. However, there are no specific dates for September in the calendar. Therefore, without knowing if the land is irrigated or rainfed, it is not possible to provide a specific recommendation for crops to grow in September 2027 in Punjab.",
+        "model": "ollama:qwen2.5-coder:3b",
+        "mode": "graph_and_general",
+        "notice": "AI-generated answer. General guidance is not verified by the project graph; inspect cited records for graph evidence."
+      },
+      "rule_answer": "I need a little more context to check the right records for your farm.\n3 candidate(s) excluded by the stated criteria; see why-not explanations.\nFollow-up: Is the land irrigated or rainfed? This is needed for more specific guidance.",
+      "session_id": "LlKtCQGrB6J1ZtDQIWCCblcRVCnnUcNj",
+      "turn_id": 36
+    }
+  },
+  {
+    "question": "What is photosynthesis?",
+    "seconds": 1.5,
+    "result": {
+      "decision_id": "7ad252d525a6406db20f8184dd8f6bd6",
+      "question": "What is photosynthesis?",
+      "context": {
+        "province": "Punjab",
+        "zone": "",
+        "district": "",
+        "date": "",
+        "planning_month": "2027-09",
+        "crop": "",
+        "variety": "",
+        "irrigation": "unknown",
+        "stage": "",
+        "plant_part": "",
+        "case_id": "949d03e44b8e4a5f952d71314f859400",
+        "field_name": "",
+        "language": "en",
+        "onset": "",
+        "crop_age": "",
+        "spread": "unknown",
+        "severity": "unknown",
+        "absent_symptoms": [],
+        "uncertain_symptoms": [],
+        "symptoms": [],
+        "problem": "",
+        "resistance_target": "",
+        "soil_test": false,
+        "units": "source"
+      },
+      "intent": "help",
+      "status": "needs_clarification",
+      "candidates": [],
+      "excluded": [],
+      "unknown": [],
+      "conflicts": [],
+      "evidence": [],
+      "follow_up": [
+        "Would you like crop candidates, varieties, symptom investigation, or management information?"
+      ],
+      "gaps": [],
+      "rules": [],
+      "knowledge_state": "unknown",
+      "scope": {
+        "crops": [
+          "Wheat",
+          "Rice",
+          "Cotton"
+        ],
+        "health_crops": [
+          "Wheat",
+          "Rice",
+          "Cotton",
+          "Tomato",
+          "Potato"
+        ],
+        "provinces": [
+          "Punjab",
+          "Sindh"
+        ]
+      },
+      "explanation": {
+        "status": "not_requested",
+        "text": "",
+        "model": "none"
+      },
+      "answer": "General guidance:\nPhotosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy stored in glucose, using carbon dioxide and water. It occurs in the chloroplasts of plant cells and is essential for life on Earth.",
+      "language": "en",
+      "trace_ttl": "@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .\n\n<urn:kisan:decision:7ad252d525a6406db20f8184dd8f6bd6> a kz:ManagementDecision ;\n    kz:decisionStatus \"needs_clarification\" ;\n    kz:forContext <urn:kisan:decision:7ad252d525a6406db20f8184dd8f6bd6:context> .\n\n<urn:kisan:decision:7ad252d525a6406db20f8184dd8f6bd6:context> a kz:FarmContext ;\n    kz:contextJSON \"{\\\"absent_symptoms\\\": [], \\\"case_id\\\": \\\"949d03e44b8e4a5f952d71314f859400\\\", \\\"crop\\\": \\\"\\\", \\\"crop_age\\\": \\\"\\\", \\\"date\\\": \\\"\\\", \\\"district\\\": \\\"\\\", \\\"field_name\\\": \\\"\\\", \\\"irrigation\\\": \\\"unknown\\\", \\\"language\\\": \\\"en\\\", \\\"onset\\\": \\\"\\\", \\\"planning_month\\\": \\\"2027-09\\\", \\\"plant_part\\\": \\\"\\\", \\\"problem\\\": \\\"\\\", \\\"province\\\": \\\"Punjab\\\", \\\"resistance_target\\\": \\\"\\\", \\\"severity\\\": \\\"unknown\\\", \\\"soil_test\\\": false, \\\"spread\\\": \\\"unknown\\\", \\\"stage\\\": \\\"\\\", \\\"symptoms\\\": [], \\\"uncertain_symptoms\\\": [], \\\"units\\\": \\\"source\\\", \\\"variety\\\": \\\"\\\", \\\"zone\\\": \\\"\\\"}\" ;\n    kz:evidenceStatus \"user-provided\" .\n\n",
+      "conversation": {
+        "status": "generated",
+        "text": "General guidance:\nPhotosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy stored in glucose, using carbon dioxide and water. It occurs in the chloroplasts of plant cells and is essential for life on Earth.",
+        "model": "ollama:qwen2.5-coder:3b",
+        "mode": "general",
+        "notice": "AI-generated answer. General guidance is not verified by the project graph; inspect cited records for graph evidence."
+      },
+      "rule_answer": "I need a little more context to check the right records for your farm.\nFollow-up: Would you like crop candidates, varieties, symptom investigation, or management information?",
+      "session_id": "LlKtCQGrB6J1ZtDQIWCCblcRVCnnUcNj",
+      "turn_id": 37
+    }
+  }
+]

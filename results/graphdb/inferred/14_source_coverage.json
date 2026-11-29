@@ -1,0 +1,208 @@
+{
+  "head": {
+    "vars": [
+      "sourceName",
+      "recordType",
+      "recordCount"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Crop GraphRAG pest and disease knowledge base Q&A system for sustainable crop protection"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/DocumentChunk"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "43"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Crop GraphRAG pest and disease knowledge base Q&A system for sustainable crop protection"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/DocumentPage"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "14"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Crop calendar export supplied by the team"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/PlantingWindow"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "102"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Crop calendar export supplied by the team"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "104"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "FAOSTAT Analytical Brief 131 Pesticides use and trade 1990\u20132024"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/DocumentChunk"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "19"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "FAOSTAT Analytical Brief 131 Pesticides use and trade 1990\u20132024"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/DocumentPage"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "12"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "FAOSTAT Analytical Brief 131 Pesticides use and trade 1990\u20132024"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/NumericObservation"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Merged agriculture question answer corpus"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/QAPair"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "25410"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/DocumentChunk"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "367"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/DocumentPage"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "179"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/NumericObservation"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Registered and released varieties workbook supplied by the team"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1545"
+        }
+      },
+      {
+        "sourceName": {
+          "type": "literal",
+          "value": "Registered and released varieties workbook supplied by the team"
+        },
+        "recordType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/VarietyRecord"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1267"
+        }
+      }
+    ]
+  }
+}

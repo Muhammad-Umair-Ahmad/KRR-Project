@@ -1,0 +1,127 @@
+{
+  "endpoint": "http://localhost:7200",
+  "repository": "kisan-zindabad-demo",
+  "inferred_file_imported": false,
+  "queries": {
+    "01_planting_on_june_7": {
+      "explicit": 11,
+      "inferred": 11
+    },
+    "02_calendar_variety_breeder": {
+      "explicit": 23,
+      "inferred": 23
+    },
+    "03_wheat_variety_details": {
+      "explicit": 197,
+      "inferred": 197
+    },
+    "04_variety_counts": {
+      "explicit": 105,
+      "inferred": 105
+    },
+    "05_inferred_has_variety": {
+      "explicit": 0,
+      "inferred": 226
+    },
+    "06_inferred_cereal_crops": {
+      "explicit": 0,
+      "inferred": 8
+    },
+    "07_qa_disease_mentions": {
+      "explicit": 2,
+      "inferred": 3
+    },
+    "08_inferred_mentions": {
+      "explicit": 0,
+      "inferred": 25
+    },
+    "09_qa_to_variety_sources": {
+      "explicit": 1,
+      "inferred": 1
+    },
+    "10_qa_quality_flags": {
+      "explicit": 50,
+      "inferred": 50
+    },
+    "11_pdf_provenance": {
+      "explicit": 30,
+      "inferred": 30
+    },
+    "12_report_observations": {
+      "explicit": 3,
+      "inferred": 3
+    },
+    "13_unmatched_calendar_varieties": {
+      "explicit": 105,
+      "inferred": 105
+    },
+    "14_source_coverage": {
+      "explicit": 13,
+      "inferred": 13
+    },
+    "15_wheat_yellow_rust_evidence": {
+      "explicit": 8,
+      "inferred": 8
+    },
+    "16_zones_transitively_in_pakistan": {
+      "explicit": 1,
+      "inferred": 18
+    },
+    "17_punjab_wheat_varieties_chain": {
+      "explicit": 0,
+      "inferred": 27
+    },
+    "18_crop_category_windows": {
+      "explicit": 0,
+      "inferred": 8
+    },
+    "19_variety_records_per_province": {
+      "explicit": 7,
+      "inferred": 7
+    },
+    "20_wheat_problems_evidence": {
+      "explicit": 5,
+      "inferred": 11
+    },
+    "21_yellow_rust_pathogen_sameas": {
+      "explicit": 0,
+      "inferred": 4
+    },
+    "22_symptom_to_disease_to_crop": {
+      "explicit": 0,
+      "inferred": 2
+    },
+    "23_variety_resistance_provenance": {
+      "explicit": 1,
+      "inferred": 1
+    },
+    "24_scoped_advisory_provenance": {
+      "explicit": 80,
+      "inferred": 80
+    },
+    "25_resistance_not_tolerance": {
+      "explicit": 2,
+      "inferred": 2
+    },
+    "26_crop_diagnostic_profiles": {
+      "explicit": 45,
+      "inferred": 46
+    },
+    "26_maturity_time_origin": {
+      "explicit": 5,
+      "inferred": 5
+    },
+    "27_diagnostic_trace": {
+      "explicit": 0,
+      "inferred": 0
+    },
+    "27_treatment_authorization_coverage": {
+      "explicit": 1,
+      "inferred": 1
+    }
+  },
+  "input_file": "exports/graphdb/kisan_zindabad.ttl",
+  "input_sha256": "9c0cabe6d789633f535ad9c6709dfd5a5d602b9979cca260365f7c2d52738bc4",
+  "explicit_triples": 313691,
+  "explicit_count_matches_source": true
+}

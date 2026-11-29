@@ -1,0 +1,138 @@
+{
+  "head": {
+    "vars": [
+      "problemName",
+      "problemType",
+      "pathogenName",
+      "sourceName",
+      "locator",
+      "status"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "problemName": {
+          "type": "literal",
+          "value": "aphid"
+        },
+        "problemType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/Pest"
+        },
+        "sourceName": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "68"
+        },
+        "status": {
+          "type": "literal",
+          "value": "source-text-curated"
+        }
+      },
+      {
+        "problemName": {
+          "type": "literal",
+          "value": "leaf rust"
+        },
+        "problemType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/Disease"
+        },
+        "pathogenName": {
+          "type": "literal",
+          "value": "Puccinia triticina"
+        },
+        "sourceName": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "78"
+        },
+        "status": {
+          "type": "literal",
+          "value": "source-text-curated"
+        }
+      },
+      {
+        "problemName": {
+          "type": "literal",
+          "value": "stem rust"
+        },
+        "problemType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/Disease"
+        },
+        "pathogenName": {
+          "type": "literal",
+          "value": "Puccinia graminis"
+        },
+        "sourceName": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "78"
+        },
+        "status": {
+          "type": "literal",
+          "value": "source-text-curated"
+        }
+      },
+      {
+        "problemName": {
+          "type": "literal",
+          "value": "stripe rust"
+        },
+        "problemType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/Disease"
+        },
+        "pathogenName": {
+          "type": "literal",
+          "value": "Puccinia striiformis f. sp. tritici"
+        },
+        "sourceName": {
+          "type": "literal",
+          "value": "FAO Bread Wheat chapter: The wheat rusts"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Table 13.1"
+        },
+        "status": {
+          "type": "literal",
+          "value": "external-reference-curated"
+        }
+      },
+      {
+        "problemName": {
+          "type": "literal",
+          "value": "yellow rust"
+        },
+        "problemType": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/ontology/Disease"
+        },
+        "sourceName": {
+          "type": "literal",
+          "value": "Pakistan Ministry of National Food Security and Research Year Book 2023-24"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "90"
+        },
+        "status": {
+          "type": "literal",
+          "value": "source-text-curated"
+        }
+      }
+    ]
+  }
+}

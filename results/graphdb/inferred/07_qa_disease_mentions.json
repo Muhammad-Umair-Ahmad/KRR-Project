@@ -1,0 +1,45 @@
+{
+  "head": {
+    "vars": [
+      "diseaseName",
+      "recordCount"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "diseaseName": {
+          "type": "literal",
+          "value": "stripe rust"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        }
+      },
+      {
+        "diseaseName": {
+          "type": "literal",
+          "value": "yellow rust"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        }
+      },
+      {
+        "diseaseName": {
+          "type": "literal",
+          "value": "leaf spot"
+        },
+        "recordCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        }
+      }
+    ]
+  }
+}

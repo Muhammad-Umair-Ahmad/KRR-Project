@@ -1,0 +1,1588 @@
+{
+  "head": {
+    "vars": [
+      "cropName",
+      "status",
+      "varietyCount"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "205"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "174"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "73"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Maize"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "64"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sugarcane"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "56"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Chickpea"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "48"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rapeseed and mustard"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "46"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mung bean"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "35"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unknown"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "33"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Citrus"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "23"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Olive"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "23"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "22"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Date palm"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "21"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "18"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Groundnut"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "17"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Barley"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "16"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Peach"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "16"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Lentil"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mango"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Peas"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sorghum"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "14"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "14"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Apple"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "13"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "11"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Oats"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "11"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Millet"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "10"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Onion"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "10"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sesame"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "9"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Soybean"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "9"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Ber"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mash"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Pear"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "8"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Berseem"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Common bean"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Guar"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Almond"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Grape"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Guava"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Okra"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Pecan"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Avocado"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Calendula"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Garlic"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Radish"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Bitter gourd"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Castor bean"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Eggplant"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Pomegranate"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rose"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Alfalfa"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cauliflower"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cherry"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unknown"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cowpea"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Linseed"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Plum"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet orange"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Turnip"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Acid lime"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Banana"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Chiles"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Fig"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Fodder maize"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Grape fruit"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Litchi"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Maize"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Moth bean"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Napier grass"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Quinoa"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sorghum-sudan hybrid"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Spinach"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sunflower"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Turmeric"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Apricot"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Barley"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Bottle gourd"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Broccoli"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Camelina"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Carrot"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Chickpea"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Coriander"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cucumber"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Dry peas"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "French bean"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Jantar"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Jute"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Lemon"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Long melon"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Loquat"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Maize"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unknown"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Mazenta"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Muskmelon"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Phalsa"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rye grass"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Safflower"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sisal"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sorghum"
+        },
+        "status": {
+          "type": "literal",
+          "value": "disc"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Stevia"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Strawberry"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sugarcane"
+        },
+        "status": {
+          "type": "literal",
+          "value": "unknown"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Taramira"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Tulsi (holy basil)"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Vetch"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Walnut"
+        },
+        "status": {
+          "type": "literal",
+          "value": "rec"
+        },
+        "varietyCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      }
+    ]
+  }
+}

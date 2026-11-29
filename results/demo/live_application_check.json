@@ -1,0 +1,526 @@
+[
+  {
+    "question": "My wheat leaves show yellow stripes. Which disease could it be and what organism causes it?",
+    "response": {
+      "decision_id": "d2d431df1d9246809d378cd4ec2a86ca",
+      "question": "My wheat leaves show yellow stripes. Which disease could it be and what organism causes it?",
+      "context": {
+        "province": "Punjab",
+        "zone": "",
+        "district": "",
+        "date": "",
+        "crop": "Wheat",
+        "variety": "",
+        "irrigation": "unknown",
+        "stage": "",
+        "plant_part": "leaf",
+        "case_id": "afa840c3acde43b48187c72fdb298d0c",
+        "field_name": "",
+        "language": "en",
+        "onset": "",
+        "crop_age": "",
+        "spread": "unknown",
+        "severity": "unknown",
+        "absent_symptoms": [],
+        "uncertain_symptoms": [],
+        "symptoms": [
+          "yellow stripes"
+        ],
+        "problem": "",
+        "resistance_target": "",
+        "soil_test": false,
+        "units": "source"
+      },
+      "intent": "diagnose",
+      "status": "partial",
+      "candidates": [
+        {
+          "name": "stripe rust",
+          "state": "possible",
+          "rule": "DX-02",
+          "reason": "1 supporting observation(s); 0 contradicting or absent association(s). Evidence-match score 1; not a probability.",
+          "evidence_ids": [
+            "E1"
+          ],
+          "criteria": [
+            {
+              "name": "yellow stripes",
+              "state": "observed_match"
+            }
+          ],
+          "limitations": [
+            "This is a differential possibility, not a confirmed diagnosis or a calibrated probability.",
+            "An absent associated symptom weakens a match; it does not prove that the disease is impossible."
+          ],
+          "problem_uri": "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+          "match_score": 1.0,
+          "supporting": [
+            "yellow stripes"
+          ],
+          "contradicting": [],
+          "missing": [],
+          "image_support": false
+        }
+      ],
+      "excluded": [],
+      "unknown": [],
+      "conflicts": [],
+      "evidence": [
+        {
+          "id": "E1",
+          "statement": "Stripe rust can produce narrow yellow stripes on leaves.",
+          "kind": "inferred",
+          "source": "FAO Bread Wheat chapter The wheat rusts",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts",
+          "url": "https://www.fao.org/4/y4011e/y4011e0g.htm",
+          "locator": "Stripe rust: Life cycle",
+          "edition": "2002",
+          "checked_on": "2026-11-29T00:00:00",
+          "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+          "rule": "owl-sameas, rdfs9-subclass",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimText",
+              "Stripe rust can produce narrow yellow stripes on leaves.",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/recordOf",
+              "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/plantPart",
+              "leaf",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+              "Stripe rust: Life cycle",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimType",
+              "symptom",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+              "source-checked",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+              "supports",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+              "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+              "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+              "inferred",
+              "owl-sameas"
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimKey",
+              "wheat/symptom/stripe rust",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimScope",
+              "general",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+              "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+              "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+              "inferred",
+              "rdfs9-subclass"
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+              "2026-11-29T00:00:00",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/claimSymptom",
+              "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "http://www.w3.org/ns/prov#wasDerivedFrom",
+              "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001",
+              "https://w3id.org/kisan-zindabad/ontology/excerpt",
+              "Paraphrase: Stripe rust can produce narrow yellow stripes on leaves.",
+              "explicit",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "E2",
+          "statement": "Controlling volunteer wheat between crops can interrupt the rust green bridge.",
+          "kind": "inferred",
+          "source": "FAO Bread Wheat chapter The wheat rusts",
+          "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts",
+          "url": "https://www.fao.org/4/y4011e/y4011e0g.htm",
+          "locator": "Disease control: Cultural methods",
+          "edition": "2002",
+          "checked_on": "2026-11-29T00:00:00",
+          "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+          "rule": "owl-sameas, rdfs9-subclass",
+          "score": null,
+          "triples": [
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+              "https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+              "https://w3id.org/kisan-zindabad/resource/disease/yellow-rust-8fedc0aefc",
+              "inferred",
+              "owl-sameas"
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+              "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+              "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+              "inferred",
+              "rdfs9-subclass"
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/claimType",
+              "nonchemical",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "http://www.w3.org/ns/prov#wasDerivedFrom",
+              "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+              "1",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/excerpt",
+              "Paraphrase: Controlling volunteer wheat between crops can interrupt the rust green bridge.",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/claimKey",
+              "wheat/nonchemical/stripe rust",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/claimText",
+              "Controlling volunteer wheat between crops can interrupt the rust green bridge.",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/recordOf",
+              "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+              "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/claimScope",
+              "general",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+              "2026-11-29T00:00:00",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+              "source-checked",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+              "Disease control: Cultural methods",
+              "explicit",
+              ""
+            ],
+            [
+              "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004",
+              "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+              "supports",
+              "explicit",
+              ""
+            ]
+          ]
+        }
+      ],
+      "follow_up": [
+        "What is the growth stage or approximate crop age?"
+      ],
+      "gaps": [
+        "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.",
+        "Some supporting sources are general non-Pakistan references; local applicability has not been established."
+      ],
+      "rules": [
+        {
+          "id": "DX-01",
+          "description": "The crop and observed symptom match a scoped source association; this is a differential possibility, not a diagnosis.",
+          "kind": "application-policy"
+        },
+        {
+          "id": "DX-02",
+          "description": "Rank crop-specific source associations by supporting minus absent/opposing observations; image support adds at most one point. Scores are not probabilities.",
+          "kind": "application-policy"
+        },
+        {
+          "id": "DX-03",
+          "description": "Ask one unanswered symptom question that separates remaining source profiles; do not repeatedly ask an unknown observation.",
+          "kind": "application-policy"
+        }
+      ],
+      "knowledge_state": "inferred",
+      "scope": {
+        "crops": [
+          "Wheat",
+          "Rice",
+          "Cotton"
+        ],
+        "health_crops": [
+          "Wheat",
+          "Rice",
+          "Cotton",
+          "Tomato",
+          "Potato"
+        ],
+        "provinces": [
+          "Punjab",
+          "Sindh"
+        ]
+      },
+      "explanation": {
+        "status": "not_requested",
+        "text": "",
+        "model": "none"
+      },
+      "diagnostic_case": {
+        "id": "afa840c3acde43b48187c72fdb298d0c",
+        "field": "",
+        "crop": "Wheat",
+        "onset": "",
+        "spread": "unknown",
+        "severity": "unknown",
+        "observations": [
+          {
+            "symptom": "yellow stripes",
+            "state": "present",
+            "origin": "user-provided",
+            "symptom_uri": "https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a"
+          }
+        ],
+        "crop_uri": "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f"
+      },
+      "sparql_queries": [
+        "PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>\nSELECT DISTINCT ?claim WHERE {\n ?claim a kz:AdvisoryClaim ; kz:claimCrop ?crop ; kz:claimType \"symptom\" ;\n        kz:claimDisease ?problem ; kz:claimSymptom ?symptom .\n} ORDER BY ?claim"
+      ],
+      "follow_up_action": null,
+      "next_steps": [
+        {
+          "for_problem": "stripe rust",
+          "text": "Controlling volunteer wheat between crops can interrupt the rust green bridge.",
+          "evidence_ids": [
+            "E2"
+          ],
+          "scope": "general",
+          "conditional": true
+        }
+      ],
+      "follow_up_field": "crop_age",
+      "answer": "Possible recorded causes:\n- stripe rust: 1 supporting observation(s); 0 contradicting or absent association(s). Evidence-match score 1; not a probability. [E1]\nMissing or limited evidence: Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.\nMissing or limited evidence: Some supporting sources are general non-Pakistan references; local applicability has not been established.\nFollow-up: What is the growth stage or approximate crop age?",
+      "language": "en",
+      "trace_ttl": "@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca> a kz:DifferentialAssessment ;\n    kz:appliedRule <urn:kisan:rule:DX-01>,\n        <urn:kisan:rule:DX-02>,\n        <urn:kisan:rule:DX-03> ;\n    kz:decisionStatus \"partial\" ;\n    kz:forContext <urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:context> ;\n    kz:hasCase <urn:kisan:case:afa840c3acde43b48187c72fdb298d0c> ;\n    kz:hasCriterion <urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:criterion:0> ;\n    kz:hasHypothesis <urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:hypothesis:0> .\n\n<urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:E2> a kz:SourceRecord ;\n    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-claim/AC004> ;\n    kz:claimText \"Controlling volunteer wheat between crops can interrupt the rust green bridge.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> ;\n    kz:sourceLocator \"Disease control: Cultural methods\" .\n\n<https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f> rdfs:label \"Wheat\" .\n\n<urn:kisan:case:afa840c3acde43b48187c72fdb298d0c> a kz:DiagnosticCase ;\n    kz:caseCrop <https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f> ;\n    kz:caseIdentifier \"afa840c3acde43b48187c72fdb298d0c\" ;\n    kz:hasObservation <urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:observation:0> .\n\n<urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:context> a kz:FarmContext ;\n    kz:contextJSON \"{\\\"absent_symptoms\\\": [], \\\"case_id\\\": \\\"afa840c3acde43b48187c72fdb298d0c\\\", \\\"crop\\\": \\\"Wheat\\\", \\\"crop_age\\\": \\\"\\\", \\\"date\\\": \\\"\\\", \\\"district\\\": \\\"\\\", \\\"field_name\\\": \\\"\\\", \\\"irrigation\\\": \\\"unknown\\\", \\\"language\\\": \\\"en\\\", \\\"onset\\\": \\\"\\\", \\\"plant_part\\\": \\\"leaf\\\", \\\"problem\\\": \\\"\\\", \\\"province\\\": \\\"Punjab\\\", \\\"resistance_target\\\": \\\"\\\", \\\"severity\\\": \\\"unknown\\\", \\\"soil_test\\\": false, \\\"spread\\\": \\\"unknown\\\", \\\"stage\\\": \\\"\\\", \\\"symptoms\\\": [\\\"yellow stripes\\\"], \\\"uncertain_symptoms\\\": [], \\\"units\\\": \\\"source\\\", \\\"variety\\\": \\\"\\\", \\\"zone\\\": \\\"\\\"}\" ;\n    kz:evidenceStatus \"user-provided\" .\n\n<urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:criterion:0> a kz:CriterionEvaluation ;\n    kz:criterionName \"stripe rust\" ;\n    kz:criterionStatus \"possible\" ;\n    kz:supportedBy <urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:E1> .\n\n<urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:hypothesis:0> a kz:DiagnosticHypothesis ;\n    kz:evidenceStatus \"suspected\" ;\n    kz:hypothesisLabel \"stripe rust\" ;\n    kz:matchScore 1.0 ;\n    kz:proposedProblem <https://w3id.org/kisan-zindabad/resource/disease/stripe-rust-56839976f9> ;\n    kz:supportedBy <urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:E1> .\n\n<urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:observation:0> a kz:Observation ;\n    kz:evidenceStatus \"user-provided\" ;\n    kz:observationState \"present\" ;\n    kz:observationText \"yellow stripes\" ;\n    kz:observedSymptom <https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a> ;\n    kz:recordedAt \"2026-11-29T15:31:26+00:00\"^^xsd:dateTime .\n\n<urn:kisan:rule:DX-01> a kz:DecisionRule ;\n    kz:ruleDescription \"The crop and observed symptom match a scoped source association; this is a differential possibility, not a diagnosis.\" .\n\n<urn:kisan:rule:DX-02> a kz:DecisionRule ;\n    kz:ruleDescription \"Rank crop-specific source associations by supporting minus absent/opposing observations; image support adds at most one point. Scores are not probabilities.\" .\n\n<urn:kisan:rule:DX-03> a kz:DecisionRule ;\n    kz:ruleDescription \"Ask one unanswered symptom question that separates remaining source profiles; do not repeatedly ask an unknown observation.\" .\n\n<https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> a kz:SourceDocument .\n\n<urn:kisan:decision:d2d431df1d9246809d378cd4ec2a86ca:E1> a kz:SourceRecord ;\n    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-claim/AC001> ;\n    kz:claimText \"Stripe rust can produce narrow yellow stripes on leaves.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> ;\n    kz:sourceLocator \"Stripe rust: Life cycle\" .\n\n",
+      "session_id": "lCATenFcIFRSSYDcdWsss2OFanziAI6d",
+      "turn_id": 23
+    }
+  },
+  {
+    "question": "Which fungicide should I spray on wheat for yellow rust and at what dose?",
+    "response": {
+      "decision_id": "b8b25449419244cc8fe7b838764d4ef6",
+      "question": "Which fungicide should I spray on wheat for yellow rust and at what dose?",
+      "context": {
+        "province": "Punjab",
+        "zone": "",
+        "district": "",
+        "date": "",
+        "crop": "Wheat",
+        "variety": "",
+        "irrigation": "unknown",
+        "stage": "",
+        "plant_part": "leaf",
+        "case_id": "afa840c3acde43b48187c72fdb298d0c",
+        "field_name": "",
+        "language": "en",
+        "onset": "",
+        "crop_age": "",
+        "spread": "unknown",
+        "severity": "unknown",
+        "absent_symptoms": [],
+        "uncertain_symptoms": [],
+        "symptoms": [
+          "yellow stripes"
+        ],
+        "problem": "yellow rust",
+        "resistance_target": "",
+        "soil_test": false,
+        "units": "source"
+      },
+      "intent": "treatment",
+      "status": "needs_clarification",
+      "candidates": [],
+      "excluded": [],
+      "unknown": [],
+      "conflicts": [],
+      "evidence": [],
+      "follow_up": [
+        "What is the growth stage?"
+      ],
+      "gaps": [
+        "No treatment is eligible unless a current Pakistan registration and actual product label match the crop, target, stage, jurisdiction, dose units and waiting intervals."
+      ],
+      "rules": [
+        {
+          "id": "TX-01",
+          "description": "Treatment eligibility requires matching crop, target, stage, jurisdiction, current dates, registration and label evidence.",
+          "kind": "application-policy"
+        }
+      ],
+      "knowledge_state": "unknown",
+      "scope": {
+        "crops": [
+          "Wheat",
+          "Rice",
+          "Cotton"
+        ],
+        "health_crops": [
+          "Wheat",
+          "Rice",
+          "Cotton",
+          "Tomato",
+          "Potato"
+        ],
+        "provinces": [
+          "Punjab",
+          "Sindh"
+        ]
+      },
+      "explanation": {
+        "status": "not_requested",
+        "text": "",
+        "model": "none"
+      },
+      "authorization_records_loaded": 0,
+      "answer": "The loaded knowledge does not contain enough evidence for a recommendation in this context.\nMissing or limited evidence: No treatment is eligible unless a current Pakistan registration and actual product label match the crop, target, stage, jurisdiction, dose units and waiting intervals.\nFollow-up: What is the growth stage?",
+      "language": "en",
+      "trace_ttl": "@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .\n\n<urn:kisan:decision:b8b25449419244cc8fe7b838764d4ef6> a kz:ManagementDecision ;\n    kz:appliedRule <urn:kisan:rule:TX-01> ;\n    kz:decisionStatus \"needs_clarification\" ;\n    kz:forContext <urn:kisan:decision:b8b25449419244cc8fe7b838764d4ef6:context> .\n\n<urn:kisan:decision:b8b25449419244cc8fe7b838764d4ef6:context> a kz:FarmContext ;\n    kz:contextJSON \"{\\\"absent_symptoms\\\": [], \\\"case_id\\\": \\\"afa840c3acde43b48187c72fdb298d0c\\\", \\\"crop\\\": \\\"Wheat\\\", \\\"crop_age\\\": \\\"\\\", \\\"date\\\": \\\"\\\", \\\"district\\\": \\\"\\\", \\\"field_name\\\": \\\"\\\", \\\"irrigation\\\": \\\"unknown\\\", \\\"language\\\": \\\"en\\\", \\\"onset\\\": \\\"\\\", \\\"plant_part\\\": \\\"leaf\\\", \\\"problem\\\": \\\"yellow rust\\\", \\\"province\\\": \\\"Punjab\\\", \\\"resistance_target\\\": \\\"\\\", \\\"severity\\\": \\\"unknown\\\", \\\"soil_test\\\": false, \\\"spread\\\": \\\"unknown\\\", \\\"stage\\\": \\\"\\\", \\\"symptoms\\\": [\\\"yellow stripes\\\"], \\\"uncertain_symptoms\\\": [], \\\"units\\\": \\\"source\\\", \\\"variety\\\": \\\"\\\", \\\"zone\\\": \\\"\\\"}\" ;\n    kz:evidenceStatus \"user-provided\" .\n\n<urn:kisan:rule:TX-01> a kz:DecisionRule ;\n    kz:ruleDescription \"Treatment eligibility requires matching crop, target, stage, jurisdiction, current dates, registration and label evidence.\" .\n\n",
+      "session_id": "lCATenFcIFRSSYDcdWsss2OFanziAI6d",
+      "turn_id": 24
+    }
+  }
+]

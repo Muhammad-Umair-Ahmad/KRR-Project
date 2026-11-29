@@ -106,9 +106,15 @@ class AdvisoryEngine:
             if len(values) == 1:patch[field] = self.kg.label(values[0])
         if links.date:
             # Recurring calendar day; choose a real matching year for February 29.
-            year = datetime.now(ZoneInfo('Asia/Karachi')).year
+            named_year=re.search(r'\b(20\d{2})\b',question)
+            year = int(named_year.group()) if named_year else datetime.now(ZoneInfo('Asia/Karachi')).year
             iso = re.search(r'\b\d{4}-\d{2}-\d{2}\b', question)
             patch['date'] = iso.group() if iso else date(2000 if links.date[:2] == (2,29) else year, links.date[0],links.date[1]).isoformat()
+            patch['planning_month']=''
+        elif links.month:
+            year_match=re.search(r'\b(20\d{2})\b',question)
+            year=int(year_match.group()) if year_match else datetime.now(ZoneInfo('Asia/Karachi')).year
+            patch.update(planning_month=f'{year:04d}-{links.month:02d}',date='')
         for row in self.districts:
             if contains(question,[row['district']]):
                 patch['district'], patch['zone'] = row['district'], row['zone_label']
@@ -146,6 +152,7 @@ class AdvisoryEngine:
         if contains(question,['spray','fungicide','pesticide','insecticide','active ingredient','dose']):return 'treatment'
         if contains(question,['bred','breeder','release year','registration year','who developed']):return 'variety_details'
         if contains(question,['management','manage','nonchemical','non chemical']):return 'management'
+        if contains(question,['leaf photo','crop photo','investigate my photo','check my photo','uploaded photo']):return 'diagnose'
         if contains(question,['بیماری','علامات','مسئلہ','bimari','bemari','masla','bimari kya','wrong','symptom','symptoms','diagnose','which disease','what disease','yellow stripes','curled leaves','diamond shaped spots','milky ooze']) or any(contains(question,v) for v in PHRASES.values()):return 'diagnose'
         if contains(question,['fertilizer','fertiliser','urea','dap','khad']):return 'fertilizer'
         if contains(question,['irrigation','how much water','water schedule','pani','watering']):return 'irrigation'
@@ -239,20 +246,27 @@ class AdvisoryEngine:
 
     def crop_candidates(self,ctx,result,pool):
         zones=self.location(ctx,result)
-        if not ctx.date:result['follow_up'].append('For which date? You can say today or provide YYYY-MM-DD.')
-        if not zones or not ctx.date:return
-        d=date.fromisoformat(ctx.date);day=ordinal(d.month,d.day)
+        if not ctx.date and not ctx.planning_month:result['follow_up'].append('For which date or month? You can say September, today or provide YYYY-MM-DD.')
+        if not zones or not (ctx.date or ctx.planning_month):return
+        if ctx.planning_month:
+            month=int(ctx.planning_month[-2:])
+            days=[ordinal(month,d) for d in range(1,MONTH_LEN[month-1]+1)]
+        else:
+            d=date.fromisoformat(ctx.date);days=[ordinal(d.month,d.day)]
+        def covers_requested(w):
+            values=[self.covers(w,day) for day in days]
+            return True if True in values else None if None in values else False
         names=[ctx.crop] if ctx.crop else CORE_CROPS
         result['rules'].append('CR-01')
         for name in names:
             crop=self.node(name,'Crop');windows=self.windows(crop,zones)
-            matching=[w for w in windows if self.covers(w,day) is True]
-            states=[self.covers(w,day) for w in windows]
+            matching=[w for w in windows if covers_requested(w) is True]
+            states=[covers_requested(w) for w in windows]
             ids=[self.window_evidence(w,pool) for w in (matching or windows)]
             if matching:
                 result['candidates'].append(self.candidate(self.kg.label(crop),'calendar_candidate','CR-01',
-                    'A source-listed window in the selected geography includes the requested date.',ids,
-                    [{'name':'date','state':'matched','value':ctx.date},{'name':'geography','state':'matched','value':', '.join(self.kg.label(self.g.value(w,KZ.inZone)) for w in matching)}],
+                    'A source-listed window in the selected geography overlaps the requested month.' if ctx.planning_month else 'A source-listed window in the selected geography includes the requested date.',ids,
+                    [{'name':'date','state':'matched','value':ctx.planning_month or ctx.date},{'name':'geography','state':'matched','value':', '.join(self.kg.label(self.g.value(w,KZ.inZone)) for w in matching)}],
                     ['Weather, soil and irrigation suitability have not been established by a calendar match.']))
             elif windows and all(s is False for s in states):
                 result['excluded'].append(self.candidate(self.kg.label(crop),'excluded','CR-01',
@@ -509,6 +523,7 @@ class AdvisoryEngine:
             lines.append(labels.get(r['intent'],'Source-backed information')+':')
             for c in r['candidates']:
                 lines.append(f"- {c['name']}: {c['reason']} "+''.join(f'[{i}]' for i in c['evidence_ids']))
+        elif r['follow_up'] and not r['gaps']:lines.append('I need a little more context to check the right records for your farm.')
         else:lines.append('The loaded knowledge does not contain enough evidence for a recommendation in this context.')
         if r['excluded']:lines.append(f"{len(r['excluded'])} candidate(s) excluded by the stated criteria; see why-not explanations.")
         if r['conflicts']:lines.append('Applicable evidence conflicts; no affected claim is accepted silently.')

@@ -1,0 +1,262 @@
+{
+  "head": {
+    "vars": [
+      "qa",
+      "question"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000008"
+        },
+        "question": {
+          "type": "literal",
+          "value": "What management strategies can be used to control soft rot in potato plants? in South Asia context in Pakistan agriculture in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000057"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the cultural practices of wheat in South Asia context"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000203"
+        },
+        "question": {
+          "type": "literal",
+          "value": "farmer asking query regarding sowing time of wheat. in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000213"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about fertiliser dose of wheat and variety of wheat in South Asia context"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000257"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding application of vitamin in wheat"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000329"
+        },
+        "question": {
+          "type": "literal",
+          "value": "control measure of leaf miner pest attack in wheat. in South Asia context in Pakistan agriculture in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000361"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the recommended fertilizer dose for wheat."
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000466"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the cultural practices of wheat in South Asia context in Pakistan agriculture in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000503"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query regarding feeding of fish in pond in South Asia context in Pakistan agriculture in Pakistan agriculture in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000591"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the stem borer problem in wheat in Pakistan agriculture in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000603"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the cultural practices of wheat"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000632"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about nutrional feed of broiler in age 21 days"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000695"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the stem borer problem in wheat in South Asia context in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000719"
+        },
+        "question": {
+          "type": "literal",
+          "value": "query to conterol leaf blight and leaf spot of wheat"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000720"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking for fert dose for irrigated wheat in South Asia context in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000754"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking for the period to sow seeds of wheat recommended for his district. in South Asia context"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000759"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the duration of wheat var. sonalika. in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000769"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asked about the fertilizer dose of wheat. in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000789"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking control of leaf rot in wheat cultivation in South Asia context in Pakistan agriculture in Pakistan agriculture in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000802"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the recommended fertilizer dose for wheat in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000895"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the nutrient management of wheat in Pakistan agriculture in Pakistan agriculture in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-000948"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about the cultural practices of wheat."
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-001019"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about remedy for rat control in wheat field"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-001047"
+        },
+        "question": {
+          "type": "literal",
+          "value": "asking about amount of urea to be top dressed in wheat crop in South Asia context in Pakistan agriculture in Pakistan agriculture"
+        }
+      },
+      {
+        "qa": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/qa/row-001256"
+        },
+        "question": {
+          "type": "literal",
+          "value": "farmer wants to know information about how to increase growth of wheat crop ? in South Asia context in Pakistan agriculture in Pakistan agriculture"
+        }
+      }
+    ]
+  }
+}

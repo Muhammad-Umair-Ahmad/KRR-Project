@@ -6,6 +6,45 @@ model and original competency questions open. Allow time for the instructor's qu
 
 ## Before the viva
 
+### GraphDB: exactly what to open
+
+1. Start **GraphDB Desktop**, then open **http://localhost:7200** in Chrome.
+2. Once the low-disk-space error is resolved, run the following from this repository root:
+
+   ```bash
+   .venv/bin/python scripts/graphdb.py --repo kisan-zindabad-demo-20261129-live
+   ```
+
+   This creates the project repository with OWL2-RL reasoning, imports the ontology and full
+   source instance graph, and executes all 29 main queries with inference off/on. Wait for
+   successful completion and inspect `results/graphdb/summary.json`. If that repository is
+   already nonempty, select it for the demonstration; use a fresh repository ID for a new import.
+3. In Workbench, click **Choose repository** and select **kisan-zindabad-demo-20261129-live**.
+   The existing HealthKG and HPFanfic repositories belong to other projects.
+4. Open **SPARQL**, paste a query from the files below and execute it. Explain the bindings
+   while they are visible. Keep this checkout open in your editor for runtime query changes.
+
+| Order | Query file | What to explain |
+|---|---|---|
+| 1 | `sparql/demo/00_explicit_triple_count.rq` | Disable inference: 313,691 explicit triples including schema, comfortably above 500. |
+| 2 | `sparql/demo/01_source_row.rq` | Compare raw workbook row 3 with Wheat, Upland Balochistan, 15 September–30 November and 110 kg/ha. |
+| 3 | `sparql/demo/02_source_neighborhood.rq` | Inspect a small connected RDF neighborhood around that row; it is an excerpt of the full repository. |
+| 4 | `sparql/queries/02_calendar_variety_breeder.rq` | Multi-hop join from planting window to variety, variety record and breeder, including workbook row numbers. |
+| 5 | `sparql/demo/03_wheat_inferred_crop.rq` | Toggle inference: Wheat's Crop type follows from its stored CerealCrop type and subclass axiom. |
+| 6 | `sparql/queries/05_inferred_has_variety.rq` | Toggle inference: inverse-property links appear. |
+| 7 | `sparql/queries/17_punjab_wheat_varieties_chain.rq` | Property-chain results; show the premises in the conceptual model. |
+| 8 | `sparql/queries/01_planting_on_june_7.rq` | Date filtering; edit the query live if requested. |
+
+For visual exploration, inspect the resource
+`https://w3id.org/kisan-zindabad/resource/calendar/row-0003` and its crop, zone, source and raw-row
+links. Avoid displaying every triple at once. Keep **Include inferred** off when counting stored
+assertions and toggle it deliberately for the inference examples. The importer never uploads the
+local inferred delta as explicit facts.
+
+**Setup is currently blocked:** the latest repository-creation attempt returned HTTP 400 with
+3.5% free disk space (16 GB). Free disk space before retrying. Workbench being open does not mean
+the project repository exists. The current project has not yet been loaded into GraphDB.
+
 ```bash
 source .venv/bin/activate
 python -m kisan validate
@@ -47,6 +86,25 @@ then rerun the importer. Do not disable the protection or claim the legacy Graph
 See `results/demo/graphdb_status.json`. No current GraphDB import has passed yet.
 
 ## Demonstration order
+
+### Latest laptop rehearsal
+
+The latest local rehearsal regenerated 62,104 inferred triples and executed all 29 query files
+with inference off/on. The multi-hop calendar/variety/breeder query returned 23 rows. The application
+at `http://localhost:8000` reported the configured Ollama model available. Two live session requests
+returned a source-cited stripe-rust possibility and an explicit missing-authorization response for a
+fungicide dose; full responses and RDF traces are in `results/demo/live_application_check.json`.
+The symptom response did not directly state the requested causal organism, so demonstrate that
+omission honestly and inspect the graph evidence or use a focused follow-up.
+
+GraphDB Workbench opened at `http://localhost:7200`, but a new isolated repository was rejected
+with HTTP 400: critically low disk space, 3.6% free (16 GB). No current import completed.
+Protégé's current OWL file was selected, but the native window became unavailable before load
+and classification could be verified. Reopen and classify it before presenting.
+
+The checked checkout HEAD was `638b4e7a14a7148d994617abda1e5918b3c30c89`; this identifies the
+rehearsal base, **not a confirmed submitted commit**. Regenerated evidence creates local changes.
+Confirm the actual submitted/pushed revision, instructor access and each member's contribution.
 
 1. **Problem and competency questions.** Explain fragmented crop-calendar, variety and health advice
    for Pakistani farmers. Open `docs/iteration1/competency_questions.md` and the ten verbatim questions

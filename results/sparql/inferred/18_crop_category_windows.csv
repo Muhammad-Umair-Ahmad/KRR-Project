@@ -1,8 +1,8 @@
 categoryLabel,cropsWithWindow,crops
-Vegetable crop,13,"Okra, Garlic, Bitter gourd, Turnip, Onion, Radish, Carrot, Cabbage, Tomato, Watermelon, Potato, Eggplant, Cucumber"
-Fodder crop,7,"Oats, Cowpea, Sorghum-sudan hybrid, Alfalfa, Sorghum, Berseem, Guar"
-Cereal crop,6,"Oats, Sorghum, Sweet corn, Wheat, Barley, Rice"
-Oilseed crop,5,"Sesame, Castor bean, Mustard, Safflower, Sunflower"
-Pulse crop,3,"Mung bean, Lentil, Chickpea"
+Vegetable crop,13,"Radish, Potato, Onion, Tomato, Okra, Watermelon, Garlic, Bitter gourd, Cucumber, Cabbage, Turnip, Carrot, Eggplant"
+Fodder crop,7,"Oats, Guar, Cowpea, Sorghum, Alfalfa, Berseem, Sorghum-sudan hybrid"
+Cereal crop,6,"Oats, Rice, Barley, Sorghum, Sweet corn, Wheat"
+Oilseed crop,5,"Sunflower, Safflower, Castor bean, Mustard, Sesame"
+Pulse crop,3,"Chickpea, Lentil, Mung bean"
 Sugar crop,1,Sugarcane
 Fibre crop,1,Cotton

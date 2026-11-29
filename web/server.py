@@ -69,7 +69,7 @@ class AskIn(BaseModel):
     mode: str = "grounded"          # grounded | llm_only
     session_id: str | None = Field(default=None, max_length=80)
     context: dict | None = None
-    generate_explanation: bool = False
+    generate_explanation: bool = True
 
 
 class SessionIn(BaseModel):

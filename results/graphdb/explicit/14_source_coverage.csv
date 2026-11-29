@@ -1,0 +1,14 @@
+sourceName,recordType,recordCount
+Crop GraphRAG pest and disease knowledge base Q&A system for sustainable crop protection,https://w3id.org/kisan-zindabad/ontology/DocumentChunk,43
+Crop GraphRAG pest and disease knowledge base Q&A system for sustainable crop protection,https://w3id.org/kisan-zindabad/ontology/DocumentPage,14
+Crop calendar export supplied by the team,https://w3id.org/kisan-zindabad/ontology/PlantingWindow,102
+Crop calendar export supplied by the team,https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow,104
+FAOSTAT Analytical Brief 131 Pesticides use and trade 1990–2024,https://w3id.org/kisan-zindabad/ontology/DocumentChunk,19
+FAOSTAT Analytical Brief 131 Pesticides use and trade 1990–2024,https://w3id.org/kisan-zindabad/ontology/DocumentPage,12
+FAOSTAT Analytical Brief 131 Pesticides use and trade 1990–2024,https://w3id.org/kisan-zindabad/ontology/NumericObservation,2
+Merged agriculture question answer corpus,https://w3id.org/kisan-zindabad/ontology/QAPair,25410
+Pakistan Ministry of National Food Security and Research Year Book 2023-24,https://w3id.org/kisan-zindabad/ontology/DocumentChunk,367
+Pakistan Ministry of National Food Security and Research Year Book 2023-24,https://w3id.org/kisan-zindabad/ontology/DocumentPage,179
+Pakistan Ministry of National Food Security and Research Year Book 2023-24,https://w3id.org/kisan-zindabad/ontology/NumericObservation,3
+Registered and released varieties workbook supplied by the team,https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow,1545
+Registered and released varieties workbook supplied by the team,https://w3id.org/kisan-zindabad/ontology/VarietyRecord,1267

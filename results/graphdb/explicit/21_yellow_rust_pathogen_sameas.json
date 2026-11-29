@@ -1,0 +1,12 @@
+{
+  "head": {
+    "vars": [
+      "diseaseName",
+      "pathogenName",
+      "symptomName"
+    ]
+  },
+  "results": {
+    "bindings": []
+  }
+}

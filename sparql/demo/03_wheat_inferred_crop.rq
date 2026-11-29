@@ -1,0 +1,5 @@
+# Run with inference off, then on. Expected false, then true.
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+ASK {
+  <https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f> a kz:Crop .
+}

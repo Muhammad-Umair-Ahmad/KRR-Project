@@ -1,0 +1,2818 @@
+{
+  "head": {
+    "vars": [
+      "crop",
+      "type",
+      "claim",
+      "scope",
+      "locator",
+      "edition",
+      "checked",
+      "source"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "fertilizer"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "CCRI bases cotton fertilizer use on a soil-analysis report."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Fertilizer management"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "irrigation"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Flowering and fruiting are critical cotton stages for avoiding water stress."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Irrigation"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "irrigation"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Cotton water requirements vary with locality and soil water-holding capacity."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Irrigation"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Disease-free seed and crop rotation are described as parts of integrated cotton disease management."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Plant Pathology introduction"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Mechanical weed control should avoid damaging cotton roots."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Mechanical Control"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "resistance"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "CIM-70 was reported resistant to cotton root rot in the cited historical work."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Root rot: Control"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "resistance"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "NIAB-78 was reported tolerant, rather than resistant, to cotton root rot."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Root rot: Control"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "rotation"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "CCRI describes incorporating green-manure crops such as berseem or alfalfa before cotton."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Soil Fertility Management"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Cotton root rot can be associated with rotted roots."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Root rot: Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Cotton leaf curl can thicken leaf veins."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Cotton Leaf Curl: Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Cotton root rot can cause sudden wilting and rotted roots."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Root rot: Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Cotton bacterial blight can produce angular dark leaf lesions."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Bacterial Blight: Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Cotton leaf curl can cause upward or downward leaf curling."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Cotton Leaf Curl: Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Leaf-like enations may occur under leaves affected by cotton leaf curl."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Cotton Leaf Curl: Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated historical studies"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Use high-quality seed and avoid harvest injury, excessive preharvest soil moisture and water films during storage."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management / Cultural Control"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Use pathogen-free seed tubers, provide drainage, avoid over-irrigation and eliminate potato volunteers and cull piles."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management / Cultural Control"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Maintain suitable growing conditions and record observations during routine crop monitoring."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Use certified seed tubers and remove volunteer potatoes and cull piles; encourage foliage drying."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Blackleg can cause inky black decay at the stem base."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Late blight can produce brown necrotic leaf lesions."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Early blight can produce dark brown leaf lesions."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Late blight can spread rapidly in conditions favorable to the disease."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Leaves affected by early blight may yellow as disease progresses."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Early blight lesions may develop concentric target-like rings."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Whitish growth can occur beneath affected leaves in moist conditions."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Bacterial soft rot can produce wet, soft, tan or cream-colored rotting tuber tissue."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Potato foliage affected by blackleg can become yellow."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Late blight can produce water-soaked leaf lesions that enlarge into brown blotches."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Early blight symptoms commonly begin on older foliage."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Potato plants with blackleg can be stunted."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Potato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Blackleg can cause potato leaflets to roll upward at the margins."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "fertilizer"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Excess nitrogen can increase rice susceptibility to blast."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Page 2: Fertility"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2020"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "fertilizer"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Proper nitrogen management and plant spacing are described for bacterial blight management."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management Options: Cultural"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "irrigation"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "The source describes shallow nursery water and drainage during severe flooding."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management Options: Cultural"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "maturity"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Basmati 198 is reported to mature in 130 days after transplanting."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Achievements: maturity period after transplanting"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated page including 2025 achievements"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/punjab-rice"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "maturity"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "KS 282 is reported to mature in 100 days after transplanting."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Achievements: maturity period after transplanting"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated page including 2025 achievements"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/punjab-rice"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "maturity"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "KSK 434 is reported to mature in 111 days after transplanting."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Achievements: maturity period after transplanting"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated page including 2025 achievements"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/punjab-rice"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "maturity"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Kissan Basmati is reported to mature in 94 days after transplanting."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Achievements: maturity period after transplanting"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated page including 2025 achievements"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/punjab-rice"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Certified seed reduces the risk of introducing blast inoculum into a field."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Page 2: Management, Seed"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2020"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Removing weed hosts and volunteer rice is described as field sanitation for bacterial blight."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management Options: Cultural"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Rice neck blast can affect the node below the panicle around heading."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Page 1: The Pathogen"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2020"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Milky bacterial ooze may occur on young blight lesions."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Bacterial blight can cause water-soaked streaks extending from leaf tips with wavy margins."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Bacterial blight may cause seedling wilt, called kresek."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Rice blast can produce diamond-shaped leaf lesions with a yellow halo."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Page 1: The Pathogen"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2020"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Encourage leaf drying through air circulation and avoid overhead watering where practical."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Spacing and Trellising Plants; Irrigation"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "Reviewed July 2024"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Inspect leaf undersides for mites and continue scouting for evidence of infestation."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management / Cultural Control"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Avoid sprinkler irrigation where practical and inspect planting material for disease."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Maintain consistent soil moisture and use a soil test to assess nutrient and pH needs before adding amendments."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Management / Cultural Control"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Bacterial spot can cause brown scabby spots on tomato fruit."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Blossom-end rot tissue can feel thin and papery; soft tissue can indicate secondary infection."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Fine webs may be visible during heavy spider-mite infestations."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Blossom-end rot can produce a brown or black lesion at the blossom end of tomato fruit."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Whitish growth can occur beneath affected leaves in moist conditions."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Late blight can spread rapidly in conditions favorable to the disease."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "On mature tomato plants, bacterial spot infections occur primarily on older leaves."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Leaves affected by early blight may yellow as disease progresses."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "Reviewed July 2024"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Early blight symptoms commonly begin on older foliage."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "Reviewed July 2024"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Early blight can produce dark brown leaf lesions."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "Reviewed July 2024"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Tomato yellow leaf curl can produce small upward-curling leaves."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Bacterial spot leaf lesions can become dark brown or black."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Late blight can produce water-soaked leaf lesions that enlarge into brown blotches."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Late blight can produce brown necrotic leaf lesions."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Tomato yellow leaf curl can cause stunted growth, especially after early infection."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Leaves affected by tomato yellow leaf curl may show yellowing between veins and at margins."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated web edition"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Early blight lesions may develop concentric target-like rings."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "Reviewed July 2024"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Tomato"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Spider-mite feeding can produce white or yellow stippling that develops a bronzed appearance."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Symptoms and Signs"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "web edition checked 2026-11-29"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "fertilizer"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Rainfed Punjab fertilizer guidance depends on rainfall category and applies fertilizer at sowing. Obtain a soil-specific recommendation."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Fertilizers table"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "irrigation"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "For rainfed Punjab, pre-monsoon deep ploughing is described for conserving soil moisture."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Preparation of Land"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Hoeing and a bar-harrow are listed as nonchemical weed methods for rainfed wheat."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Weed Eradication"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Rust management uses resistant cultivars, but pathogen populations can overcome resistance."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Disease control: Genetic resistance"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2002"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "nonchemical"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Controlling volunteer wheat between crops can interrupt the rust green bridge."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Disease control: Cultural methods"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2002"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "regional_listing"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Chakwal-50 is listed for rainfed Punjab in the BARI guide."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Recommended Varieties"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "regional_listing"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Fatehjang-2016 is listed for rainfed Punjab in the BARI guide."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Recommended Varieties"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "regional_listing"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "BARS-09 is listed for rainfed Punjab in the BARI guide."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Recommended Varieties"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "regional_listing"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Dharabi-11 is listed for rainfed Punjab in the BARI guide."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Recommended Varieties"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "regional_listing"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Ihsan-2016 is listed for rainfed Punjab in the BARI guide."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "Pakistan"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Recommended Varieties"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "undated"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Stripe rust can produce narrow yellow stripes on leaves."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Stripe rust: Life cycle"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2002"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Stem rust pustules are elongated with torn epidermal margins."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Stem rust: Life cycle"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2002"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts"
+        }
+      },
+      {
+        "crop": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "type": {
+          "type": "literal",
+          "value": "symptom"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Leaf rust produces scattered red to orange-red pustules."
+        },
+        "scope": {
+          "type": "literal",
+          "value": "general"
+        },
+        "locator": {
+          "type": "literal",
+          "value": "Leaf rust: Life cycle"
+        },
+        "edition": {
+          "type": "literal",
+          "value": "2002"
+        },
+        "checked": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "type": "literal",
+          "value": "2026-11-29T00:00:00"
+        },
+        "source": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts"
+        }
+      }
+    ]
+  }
+}

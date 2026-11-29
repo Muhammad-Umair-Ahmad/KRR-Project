@@ -1,0 +1,11 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?crop ?zone ?startDay ?startMonth ?endDay ?endMonth ?rate ?unit ?source ?row ?rawJSON
+WHERE {
+  VALUES ?window { <https://w3id.org/kisan-zindabad/resource/calendar/row-0003> }
+  ?window kz:forCrop/rdfs:label ?crop ; kz:inZone/rdfs:label ?zone ;
+    kz:startDay ?startDay ; kz:startMonth ?startMonth ;
+    kz:endDay ?endDay ; kz:endMonth ?endMonth ;
+    kz:sowingRate ?rate ; kz:sowingRateUnit ?unit ;
+    kz:recordOf ?source ; kz:sourceRow ?row ; kz:rawRow/kz:rawJSON ?rawJSON .
+}

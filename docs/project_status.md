@@ -1,5 +1,28 @@
 # Current application coverage (v1.3, 29 November 2026)
 
+## Conversational chat repair
+
+Chat now enables **Use AI answers** by default. It calls the configured LLM even when no graph
+evidence is retrieved, permitting labelled general guidance. Model wording and graph-checked
+candidates remain distinct: generated prose is not certified as entailed by citations. The original
+strict QA/evaluation pipeline and deterministic graph mode remain available. Unknown product-label
+authorization and missing live weather/market feeds are still explicit limits.
+
+The screenshot's September request previously retained the saved date and the UI treated every
+empty candidate list as missing evidence. Month requests now store `planning_month` (including a
+specified year), match overlapping recurring calendar windows, and persist across location replies.
+Clarification states ask for context without claiming graph absence. General questions omit unrelated
+farm context; short replies can continue a pending workflow. General answers cannot establish a
+crop's farm suitability, and a small local model can still misstate agricultural facts.
+
+Verification: the backend suite passed 116 tests, frontend passed 52 tests and the production build
+completed. After the final prompt/context refinement, the 25 farm tests passed again. Real Ollama
+requests for September 2027, a Punjab follow-up and photosynthesis completed in approximately
+2.7, 4.3 and 1.5 seconds; full outputs are in `results/audit/llm_chat_repair.json`.
+Native Chrome confirmed the new checkbox is on by default and the corrected clarification UI.
+The larger installed 7B model was tested but took 76 seconds; the existing 3B model remains selected.
+These checks demonstrate execution, not general answer accuracy or agronomic validation.
+
 The repository now supports a connected farmer workflow with optional local photo assistance with persistent context and explicit
 application rules. Planning remains scoped to wheat, rice and cotton in Punjab and Sindh; health investigations also cover tomato and potato. The wider existing
 knowledge graph is preserved in the explorer, planner and original CQ experiment. The sibling directory

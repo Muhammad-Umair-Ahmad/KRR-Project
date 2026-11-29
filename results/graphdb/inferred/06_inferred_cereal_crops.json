@@ -1,0 +1,92 @@
+{
+  "head": {
+    "vars": [
+      "name",
+      "crop"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "name": {
+          "type": "literal",
+          "value": "Barley"
+        },
+        "crop": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/crop/barley-b904432b6d"
+        }
+      },
+      {
+        "name": {
+          "type": "literal",
+          "value": "Maize"
+        },
+        "crop": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/crop/maize-637a42a546"
+        }
+      },
+      {
+        "name": {
+          "type": "literal",
+          "value": "Millet"
+        },
+        "crop": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/crop/millet-0b39c9dd9f"
+        }
+      },
+      {
+        "name": {
+          "type": "literal",
+          "value": "Oats"
+        },
+        "crop": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/crop/oats-4e1648f201"
+        }
+      },
+      {
+        "name": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "crop": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/crop/rice-1b9bc7b737"
+        }
+      },
+      {
+        "name": {
+          "type": "literal",
+          "value": "Sorghum"
+        },
+        "crop": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/crop/sorghum-b93f08e9d0"
+        }
+      },
+      {
+        "name": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "crop": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/crop/sweet-corn-10b550422d"
+        }
+      },
+      {
+        "name": {
+          "type": "literal",
+          "value": "Wheat"
+        },
+        "crop": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f"
+        }
+      }
+    ]
+  }
+}

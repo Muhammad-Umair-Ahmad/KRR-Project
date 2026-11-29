@@ -14,7 +14,7 @@ describe('predictable question entry',()=>{
  it('keeps Enter as a new line on mobile and sends only with the Send control',async()=>{
   const user=userEvent.setup();render(<Assistant/>);const input=screen.getByRole('textbox',{name:'Ask the Kisan Assistant'});
   expect(input.getAttribute('aria-describedby')).toBe('question-help');await user.type(input,'My wheat{enter}has yellow stripes');expect(state.send).not.toHaveBeenCalled();
-  await user.click(screen.getByRole('button',{name:'Send your question'}));await waitFor(()=>expect(state.send).toHaveBeenCalledWith('My wheat\nhas yellow stripes',false,{}));
+  await user.click(screen.getByRole('button',{name:'Send your question'}));await waitFor(()=>expect(state.send).toHaveBeenCalledWith('My wheat\nhas yellow stripes',true,{}));
  });
  it('opens farm details on mobile without losing a question draft',async()=>{
   const user=userEvent.setup();render(<Assistant/>);await user.type(screen.getByRole('textbox',{name:'Ask the Kisan Assistant'}),'My wheat has spots');
@@ -26,6 +26,6 @@ describe('predictable question entry',()=>{
  });
  it('supports Shift+Enter for a new line and Enter to send on desktop',async()=>{
   state.compact=false;const user=userEvent.setup();render(<Assistant/>);const input=screen.getByRole('textbox',{name:'Ask the Kisan Assistant'});
-  await user.type(input,'My wheat');await user.keyboard('{Shift>}{Enter}{/Shift}');await user.type(input,'has yellow stripes');expect(state.send).not.toHaveBeenCalled();await user.keyboard('{Enter}');await waitFor(()=>expect(state.send).toHaveBeenCalledWith('My wheat\nhas yellow stripes',false,{}));
+  await user.type(input,'My wheat');await user.keyboard('{Shift>}{Enter}{/Shift}');await user.type(input,'has yellow stripes');expect(state.send).not.toHaveBeenCalled();await user.keyboard('{Enter}');await waitFor(()=>expect(state.send).toHaveBeenCalledWith('My wheat\nhas yellow stripes',true,{}));
  });
 });

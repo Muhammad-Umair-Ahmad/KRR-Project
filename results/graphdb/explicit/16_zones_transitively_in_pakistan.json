@@ -1,0 +1,23 @@
+{
+  "head": {
+    "vars": [
+      "zoneName",
+      "provinceName",
+      "countryName"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Plain and irrigated areas of Pakistan"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      }
+    ]
+  }
+}

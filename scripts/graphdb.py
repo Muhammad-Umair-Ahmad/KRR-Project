@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import hashlib
 import sys
 from pathlib import Path
 
@@ -19,7 +20,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from kisan.common import INSTANCES, ONTOLOGY_TTL, RESULTS, SPARQL_DIR
 
 
-def run(base="http://localhost:7200", repo="kisan-zindabad-iteration2", replace=False):
+def run(base="http://localhost:7200", repo="kisan-zindabad-iteration2", replace=False, rdf_file=None):
     session = requests.Session()
 
     def call(method, path, **kwargs):
@@ -41,11 +42,14 @@ def run(base="http://localhost:7200", repo="kisan-zindabad-iteration2", replace=
         n = int(query("SELECT (COUNT(*) AS ?n) WHERE { ?s ?p ?o }", False)["results"]["bindings"][0]["n"]["value"])
         if n and (not replace or "Kisan Zindabad" not in title):
             raise RuntimeError("Nonempty repository: use a new project repository, or --replace for an existing Kisan Zindabad repository.")
-    explicit = Graph().parse(ONTOLOGY_TTL).parse(INSTANCES)
+    explicit = Graph().parse(rdf_file, format='turtle') if rdf_file else Graph().parse(ONTOLOGY_TTL).parse(INSTANCES)
     call("PUT", f"/repositories/{repo}/statements", data=explicit.serialize(format="nt", encoding="utf-8"),
          headers={"Content-Type": "application/n-triples"})
     out = RESULTS / "graphdb"
     summary = {"endpoint": base, "repository": repo, "inferred_file_imported": False, "queries": {}}
+    if rdf_file:
+        source = Path(rdf_file)
+        summary.update(input_file=str(source), input_sha256=hashlib.sha256(source.read_bytes()).hexdigest())
     for path in sorted((SPARQL_DIR / "queries").glob("*.rq")):
         counts = {}
         for mode, inferred in [("explicit", False), ("inferred", True)]:
@@ -74,5 +78,6 @@ if __name__ == "__main__":
     ap.add_argument("--base", default="http://localhost:7200")
     ap.add_argument("--repo", default="kisan-zindabad-iteration2")
     ap.add_argument("--replace", action="store_true")
+    ap.add_argument("--rdf", type=Path, help="Import a self-contained explicit Turtle export instead of the two source files")
     a = ap.parse_args()
-    run(a.base, a.repo, a.replace)
+    run(a.base, a.repo, a.replace, a.rdf)

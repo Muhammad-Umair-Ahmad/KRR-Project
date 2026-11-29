@@ -1,0 +1,261 @@
+{
+  "head": {
+    "vars": [
+      "zoneName",
+      "provinceName",
+      "countryName"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Plain and irrigated areas of Pakistan"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Azad Jammu and kashmir"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Azad Jammu and Kashmir"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Plains of Balochistan"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Balochistan"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Rainfed Baluchistan"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Balochistan"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Upland Balochistan"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Balochistan"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Irrigated areas of NWFP (Plains of NWFP)"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "NWFP"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Rainfed areas of NWFP"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Punjab"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Northern Punjab"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Punjab"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Pothowar region"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Punjab"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern Punjab"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Punjab"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Punjab"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Irrigated Sindh"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Sindh"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Lower Sindh"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Sindh"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Sindh"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Sindh"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern irrigated Plain"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Sindh"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      },
+      {
+        "zoneName": {
+          "type": "literal",
+          "value": "Upper Sindh"
+        },
+        "provinceName": {
+          "type": "literal",
+          "value": "Sindh"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "Pakistan"
+        }
+      }
+    ]
+  }
+}

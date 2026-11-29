@@ -31,6 +31,8 @@ current weather and current market prices remain unsupported and report missing 
 are not proof of current registration or farm suitability. This is a bounded advisory prototype: it is not
 yet demonstrated to answer most arbitrary farmer questions. See [capabilities and next work](docs/project_status.md).
 
+For a photo check, open `/chat`, select **Check a leaf photo**, choose Tomato or Potato, and upload a clear leaf close-up. The app runs the local classifier and automatically adds a graph-backed assessment and follow-up to the conversation. Model predictions remain separate from verified source records.
+
 See [the crop-doctor workflow and verification limits](docs/crop_doctor.md) for the new diagnosis, language, image and ontology modules.
 
 For the live viva, use the [demo guide](docs/demo_script.md), [current TBox/ABox design](docs/krr_model.md), and [fresh KRR evidence](results/demo/preflight.md). Run `python scripts/demo_preflight.py` to regenerate the source trace and three checked inference proofs. GraphDB currently starts but blocks import due to low disk space; see [demo status](results/demo/graphdb_status.json).
@@ -92,9 +94,13 @@ that session and its history. This is a local demo, without multi-user authentic
 The full-screen Research lab at `/explorer` includes Knowledge overview, Evidence search, Model comparison, Sowing planner and Rule workbench, with sidebar and mobile navigation. Its overview separates live graph coverage from saved validation and experiment results.
 The complete React/Tailwind/Three.js/GSAP implementation and development instructions are in
 [web/frontend/README.md](web/frontend/README.md). Without a frontend build, the server serves the earlier UI. The connected advisor
-and planner need no LLM. Optional AI explanation can display only sentences matching cited source text;
-unverified model wording stays in the technical audit. This conservative policy can cause frequent source
-fallbacks and does not constitute a general semantic-entailment validator. `KZ_LLM_BACKEND=offline` enables an explicitly labelled evidence template for tests; it must
+and planner can run without an LLM. Chat enables **Use AI answers** by default: the configured model
+answers conversationally, uses retrieved graph evidence where available, and can add labelled general
+guidance when graph coverage is missing. Generated answers are not semantically verified; computed
+graph candidates, criteria, sources and RDF traces remain separate. Turn the checkbox off for
+deterministic graph results. Missing live weather/prices and treatment authorizations remain explicit.
+Month requests such as September 2027 retain their year and match any overlapping calendar window;
+they do not silently use the saved day or claim future weather suitability. `KZ_LLM_BACKEND=offline` enables an explicitly labelled evidence template for tests; it must
 not be reported as an LLM experiment. Ollama grounding uses structured claim/citation output; citation
 checks verify evidence IDs, not semantic entailment. Invalid citations can trigger a visible evidence-template
 fallback. Raw model responses and the displayed answer remain separate in JSON results.

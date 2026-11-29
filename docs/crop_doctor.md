@@ -6,6 +6,20 @@ investigations additionally cover tomato and potato. Livestock is outside this i
 
 ## Farmer workflow
 
+For photos, open `/chat` and select **Check a leaf photo** beside the composer. Choose **Tomato**
+or **Potato**, select a JPEG/PNG/WebP close-up, then select **Check this photo**. The app now runs
+local ONNX inference and automatically adds an assessment to the conversation. It shows the model
+label/score separately from graph-backed possibilities, asks a symptom follow-up and retains the
+decision RDF download. No second manual question is needed after uploading. If explanation fails,
+the saved prediction remains visible and the app explains how to retry.
+
+The end-to-end HTTP check in `results/audit/image_end_to_end.json` used one public
+[PlantVillage tomato early-blight image](https://github.com/spMohanty/PlantVillage-Dataset/tree/master/raw/color/Tomato___Early_blight).
+Actual ONNX inference returned Tomato — Early blight, the graph supplied the corresponding symptom
+profile, Ollama explained the result and the next question asked about concentric rings. The check
+also verified a persisted yes-response, an exported ImagePrediction trace, invalid-file rejection and
+prediction removal. This single public example verifies integration; it is not a held-out accuracy test.
+
 Open `/chat`, choose a reply language, and describe your crop. For example:
 
 - `Mere gandum ke patton par peeli lakeerain hain`

@@ -3,10 +3,10 @@
   "version": "11.5.1",
   "application_started": true,
   "endpoint": "http://localhost:7200",
-  "repository_attempted": "kisan-zindabad-demo-20261129",
+  "repository_attempted": "kisan-zindabad-demo-20261129-live",
   "repository_created": false,
   "import_completed": false,
   "server_http_status": 400,
-  "server_response": "Critically low disk space! Operation cannot continue! The repository 'i242545-HealthKG' is critically low on free disk space with 3.7% (16 GB) free left",
+  "server_response": "Critically low disk space! Operation cannot continue! The repository 'i242545-HealthKG' is critically low on free disk space with 3.6% (16 GB) free left",
   "resolution": "Free sufficient disk space, then rerun scripts/graphdb.py with a new isolated project repository. Disk protection was not disabled. Existing repositories were not replaced."
 }

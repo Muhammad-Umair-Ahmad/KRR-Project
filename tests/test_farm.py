@@ -68,6 +68,58 @@ def test_pending_question_continues_with_short_answer(service):
     assert {c['name'] for c in r['candidates']}=={'Cotton','Rice'}
 
 
+def test_month_question_retains_year_and_does_not_use_saved_day(service):
+    sid=service.create({'date':'2026-11-29'})['session_id']
+    r=service.ask(sid,'what to grow in september 2027',generate=False)
+    assert r['context']['planning_month']=='2027-09' and r['context']['date']==''
+    assert 'not contain enough evidence' not in r['answer']
+    r=service.ask(sid,'Punjab',generate=False)
+    assert r['intent']=='crops' and r['context']['planning_month']=='2027-09'
+    # October wheat windows cannot match September merely because a saved day exists.
+    assert all(c['name']!='Wheat' for c in r['candidates'])
+    r=service.ask(sid,'What can I grow on 2027-06-07?',generate=False)
+    assert r['context']['date']=='2027-06-07' and not r['context']['planning_month']
+    assert {c['name'] for c in r['candidates']}=={'Cotton','Rice'}
+
+
+def test_general_llm_answer_without_graph_evidence(service,monkeypatch):
+    sid=service.create()['session_id']
+    monkeypatch.setattr(service.qa.llm,'backend','ollama')
+    calls=[]
+    def chat(system,user):
+        calls.append(json.loads(user))
+        return 'General guidance: sowing depends on your location. Which province is your farm in? [E999]'
+    monkeypatch.setattr(service.qa.llm,'chat',chat)
+    r=service.ask(sid,'What to grow in September 2027?')
+    assert calls and r['conversation']['mode']=='general'
+    assert not r['evidence'] and not r['candidates'] and '[E999]' not in r['answer']
+    assert r['answer'].startswith('General guidance:') and r['status']=='needs_clarification'
+    assert service.store.history(sid)[-1]['result']['conversation']['model']==service.qa.llm.name
+
+
+def test_llm_failure_keeps_graph_and_follow_up(service,monkeypatch):
+    sid=service.create()['session_id']
+    monkeypatch.setattr(service.qa.llm,'backend','ollama')
+    def fail(*args):raise TimeoutError()
+    monkeypatch.setattr(service.qa.llm,'chat',fail)
+    r=service.ask(sid,'What can I grow?')
+    assert r['conversation']['status']=='unavailable' and r['follow_up']
+    assert r['answer']==r['rule_answer']
+
+
+def test_new_general_question_does_not_resume_pending_crops(service,monkeypatch):
+    sid=service.create()['session_id']
+    service.ask(sid,'What can I grow?',generate=False)
+    monkeypatch.setattr(service.qa.llm,'backend','ollama')
+    def chat(system,user):
+        data=json.loads(user)
+        assert data['question']=='What is photosynthesis?' and 'previous_question' not in data and 'farm_context' not in data
+        return 'General guidance: photosynthesis lets plants use light to make sugars.'
+    monkeypatch.setattr(service.qa.llm,'chat',chat)
+    r=service.ask(sid,'What is photosynthesis?')
+    assert 'photosynthesis' in r['answer'] and r['conversation']['status']=='generated'
+
+
 @pytest.mark.parametrize('ctx',[{'date':'2026-02-30'},{'irrigation':'maybe'},{'units':'bucket'},{'soil_test':'yes'},{'symptoms':'yellow'},{'extra':'x'}])
 def test_invalid_context_rejected(ctx):
     with pytest.raises((ValueError,TypeError)):FarmContext.from_dict(ctx)

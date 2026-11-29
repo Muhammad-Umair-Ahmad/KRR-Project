@@ -1,0 +1,130 @@
+{
+  "head": {
+    "vars": [
+      "variety",
+      "value",
+      "unit",
+      "timeOrigin",
+      "claim"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "variety": {
+          "type": "literal",
+          "value": "Basmati 198"
+        },
+        "value": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "130.0"
+        },
+        "unit": {
+          "type": "literal",
+          "value": "days"
+        },
+        "timeOrigin": {
+          "type": "literal",
+          "value": "after transplanting"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Basmati 198 is reported to mature in 130 days after transplanting."
+        }
+      },
+      {
+        "variety": {
+          "type": "literal",
+          "value": "KS-282"
+        },
+        "value": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "100.0"
+        },
+        "unit": {
+          "type": "literal",
+          "value": "days"
+        },
+        "timeOrigin": {
+          "type": "literal",
+          "value": "after transplanting"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "KS 282 is reported to mature in 100 days after transplanting."
+        }
+      },
+      {
+        "variety": {
+          "type": "literal",
+          "value": "KS 282"
+        },
+        "value": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "100.0"
+        },
+        "unit": {
+          "type": "literal",
+          "value": "days"
+        },
+        "timeOrigin": {
+          "type": "literal",
+          "value": "after transplanting"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "KS 282 is reported to mature in 100 days after transplanting."
+        }
+      },
+      {
+        "variety": {
+          "type": "literal",
+          "value": "KSK-434"
+        },
+        "value": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "111.0"
+        },
+        "unit": {
+          "type": "literal",
+          "value": "days"
+        },
+        "timeOrigin": {
+          "type": "literal",
+          "value": "after transplanting"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "KSK 434 is reported to mature in 111 days after transplanting."
+        }
+      },
+      {
+        "variety": {
+          "type": "literal",
+          "value": "KISSAN BASMATI"
+        },
+        "value": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "94.0"
+        },
+        "unit": {
+          "type": "literal",
+          "value": "days"
+        },
+        "timeOrigin": {
+          "type": "literal",
+          "value": "after transplanting"
+        },
+        "claim": {
+          "type": "literal",
+          "value": "Kissan Basmati is reported to mature in 94 days after transplanting."
+        }
+      }
+    ]
+  }
+}

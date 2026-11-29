@@ -12,6 +12,7 @@ class FarmContext:
     zone: str = ""
     district: str = ""
     date: str = ""
+    planning_month: str = ""
     crop: str = ""
     variety: str = ""
     irrigation: str = "unknown"
@@ -48,6 +49,9 @@ class FarmContext:
                 raise ValueError(f"Invalid {f.name}")
         if obj.date:
             date.fromisoformat(obj.date)
+        if obj.planning_month:
+            date.fromisoformat(obj.planning_month + '-01')
+            if len(obj.planning_month) != 7:raise ValueError('Use YYYY-MM for planning_month')
         if obj.irrigation not in {"unknown", "irrigated", "rainfed"}:
             raise ValueError("irrigation must be unknown, irrigated or rainfed")
         if obj.units not in {"source", "acre"}:
@@ -75,6 +79,8 @@ class FarmContext:
             for name, default in {"variety": "", "stage": "", "plant_part": "", "symptoms": [], "problem": "", "resistance_target": "", "absent_symptoms": [], "uncertain_symptoms": [], "onset":"", "crop_age":"", "spread":"unknown", "severity":"unknown", "case_id":uuid4().hex}.items():
                 value[name] = default
         patch=dict(patch)
+        if patch.get('date') and patch['date'] != self.date:
+            value['planning_month']=''
         # Case identity is server-owned; explicit restoration uses SessionStore.select_case.
         patch.pop('case_id',None)
         value.update(patch)

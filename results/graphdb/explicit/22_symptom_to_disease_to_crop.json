@@ -1,0 +1,13 @@
+{
+  "head": {
+    "vars": [
+      "symptomName",
+      "diseaseName",
+      "cropName",
+      "resistantVariety"
+    ]
+  },
+  "results": {
+    "bindings": []
+  }
+}

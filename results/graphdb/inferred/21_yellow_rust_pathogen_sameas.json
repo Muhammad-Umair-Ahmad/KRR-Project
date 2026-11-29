@@ -1,0 +1,69 @@
+{
+  "head": {
+    "vars": [
+      "diseaseName",
+      "pathogenName",
+      "symptomName"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "diseaseName": {
+          "type": "literal",
+          "value": "stripe rust"
+        },
+        "pathogenName": {
+          "type": "literal",
+          "value": "Puccinia striiformis f. sp. tritici"
+        },
+        "symptomName": {
+          "type": "literal",
+          "value": "yellow stripes"
+        }
+      },
+      {
+        "diseaseName": {
+          "type": "literal",
+          "value": "yellow rust"
+        },
+        "pathogenName": {
+          "type": "literal",
+          "value": "Puccinia striiformis f. sp. tritici"
+        },
+        "symptomName": {
+          "type": "literal",
+          "value": "yellow stripes"
+        }
+      },
+      {
+        "diseaseName": {
+          "type": "literal",
+          "value": "stripe rust"
+        },
+        "pathogenName": {
+          "type": "literal",
+          "value": "Puccinia striiformis f. sp. tritici"
+        },
+        "symptomName": {
+          "type": "literal",
+          "value": "yellow stripes"
+        }
+      },
+      {
+        "diseaseName": {
+          "type": "literal",
+          "value": "yellow rust"
+        },
+        "pathogenName": {
+          "type": "literal",
+          "value": "Puccinia striiformis f. sp. tritici"
+        },
+        "symptomName": {
+          "type": "literal",
+          "value": "yellow stripes"
+        }
+      }
+    ]
+  }
+}

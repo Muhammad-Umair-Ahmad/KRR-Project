@@ -1,0 +1,20 @@
+{
+  "rdf_file": "kisan_zindabad_full.ttl",
+  "format": "text/turtle",
+  "repository": "kisan-zindabad",
+  "explicit_triples": 313691,
+  "ruleset": "owl2-rl",
+  "round_trip_verified": true,
+  "inferred_file_included": false,
+  "sha256": "9c0cabe6d789633f535ad9c6709dfd5a5d602b9979cca260365f7c2d52738bc4",
+  "sources": [
+    {
+      "path": "ontology/kisan_zindabad.ttl",
+      "sha256": "634017d14dee3ab1ea1f34350f696631ce44ef27ef4e0ed27e4ac7d014aa2477"
+    },
+    {
+      "path": "rdf/instances.ttl",
+      "sha256": "e012f6a7fe3b409dc49f50ae2e56ff542a38bfcdbd4b53ece77a336a5a8982a3"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "head": {
+    "vars": [
+      "decision",
+      "case",
+      "hypothesis",
+      "problem",
+      "score",
+      "sourceRecord"
+    ]
+  },
+  "results": {
+    "bindings": []
+  }
+}

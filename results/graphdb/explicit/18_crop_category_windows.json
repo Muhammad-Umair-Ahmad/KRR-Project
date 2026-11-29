@@ -1,0 +1,12 @@
+{
+  "head": {
+    "vars": [
+      "categoryLabel",
+      "cropsWithWindow",
+      "crops"
+    ]
+  },
+  "results": {
+    "bindings": []
+  }
+}

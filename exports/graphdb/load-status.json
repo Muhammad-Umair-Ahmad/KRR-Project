@@ -1,0 +1,11 @@
+{
+  "requested_repository": "kisan-zindabad",
+  "loaded_repository": "kisan-zindabad-demo",
+  "import_completed": true,
+  "explicit_triples": 313691,
+  "rdf_file": "exports/graphdb/kisan_zindabad_full.ttl",
+  "sha256": "9c0cabe6d789633f535ad9c6709dfd5a5d602b9979cca260365f7c2d52738bc4",
+  "rename_completed": false,
+  "rename_blocker": "GraphDB HTTP 400: critically low disk space, 4.9% (22 GB) free.",
+  "all_29_queries_executed": true
+}

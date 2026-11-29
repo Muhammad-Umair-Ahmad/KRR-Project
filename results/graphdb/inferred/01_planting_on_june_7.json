@@ -1,0 +1,391 @@
+{
+  "head": {
+    "vars": [
+      "cropName",
+      "zoneName",
+      "startMonth",
+      "startDay",
+      "endMonth",
+      "endDay",
+      "window"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Lower Sindh"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "30"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0097"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern Punjab"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "30"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0095"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Cotton"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Upper Sindh"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "30"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0096"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Guar"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Southern Punjab"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "31"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0098"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Central Punjab"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "30"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0013"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Lower Sindh"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "25"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "10"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0015"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Rice"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Upper Sindh"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "30"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0014"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Azad Jammu and kashmir"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0023"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Irrigated areas of NWFP (Plains of NWFP)"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0021"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Plains of Balochistan"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "30"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0022"
+        }
+      },
+      {
+        "cropName": {
+          "type": "literal",
+          "value": "Sweet corn"
+        },
+        "zoneName": {
+          "type": "literal",
+          "value": "Sindh"
+        },
+        "startMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "startDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "endMonth": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "endDay": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "15"
+        },
+        "window": {
+          "type": "uri",
+          "value": "https://w3id.org/kisan-zindabad/resource/calendar/row-0019"
+        }
+      }
+    ]
+  }
+}

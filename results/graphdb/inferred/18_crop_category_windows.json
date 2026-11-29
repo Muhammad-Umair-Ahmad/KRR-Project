@@ -1,0 +1,141 @@
+{
+  "head": {
+    "vars": [
+      "categoryLabel",
+      "cropsWithWindow",
+      "crops"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "categoryLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Crop"
+        },
+        "cropsWithWindow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "35"
+        },
+        "crops": {
+          "type": "literal",
+          "value": "Safflower, Sugarcane, Wheat, Rice, Potato, Cotton, Mung bean, Mustard, Sesame, Sunflower, Bean, Garlic, Sweet corn, Lentil, Berseem, Onion, Cowpea, Sorghum-sudan hybrid, Cucumber, Radish, Oats, Alfalfa, Okra, Eggplant, Guar, Barley, Watermelon, Cabbage, Sorghum, Chickpea, Tomato, Turnip, Castor bean, Carrot, Bitter gourd"
+        }
+      },
+      {
+        "categoryLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Vegetable crop"
+        },
+        "cropsWithWindow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "13"
+        },
+        "crops": {
+          "type": "literal",
+          "value": "Potato, Garlic, Onion, Cucumber, Radish, Okra, Eggplant, Watermelon, Cabbage, Tomato, Turnip, Carrot, Bitter gourd"
+        }
+      },
+      {
+        "categoryLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Fodder crop"
+        },
+        "cropsWithWindow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "7"
+        },
+        "crops": {
+          "type": "literal",
+          "value": "Berseem, Cowpea, Sorghum-sudan hybrid, Oats, Alfalfa, Guar, Sorghum"
+        }
+      },
+      {
+        "categoryLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Cereal crop"
+        },
+        "cropsWithWindow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "6"
+        },
+        "crops": {
+          "type": "literal",
+          "value": "Wheat, Rice, Sweet corn, Oats, Barley, Sorghum"
+        }
+      },
+      {
+        "categoryLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Oilseed crop"
+        },
+        "cropsWithWindow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        },
+        "crops": {
+          "type": "literal",
+          "value": "Safflower, Mustard, Sesame, Sunflower, Castor bean"
+        }
+      },
+      {
+        "categoryLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pulse crop"
+        },
+        "cropsWithWindow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        },
+        "crops": {
+          "type": "literal",
+          "value": "Mung bean, Lentil, Chickpea"
+        }
+      },
+      {
+        "categoryLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Sugar crop"
+        },
+        "cropsWithWindow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        },
+        "crops": {
+          "type": "literal",
+          "value": "Sugarcane"
+        }
+      },
+      {
+        "categoryLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Fibre crop"
+        },
+        "cropsWithWindow": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        },
+        "crops": {
+          "type": "literal",
+          "value": "Cotton"
+        }
+      }
+    ]
+  }
+}
