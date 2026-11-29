@@ -69,16 +69,18 @@ quality issues prevent automatically turning them into agricultural or chemical 
 GraphRAG PDF is a research paper, not its underlying disease corpus. No image dataset is used.
 
 
-## React frontend redesign
+## React frontend and real-time 3D welcome
 
-The main website now uses React/TypeScript, Tailwind, Three.js/React Three Fiber and GSAP. Four native-scroll
-chapters lead from a warm botanical hero to the live assistant. A procedural leaf unfurls and its veins
-glow with scroll progress; the static/no-WebGL and reduced-motion fallbacks retain the same layout.
-Mobile uses a compact non-sticky banner, larger controls and initially collapsed farm details. The
-reference photo informs the soil/green/gold/cream palette and is not used as a page asset.
+The main website uses React/TypeScript, Tailwind, Three.js/React Three Fiber and GSAP. A floating,
+layered soil block progresses through bare soil, seed burial/dirt burst, water/sprout, nutrients/branches
+and a lush stylized cotton crop. All five phases and the upward camera orbit use a reversible scroll
+mapping with `scrub: 1`. The final CTA and permanent Skip link lead to the existing assistant.
+The scene uses actual 3D geometry; no flat image or SVG replaces it. Reduced motion keeps WebGL and
+manual chapter controls. A WebGL failure displays accessible text with access to the assistant.
 
-The original research interface remains at `/explorer`. The frontend talks to the same session/context,
-question/history and RDF-export APIs; no sample answers are fabricated. Thirteen frontend regression
-tests and the 78 backend tests pass. Production TypeScript/Vite build and actual HTTP/asset/API checks
-pass. Visual browser inspection and Android FPS measurement remain unverified because the browser
-host is unavailable. See `web/frontend/README.md` for setup, component boundaries and performance limits.
+The complete model contains 8,968 triangles including every particle instance. Headless tests mount the
+actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Eighteen
+frontend regression tests and 78 backend tests pass. Production TypeScript/Vite build and HTTP checks
+pass. Visual browser inspection, shader appearance and Android FPS remain unverified because the
+browser host is unavailable. The earlier research UI stays at `/explorer`. No sample answers are faked.
+See `web/frontend/README.md` for component boundaries, setup and verification limits.

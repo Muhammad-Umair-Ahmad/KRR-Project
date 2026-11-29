@@ -9,7 +9,17 @@ export function soilGeometry(){
     const y=pos.getY(i);const band=y>-.27?'#654126':y>-.49?'#805335':y>-.7?'#a16e43':'#74472b';
     color.set(band).multiplyScalar(.94+.08*Math.sin(pos.getX(i)*14+pos.getZ(i)*11));colors.push(color.r,color.g,color.b);
   }
-  geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));return geometry;
+  geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+  // The deformable surface replaces the solid top cap, allowing a real seed depression.
+  const result=new THREE.BufferGeometry();
+  const kept:number[]=[];const normals=geometry.attributes.normal;
+  for(let i=0;i<pos.count;i+=3)if(normals.getY(i)<.99)kept.push(i,i+1,i+2);
+  for(const name of ['position','normal','color']){
+    const source=geometry.getAttribute(name);const values:number[]=[];
+    kept.forEach(i=>values.push(source.getX(i),source.getY(i),source.getZ(i)));
+    result.setAttribute(name,new THREE.Float32BufferAttribute(values,3));
+  }
+  geometry.dispose();return result;
 }
 export function surfaceGeometry(){const g=new THREE.PlaneGeometry(3.28,2.78,24,20);g.rotateX(-Math.PI/2);return g;}
 export function cropLeafGeometry(){

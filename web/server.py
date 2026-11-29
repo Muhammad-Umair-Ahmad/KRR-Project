@@ -145,6 +145,12 @@ def index():
     return FileResponse(FRONTEND / "index.html" if (FRONTEND / "index.html").exists() else STATIC / "index.html")
 
 
+@app.get('/chat')
+def chat_page():
+    """Directly load or refresh the separate React assistant page."""
+    return index()
+
+
 @app.get('/explorer')
 def explorer():
     """Original research tools, including comparison, planner and graph inspection."""

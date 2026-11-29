@@ -72,7 +72,7 @@ python -m kisan farm "What can I grow?" --province Punjab --date 2026-06-07
 python -m kisan ask "Which crops can be sown on June 7 in Punjab?" --mode both
 ```
 
-The React website opens with four warm, native-scroll chapters and a procedural growing leaf, then the
+The React website opens with five native-scroll growth chapters and a real-time 3D soil-to-harvest diorama, then the
 **Kisan Assistant**: save your location/date/water supply, choose a crop,
 explore varieties, describe symptoms and inspect management evidence. Follow-up questions reuse saved
 context. Sources, why/why-not criteria and downloadable decision RDF are included. The local session

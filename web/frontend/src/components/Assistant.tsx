@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ArrowUpRight, BookOpen, Check, ChevronDown, Leaf, LoaderCircle, MessageCircle, Network, Send, Sprout } from 'lucide-react';
 import { useAdvisor } from '../hooks/useAdvisor';
 import FarmProfile from './FarmProfile';
+import ChatGarden from './ChatGarden';
 import DecisionMessage from './DecisionMessage';
-import GrowingLeaf from './GrowingLeaf';
 import type { FarmContext } from '../lib/types';
 const prompts=[
   {icon:Sprout,title:'What can I grow?',text:'What can I sow in Punjab on 7 June?'},
@@ -19,7 +19,7 @@ export default function Assistant() {
   async function ask(value:string,patch:Partial<FarmContext>={}){setSelectionNotice('');if(await advisor.send(value,explain,patch))setQuestion('');}
   async function select(patch:Partial<FarmContext>,q?:string){if(q)await ask(q,patch);else{advisor.update(patch);setSelectionNotice(`${patch.variety} selected. Save the farm context, or ask your next question to save it automatically.`);input.current?.focus({preventScroll:true});}}
   return <section className="assistant-section" id="assistant" aria-labelledby="assistant-title"><div className="shell">
-    <div className="assistant-section-head"><div><div className="chapter-index"><span>03 — YOUR KISAN COMPANION</span><MessageCircle size={18}/></div><h2 id="assistant-title">Let’s talk about<br className="mobile-break"/> your field<span className="gold-period">.</span></h2><p>A question today. A little more clarity for the season ahead.</p></div><div className="settled-leaf"><GrowingLeaf settled/><span>KNOWLEDGE, READY TO GROW.</span></div></div>
+    <div className="assistant-section-head"><div><div className="chapter-index"><span>YOUR KISAN COMPANION</span><MessageCircle size={18}/></div><h2 id="assistant-title">Let’s talk about<br className="mobile-break"/> your field<span className="gold-period">.</span></h2><p>A question today. A little more clarity for the season ahead.</p></div><ChatGarden busy={advisor.busy}/></div>
     <div className="assistant-layout">
       <FarmProfile context={advisor.context} options={advisor.options} update={advisor.update} save={advisor.save} reset={advisor.reset} disabled={advisor.busy||!advisor.ready} notice={advisor.notice}/>
       <div className="chat-panel"><div className="chat-topbar"><div><span className="assistant-symbol"><Leaf size={21}/></span><div><h3>Kisan Assistant <span lang="ur" dir="rtl">کسان کا ساتھی</span></h3><p><span className={`live-dot ${advisor.ready?'':'dot-pending'}`}/>{advisor.ready?'Connected to the knowledge graph':'Connecting to your advisor…'}</p></div></div><span className="language-cue">English · Roman Urdu</span></div>

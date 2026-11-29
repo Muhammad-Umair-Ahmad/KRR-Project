@@ -18,46 +18,60 @@ Open http://localhost:8000. `/explorer` preserves the earlier graph explorer, so
 LLM comparison and technical graph view. Without a frontend build, the backend falls back to that UI.
 Node 22.12+ (or a newer supported release) is needed for the frontend toolchain.
 
-For frontend development, keep the backend running and use a second terminal:
+For development, keep the backend running and use a second terminal:
 
 ```sh
 npm --prefix web/frontend run dev
 ```
 
 Vite prints its local URL and proxies `/api`, `/explorer` and `/static` to port 8000.
-A standalone `vite preview` has no API proxy: use FastAPI to preview the integrated production app.
+A standalone `vite preview` has no API proxy: use FastAPI for integrated production preview.
 
-## Structure
+## Real-time 3D welcome
 
-- `Story.tsx`: hero → farming context → KRR/RAG explanation; chapter four is `Assistant.tsx`.
-- `GrowingLeaf.tsx`: native-scroll GSAP timeline (`scrub: 1`), visibility management, reduced-motion,
-  no-WebGL and context-loss fallbacks. No scroll interception, snapping or input-blocking overlay.
-- `LeafCanvas.tsx` / `leafGeometry.ts`: procedural leaf and veins with morph targets, golden directional
-  lighting and a cheap contact-occlusion patch. No model, texture downloads or SSAO render pass.
-- `useAdvisor.ts`: opaque-session restoration, context persistence, serialized send/save/reset actions,
+`HarvestWelcome.tsx` owns one native-scroll, CSS-sticky stage and a GSAP ScrollTrigger tween with
+`scrub: 1`. Five instruction cards correspond to the five fifths of the scroll:
+
+| Progress | Scene |
+|---|---|
+| 0–20% | Bare, layered floating soil block; studio/sun lighting, dust, gentle zoom |
+| 20–40% | Seed falls and buries, soil depression opens/closes, instanced dirt bursts outward |
+| 40–60% | Glossy 3D droplets fall and generate torus splashes; stem and two curved leaves emerge |
+| 60–80% | Nutrient particles spiral; translucent 3D light cones appear; stalk and branches grow |
+| 80–100% | Lush stylized cotton crop with cotton bolls, ambient sway, upward camera orbit, Get started |
+
+The diorama is procedural WebGL geometry. No SVG artwork, photograph, pre-rendered video, GLTF or flat
+illustration stands in for the scene. A WebGL failure displays a text explanation and access to the
+assistant. Standard interface icons and the wordmark remain vector UI elements.
+
+`growthTimeline.ts` is a pure progress-to-state mapping. Seed, soil, water, branch/boll growth and camera
+transforms are addressed directly from progress, without accumulating physics. Scrolling backward
+therefore retraces them. Only dust drift and mature-plant sway use time. Chapter controls/replay move
+native scroll; nothing intercepts the wheel or touch input, and the assistant can be reached immediately
+with Skip. System reduced motion retains actual 3D but freezes ambient motion and uses manual chapters.
+
+`components/diorama/HarvestScene.tsx` builds the soil, plant, particles, lighting and perspective camera.
+`geometry.ts` supplies the open-cap soil body, deformable surface and curved leaves. Soil pebbles, dirt,
+water and nutrient particles use instancing. The complete scene is 8,968 triangles including every
+particle instance, under the 15k budget. On-demand frames run for visible ambient motion and stop when
+hidden/offscreen; DPR is capped at 1.5 desktop / 1 mobile, shadows at 1024 / 512. The 3D code loads as a
+separate lazy chunk (~248KB gzip estimate). Compression estimates are not measured device performance;
+FastAPI does not enable response compression by default. Actual Android FPS remains unmeasured.
+
+Desktop instructions sit beside the diorama. Mobile instructions sit below its compact framing, above
+large chapter controls. No 3D layer can intercept or cover the chat composer. The bilingual welcome
+cues remain; this is not a claim of full Urdu understanding or live weather integration.
+
+## Connected advisor
+
+- `useAdvisor.ts`: session restoration, context persistence, serialized send/save/reset actions,
   conversation history, recoverable errors and crop-dependent context clearing.
-- `FarmProfile.tsx`: the existing backend context fields; collapsed by default on mobile.
-- `DecisionMessage.tsx`: actual candidates, exclusions, unknowns/conflicts, source records, criteria,
-  optional checked explanation and RDF export. React escapes all response text; source URLs must be HTTP(S).
-- `styles.css`: Tailwind theme + component styles, responsive layouts and outdoor-readable core text.
+- `FarmProfile.tsx`: backend context fields; collapsed initially on mobile.
+- `DecisionMessage.tsx`: real candidates, exclusions, unknowns/conflicts, source records, criteria,
+  optional checked explanation and RDF export. React escapes response text; source URLs must be HTTP(S).
+- `styles.css`: Tailwind theme + responsive component styles and readable core text.
 
-## Performance and access
-
-The procedural botanical model is about 3.4k triangles, including vein tubes; a regression test caps the
-model below 5k, comfortably below the requested 15k. The same model settles beside the assistant heading.
-Only visible canvases are mounted; rendering is on demand and invalidated by the scroll timeline. There
-is no continuous idle animation. Pixel ratio is capped at 1.5 on desktop and 1 on mobile; shadow maps
-are 512px / 256px. The Three.js/R3F scene is a separate lazy chunk (~246KB gzip); the main UI is ~129KB
-gzip, excluding fonts. Gzip values describe compression estimates, not a measured Android download or FPS.
-FastAPI itself does not enable response compression by default.
-
-Below 768px the leaf occupies a compact, non-sticky banner. It never overlays the question composer.
-`prefers-reduced-motion` uses a static SVG and native jump navigation without animation. No WebGL,
-a lost WebGL context, or a scene error also keeps a static botanical fallback. The same English/Urdu
-welcome cues and crop names are shown throughout; the backend's Roman Urdu vocabulary remains limited.
-This is not a claim of full Urdu translation or live weather support.
-
-## Checks
+## Verification
 
 ```sh
 npm --prefix web/frontend test
@@ -65,14 +79,16 @@ npm --prefix web/frontend run build
 .venv/bin/python -m pytest -q
 ```
 
-Frontend tests cover geometry/morph integrity, triangle budget, safe source links, API errors, session
-restoration, missing-session recovery, interrupted connections, duplicate sends, crop resets, deletion,
-source disclosure and candidate actions. HTTP audit: `results/audit/redesign_http.json`.
-Browser visual verification was unavailable because the computer-use browser host is unavailable;
-actual WebGL appearance, device FPS and final responsive visual QA still need a real device/browser.
+18 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
+reversal, full-scene triangle budget, droplets, repeatable particles and the connected conversation.
+`@react-three/test-renderer` mounts the actual scene graph and advances frames headlessly. Its CJS Three
+instance is matched in `vitest.config.ts`; production uses Vite's normal ESM build. These tests do not
+validate GPU shader appearance. Reports are in `results/audit/frontend_tests.json` and the HTTP audit.
+Browser visual QA and device FPS remain unavailable because the computer-use browser host is unavailable.
 
 Primary implementation references:
 [React Three Fiber Canvas](https://r3f.docs.pmnd.rs/api/canvas),
-[Three.js BufferGeometry](https://threejs.org/docs/pages/BufferGeometry.html),
+[Three.js InstancedMesh](https://threejs.org/docs/pages/InstancedMesh.html),
 [GSAP ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/),
+[React Three test renderer](https://r3f.docs.pmnd.rs/api/testing),
 [Tailwind with Vite](https://tailwindcss.com/docs/installation/using-vite).

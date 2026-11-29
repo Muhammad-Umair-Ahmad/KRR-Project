@@ -1,0 +1,29 @@
+{
+  "surface": "Five-phase WebGL soil-to-harvest welcome + connected advisor",
+  "http": 200,
+  "bundles": [
+    {
+      "name": "HarvestScene-Bgm5fSbZ.js",
+      "bytes": 910103,
+      "http": 200
+    },
+    {
+      "name": "index-BvuzY-zo.css",
+      "bytes": 54339,
+      "http": 200
+    },
+    {
+      "name": "index-BfPtAeil.js",
+      "bytes": 377818,
+      "http": 200
+    }
+  ],
+  "crop_candidates": [
+    "Rice",
+    "Cotton"
+  ],
+  "frontend_tests_passed": 18,
+  "scene_triangles_including_instances": 8968,
+  "scene_validation": "Actual scene mounted headlessly; lifecycle, seed depression, camera/plant reversal and triangle budget pass.",
+  "visual_gpu_verification": "Not completed: computer-use browser host unavailable. Device frame rate and final shader appearance unmeasured."
+}
