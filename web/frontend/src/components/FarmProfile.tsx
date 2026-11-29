@@ -1,10 +1,12 @@
+import { useState } from 'react';
 import { MapPin, ChevronDown, Check, RotateCcw, SlidersHorizontal } from 'lucide-react';
 import type { FarmContext, Options } from '../lib/types';
 import { CropIcon } from './CropIcon';
 import { useMedia } from '../hooks/useMedia';
 export default function FarmProfile({context,options,update,save,reset,disabled,notice}: {context:FarmContext;options:Options|null;update:(p:Partial<FarmContext>)=>void;save:()=>Promise<boolean>;reset:()=>Promise<void>;disabled:boolean;notice:string}) {
+  const [confirmClear,setConfirmClear]=useState(false);
   const compact=useMedia('(max-width: 767px)');
-  return <aside className="farm-panel"><details className="farm-details" open={!compact}><summary><span className="farm-panel-heading"><span className="icon-tile"><MapPin size={19}/></span><span>Your farm details<small>Help us match guidance to your field.</small></span></span><ChevronDown size={17}/></summary>
+  return <aside className="farm-panel" aria-label="Farm details"><details className="farm-details" open={!compact}><summary><span className="farm-panel-heading"><span className="icon-tile"><MapPin size={19}/></span><span>Your farm details<small>Help us match guidance to your field.</small></span></span><ChevronDown size={17}/></summary>
     <form onSubmit={e=>{e.preventDefault();void save();}}><fieldset disabled={disabled}>
       <label>Province<select value={context.province} onChange={e=>update({province:e.target.value})}><option value="">Choose your province</option>{(options?.core_provinces||['Punjab','Sindh']).map(p=><option key={p}>{p}</option>)}</select></label>
       <label>Planning date<input aria-label="Planning date" type="date" value={context.date} onChange={e=>update({date:e.target.value})}/></label>
@@ -24,8 +26,8 @@ export default function FarmProfile({context,options,update,save,reset,disabled,
       </details>
       <button className="button button-save" type="submit"><Check size={16}/> Save farm details</button>
     </fieldset></form>
-    <p className="save-notice" role="status">{notice||'We’ll remember your context as you ask.'}</p>
-    <button className="reset-button" disabled={disabled} onClick={()=>void reset()}><RotateCcw size={13}/> Clear conversation & farm details</button>
+    <p className="save-notice" role="status">{notice||'Your details are saved when you ask, or when you choose Save farm details.'}</p>
+    {confirmClear?<div className="clear-confirmation" role="group" aria-label="Confirm clearing your conversation"><p>Clear this conversation and its farm details? This cannot be undone.</p><div><button className="keep-conversation" autoFocus disabled={disabled} onClick={()=>setConfirmClear(false)}>Keep conversation</button><button className="confirm-clear" disabled={disabled} onClick={async()=>{await reset();setConfirmClear(false);}}>Clear everything</button></div></div>:<button className="reset-button" disabled={disabled} onClick={()=>setConfirmClear(true)}><RotateCcw size={13}/> Clear conversation & farm details</button>}
     <p className="privacy-copy">Saved on this app’s local server. Your observations stay separate from source facts. Reset removes this session.</p>
   </details></aside>;
 }

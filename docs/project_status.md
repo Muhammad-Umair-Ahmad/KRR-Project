@@ -81,8 +81,14 @@ The scene uses actual 3D geometry; no flat image or SVG replaces it. Reduced mot
 manual chapter controls. A WebGL failure displays accessible text with access to the assistant.
 
 The complete model contains 8,968 triangles including every particle instance. Headless tests mount the
-actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Twenty-five
+actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Thirty-three
 frontend regression tests and 78 backend tests pass. Production TypeScript/Vite build and HTTP checks
 pass. Visual browser inspection, shader appearance and Android FPS remain unverified because the
 browser host is unavailable. The earlier research UI stays at `/explorer`. No sample answers are faked.
 See `web/frontend/README.md` for component boundaries, setup and verification limits.
+
+
+A subsequent usability pass adds clear per-area identities, larger reading text, labelled source panels,
+plain-language evidence states, mobile/desktop entry guidance, protected conversation clearing and
+keyboard-operable research tabs. Critical palette contrast and keyboard behaviors have regression tests.
+See `docs/usability.md` for the exact scope; real-device and farmer usability remain unverified.

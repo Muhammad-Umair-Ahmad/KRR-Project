@@ -22,12 +22,26 @@ function showError(el, err) {
 
 // ---------------------------------------------------------------- tabs
 function show(view) {
-  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.view === view)));
-  document.querySelectorAll(".view").forEach(v => (v.hidden = v.id !== `view-${view}`));
+  document.querySelectorAll(".tabs button").forEach(b => {
+    const selected = b.dataset.view === view;
+    b.setAttribute("aria-selected", String(selected)); b.tabIndex = selected ? 0 : -1;
+    b.id = `tab-${b.dataset.view}`; b.setAttribute("aria-controls", `view-${b.dataset.view}`);
+  });
+  document.querySelectorAll(".view").forEach(v => {v.hidden = v.id !== `view-${view}`; v.setAttribute("aria-labelledby", v.id.replace("view-", "tab-"));});
   history.replaceState(null, "", `#${view}`);
   if (view === "graph") loadGraph();
 }
 document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => show(b.dataset.view)));
+
+document.querySelector('.tabs').addEventListener('keydown', event => {
+  const tabs = [...document.querySelectorAll('.tabs button')];
+  const index = tabs.indexOf(document.activeElement);
+  if (index < 0 || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+  event.preventDefault();
+  const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+  tabs[next].focus(); show(tabs[next].dataset.view);
+});
+window.addEventListener('hashchange', () => {const view = location.hash.slice(1); if (['farm','ask','compare','planner','graph'].includes(view)) show(view);});
 
 // ---------------------------------------------------------------- rendering
 function answerHTML(text, evidenceIds) {
@@ -210,6 +224,8 @@ async function loadGraph() {
 }
 
 // ---------------------------------------------------------------- start
+const initialResearchView = location.hash.slice(1);
+show(['farm','ask','compare','planner','graph'].includes(initialResearchView) ? initialResearchView : 'graph');
 (async function init() {
   try {
     const h = await api("/api/health");
@@ -233,8 +249,6 @@ async function loadGraph() {
   } catch {}
   const d = new Date();
   $("#p-date").value = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-  const v = location.hash.slice(1);
-  if (["farm", "ask", "compare", "planner", "graph"].includes(v)) show(v);
   // shareable links: ?q=... asks a question, ?compare=... compares, #planner?date=2026-06-07 runs the planner
   const params = new URLSearchParams(location.search);
   if (params.get("q")) { show("ask"); $("#q").value = params.get("q"); ask(params.get("q")); }

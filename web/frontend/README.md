@@ -81,7 +81,7 @@ npm --prefix web/frontend run build
 .venv/bin/python -m pytest -q
 ```
 
-25 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
+33 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
 reversal, full-scene triangle budget, droplets, repeatable particles and the connected conversation.
 `@react-three/test-renderer` mounts the actual scene graph and advances frames headlessly. Its CJS Three
 instance is matched in `vitest.config.ts`; production uses Vite's normal ESM build. These tests do not
@@ -115,3 +115,15 @@ The dedicated chat page has one primary heading, a three-step usage guide, clear
 fields, a distinct conversation area, warm source panels and separate technical reasoning details.
 Core question/answer text is 14–16px; mobile fields use 16px to avoid focus zoom. Mobile tap targets
 are at least 44px for the main controls. Actual device/browser visual QA remains unverified.
+
+
+## Usability pass
+
+`src/usability.css` is the final shared reading/ergonomic layer. Welcome, chat and research have distinct
+identities with consistent navigation. Plain-language evidence states, explicit source buttons and a
+separate technical disclosure reduce jargon in the conversation. The mobile welcome reflows its scene
+and instructions rather than overlaying reading text. Enter behavior is documented and differs between
+mobile (new line) and desktop (send); clearing requires an explicit final action. The research tabs are
+keyboard-operable before data finishes loading. See `docs/usability.md` at the repository root for the
+behavior map and verification limits. Tests check critical palette tokens, not full accessibility
+conformance. Final browser/device and farmer testing remain necessary.

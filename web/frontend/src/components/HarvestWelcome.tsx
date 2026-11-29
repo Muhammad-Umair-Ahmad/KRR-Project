@@ -15,12 +15,13 @@ class WebGLBoundary extends Component<{children:ReactNode;fallback:ReactNode},{f
 function hasWebGL(){try{const canvas=document.createElement('canvas');const gl=canvas.getContext('webgl2');if(!gl)return false;gl.getExtension('WEBGL_lose_context')?.loseContext();return true;}catch{return false;}}
 export default function HarvestWelcome(){
   const host=useRef<HTMLElement>(null);const viewport=useRef<HTMLDivElement>(null);const progressBar=useRef<HTMLDivElement>(null);const percentLabel=useRef<HTMLSpanElement>(null);
+  const [paused,setPaused]=useState(false);
   const [stage,setStage]=useState(0);const lastStage=useRef(0);const [visible,setVisible]=useState(true);const [webgl]=useState(hasWebGL);const [failed,setFailed]=useState(false);
   const compact=useMedia('(max-width: 767px)'),reduced=useMedia('(prefers-reduced-motion: reduce)');
   const state=useRef<DioramaState>({progress:0,active:true,reduced});
   const phase=PHASES[stage];
   useEffect(()=>{const el=viewport.current;if(!el)return;const observer=new IntersectionObserver(([entry])=>{state.current.active=entry.isIntersecting;setVisible(entry.isIntersecting);state.current.invalidate?.();},{rootMargin:'80px'});observer.observe(el);return()=>observer.disconnect();},[]);
-  useEffect(()=>{state.current.reduced=reduced;state.current.invalidate?.();},[reduced]);
+  useEffect(()=>{state.current.reduced=reduced||paused;state.current.invalidate?.();},[reduced,paused]);
   useEffect(()=>{
     if(reduced)return;
     const ctx=gsap.context(()=>{
@@ -48,7 +49,7 @@ export default function HarvestWelcome(){
   return <section id="home" ref={host} className={`harvest-scroll ${reduced?'harvest-reduced':''}`} aria-labelledby="welcome-heading">
     <div className="harvest-viewport" ref={viewport}>
       <div className="harvest-grain" aria-hidden="true"/>
-      <div className="harvest-topline"><span>KISAN ZINDABAD · AN INTERACTIVE WELCOME</span><a href="/chat">Skip to the assistant <ArrowUpRight size={14}/></a></div>
+      <div className="harvest-topline"><span>KISAN ZINDABAD · AN INTERACTIVE WELCOME</span><div className="welcome-utilities">{!reduced&&<button aria-pressed={paused} onClick={()=>setPaused(!paused)}>{paused?'Resume ambient motion':'Pause ambient motion'}</button>}<a href="/chat">Skip to the assistant <ArrowUpRight size={14}/></a></div></div>
       <div className="harvest-scene" role="region" aria-label="A live 3D cotton crop growing from a seed in a floating cutaway block of soil. Scroll to plant, water, nourish and harvest.">
         <WebGLBoundary fallback={unavailable}>{webgl&&!failed?visible?<Suspense fallback={<div className="scene-loading"><span/>Preparing your 3D field…</div>}><HarvestScene state={state.current} compact={compact} onFailure={()=>setFailed(true)}/></Suspense>:null:unavailable}</WebGLBoundary>
       </div>
@@ -56,7 +57,7 @@ export default function HarvestWelcome(){
         <p className="harvest-eyebrow"><span className="live-dot"/>{String(stage+1).padStart(2,'0')} / 05 <span>{phase.label}</span></p>
         <h1 id="welcome-heading">{phase.title}</h1>
         <p className="harvest-urdu" lang="ur" dir="rtl">{phase.urdu}</p>
-        <p className="harvest-description">{phase.text}</p>
+        <p className="harvest-description"><span className="phase-full">{phase.text}</span><span className="phase-short">{phase.shortText}</span></p>
         <div className="harvest-instruction-note"><span className="instruction-rule"/>{phase.instruction}</div>
         {stage===4?<a className="button button-gold harvest-cta" href="/chat">Get started <ArrowUpRight size={19}/></a>:<button className="harvest-next" onClick={()=>goTo(stage+1)}>{reduced?'Next chapter':'Keep growing'} <ArrowDown size={16}/></button>}
       </div>

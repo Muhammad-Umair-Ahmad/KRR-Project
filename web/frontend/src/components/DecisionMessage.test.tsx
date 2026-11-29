@@ -10,12 +10,13 @@ function decision():Decision{return {question:'What can I grow?',answer:'Rice',i
 describe('source-backed conversation messages',()=>{
  it('opens the actual cited record instead of fabricated preview content',async()=>{
   const user=userEvent.setup();render(<DecisionMessage result={decision()} onSelect={()=>{}} disabled={false}/>);
-  expect(screen.queryByText('Rice calendar row for June.')).toBeNull();await user.click(screen.getByRole('button',{name:'E1'}));
+  expect(screen.queryByText('Rice calendar row for June.')).toBeNull();await user.click(screen.getByRole('button',{name:'Read source E1'}));
   expect(await screen.findByText('Rice calendar row for June.')).toBeTruthy();expect(screen.getByRole('link',{name:/Read original source/}).getAttribute('href')).toBe('https://example.org/calendar');
  });
  it('passes a chosen crop to the connected variety workflow',async()=>{
   const select=vi.fn();const user=userEvent.setup();render(<DecisionMessage result={decision()} onSelect={select} disabled={false}/>);
   await user.click(screen.getByRole('button',{name:/Explore varieties/}));expect(select).toHaveBeenCalledWith({crop:'Rice'},'Which varieties match my farm?');
-  expect(screen.getByRole('link',{name:/Decision RDF/}).getAttribute('href')).toContain('/trace/7');
+  await user.click(screen.getByText('Technical details & reasoning'));
+  expect(screen.getByRole('link',{name:/Download decision RDF/}).getAttribute('href')).toContain('/trace/7');
  });
 });
