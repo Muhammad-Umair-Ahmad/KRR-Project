@@ -1,0 +1,13 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Iteration 2 | inference (owl:TransitiveProperty + inCountry ⊑ locatedIn)
+# Zones are only stored as "locatedIn <province>". "locatedIn Pakistan" is inferred.
+SELECT ?zoneName ?provinceName ?countryName
+WHERE {
+ ?zone a kz:AgroEcologicalZone ; rdfs:label ?zoneName ; kz:locatedIn ?country .
+ ?country a kz:Country ; rdfs:label ?countryName .
+ OPTIONAL { ?zone kz:locatedIn ?province . ?province a kz:Province ; rdfs:label ?provinceName }
+} ORDER BY ?provinceName ?zoneName

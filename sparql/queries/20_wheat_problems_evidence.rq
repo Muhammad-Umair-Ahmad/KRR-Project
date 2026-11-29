@@ -1,0 +1,15 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Iteration 2 | multi-hop + OPTIONAL: problems affecting wheat, pathogen, and the evidence record/page
+SELECT ?problemName ?problemType ?pathogenName ?sourceName ?locator ?status
+WHERE {
+ ?crop rdfs:label "Wheat" .
+ ?problem kz:affectsCrop ?crop ; rdfs:label ?problemName ; a ?problemType .
+ FILTER(?problemType IN (kz:Disease, kz:Pest))
+ OPTIONAL { ?problem kz:causedBy/rdfs:label ?pathogenName }
+ ?ev a kz:ProtectionEvidence ; kz:evidenceSubject ?problem ; kz:evidenceProperty kz:affectsCrop ;
+     kz:evidenceObject ?crop ; kz:recordOf/rdfs:label ?sourceName ; kz:sourceLocator ?locator ; kz:evidenceStatus ?status .
+} ORDER BY ?problemName

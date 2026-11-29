@@ -1,0 +1,100 @@
+crop,most_similar_1,cos_1,most_similar_2,cos_2,most_similar_3,cos_3
+Acid lime,Grape fruit,0.892,Loquat,0.891,Lemon,0.87
+Alfalfa,Mazenta,0.852,Rye grass,0.841,Fodder maize,0.835
+Almond,Apple,0.884,Plum,0.878,Cherry,0.86
+Apple,Almond,0.884,Plum,0.685,Pear,0.67
+Apricot,Lemon,0.977,Loquat,0.964,Litchi,0.957
+Avocado,Pecan,0.866,Loquat,0.815,Grape fruit,0.802
+Banana,Phalsa,0.709,Sweet orange,0.7,Strawberry,0.687
+Barley,Wheat,0.722,Oats,0.413,Millet,0.238
+Bean,Sorghum-sudan hybrid,0.619,Berseem,0.57,Guar,0.535
+Ber,Walnut,0.523,Phalsa,0.465,Pomegranate,0.385
+Berseem,Sorghum-sudan hybrid,0.971,Guar,0.831,Cowpea,0.827
+Bitter gourd,Turnip,0.887,Cucumber,0.88,Carrot,0.857
+Bottle gourd,Muskmelon,0.979,Coriander,0.965,Long melon,0.92
+Broccoli,Coriander,0.885,Turmeric,0.872,Bottle gourd,0.871
+Cabbage,Watermelon,0.975,Carrot,0.964,Cucumber,0.956
+Calendula,Rose,0.712,Olive,0.459,Citrus,0.458
+Camelina,Stevia,0.958,Tulsi (holy basil),0.939,Quinoa,0.857
+Carrot,Cucumber,0.985,Cabbage,0.964,Turnip,0.947
+Castor bean,Safflower,0.872,Sesame,0.652,Mung bean,0.631
+Cauliflower,Okra,0.764,Turmeric,0.703,Broccoli,0.695
+Cherry,Grape fruit,0.903,Litchi,0.894,Loquat,0.885
+Chickpea,Dry peas,0.697,Mash,0.677,Mung bean,0.663
+Chiles,Bitter gourd,0.798,Onion,0.767,Watermelon,0.74
+Citrus,Peach,0.461,Calendula,0.458,Olive,0.43
+Common bean,French bean,0.706,Moth bean,0.685,Dry peas,0.463
+Coriander,Muskmelon,0.983,Bottle gourd,0.965,Long melon,0.924
+Cotton,Rice,0.261,Chiles,0.175,Banana,0.16
+Cowpea,Sorghum-sudan hybrid,0.881,Berseem,0.827,Mazenta,0.746
+Cucumber,Carrot,0.985,Turnip,0.959,Cabbage,0.956
+Date palm,Pomegranate,0.607,Acid lime,0.392,Mango,0.331
+Dry peas,French bean,0.889,Chickpea,0.697,Mash,0.696
+Eggplant,Radish,0.952,Spinach,0.932,Turnip,0.86
+Fig,Lemon,0.902,Apricot,0.898,Walnut,0.879
+Fodder maize,Mazenta,0.946,Rye grass,0.925,Napier grass,0.904
+French bean,Dry peas,0.889,Moth bean,0.769,Common bean,0.706
+Garlic,Mustard,0.483,Cauliflower,0.465,Lentil,0.428
+Grape,Plum,0.545,Grape fruit,0.544,Pecan,0.538
+Grape fruit,Litchi,0.971,Loquat,0.97,Lemon,0.96
+Groundnut,Mash,0.624,Soybean,0.538,Taramira,0.449
+Guar,Berseem,0.831,Sorghum-sudan hybrid,0.811,Fodder maize,0.748
+Guava,Phalsa,0.67,Walnut,0.664,Lemon,0.61
+Jantar,Rye grass,0.924,Napier grass,0.906,Fodder maize,0.886
+Jute,Sisal,0.98,Tulsi (holy basil),0.321,Stevia,0.313
+Lemon,Apricot,0.977,Loquat,0.976,Grape fruit,0.96
+Lentil,Mustard,0.724,Mash,0.717,Dry peas,0.693
+Linseed,Taramira,0.874,Sesame,0.839,Soybean,0.606
+Litchi,Loquat,0.971,Grape fruit,0.971,Apricot,0.957
+Long melon,Coriander,0.924,Muskmelon,0.921,Bottle gourd,0.92
+Loquat,Lemon,0.976,Litchi,0.971,Grape fruit,0.97
+Maize,Sorghum,0.34,Millet,0.265,Barley,0.174
+Mango,Date palm,0.331,Pomegranate,0.29,Banana,0.276
+Mash,Lentil,0.717,Dry peas,0.696,Chickpea,0.677
+Mazenta,Fodder maize,0.946,Rye grass,0.945,Napier grass,0.908
+Millet,Sorghum,0.697,Alfalfa,0.577,Jantar,0.492
+Moth bean,French bean,0.769,Common bean,0.685,Dry peas,0.639
+Mung bean,Chickpea,0.663,Castor bean,0.631,Safflower,0.465
+Muskmelon,Coriander,0.983,Bottle gourd,0.979,Long melon,0.921
+Mustard,Lentil,0.724,Sesame,0.613,Mash,0.528
+Napier grass,Rye grass,0.922,Mazenta,0.908,Jantar,0.906
+Oats,Fodder maize,0.621,Berseem,0.62,Mazenta,0.613
+Okra,Onion,0.866,Radish,0.847,Cabbage,0.836
+Olive,Calendula,0.459,Citrus,0.43,Groundnut,0.337
+Onion,Okra,0.866,Cabbage,0.791,Chiles,0.767
+Peach,Pear,0.796,Almond,0.567,Pecan,0.556
+Pear,Peach,0.796,Almond,0.713,Cherry,0.704
+Peas,Tomato,0.628,Cauliflower,0.618,Okra,0.597
+Pecan,Litchi,0.901,Loquat,0.894,Plum,0.872
+Phalsa,Lemon,0.877,Apricot,0.865,Walnut,0.86
+Plum,Grape fruit,0.944,Litchi,0.928,Loquat,0.926
+Pomegranate,Acid lime,0.827,Walnut,0.785,Lemon,0.775
+Potato,Tomato,0.626,Radish,0.481,Peas,0.462
+Quinoa,Camelina,0.857,Stevia,0.855,Tulsi (holy basil),0.834
+Radish,Eggplant,0.952,Turnip,0.924,Cucumber,0.868
+Rapeseed and mustard,Soybean,0.608,Linseed,0.43,Sunflower,0.403
+Rice,Bean,0.369,Cotton,0.261,Sugarcane,0.254
+Rose,Calendula,0.712,Tulsi (holy basil),0.284,Stevia,0.276
+Rye grass,Mazenta,0.945,Fodder maize,0.925,Jantar,0.924
+Safflower,Castor bean,0.872,Taramira,0.637,Linseed,0.602
+Sesame,Linseed,0.839,Taramira,0.735,Castor bean,0.652
+Sisal,Jute,0.98,Tulsi (holy basil),0.379,Stevia,0.378
+Sorghum,Alfalfa,0.721,Millet,0.697,Guar,0.546
+Sorghum-sudan hybrid,Berseem,0.971,Cowpea,0.881,Guar,0.811
+Soybean,Taramira,0.701,Rapeseed and mustard,0.608,Linseed,0.606
+Spinach,Eggplant,0.932,Radish,0.866,Okra,0.785
+Stevia,Tulsi (holy basil),0.969,Camelina,0.958,Quinoa,0.855
+Strawberry,Apricot,0.89,Lemon,0.881,Fig,0.878
+Sugarcane,Safflower,0.496,Cowpea,0.406,Sorghum-sudan hybrid,0.302
+Sunflower,Soybean,0.558,Guar,0.473,Rapeseed and mustard,0.403
+Sweet corn,Vetch,0.238,Barley,0.228,Millet,0.207
+Sweet orange,Litchi,0.926,Grape fruit,0.902,Loquat,0.901
+Taramira,Linseed,0.874,Sesame,0.735,Soybean,0.701
+Tomato,Radish,0.747,Turnip,0.722,Eggplant,0.708
+Tulsi (holy basil),Stevia,0.969,Camelina,0.939,Quinoa,0.834
+Turmeric,Broccoli,0.872,Bottle gourd,0.863,Coriander,0.857
+Turnip,Cucumber,0.959,Carrot,0.947,Radish,0.924
+Vetch,Jantar,0.791,Fodder maize,0.786,Rye grass,0.768
+Walnut,Fig,0.879,Phalsa,0.86,Lemon,0.829
+Watermelon,Cabbage,0.975,Carrot,0.941,Cucumber,0.94
+Wheat,Barley,0.722,Oats,0.244,Maize,0.159

@@ -1,0 +1,12 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Iteration 2 | aggregation + OPTIONAL (checks the region clean-up)
+SELECT ?provinceName (COUNT(DISTINCT ?record) AS ?records) (COUNT(DISTINCT ?private) AS ?privateSector)
+WHERE {
+ ?province a kz:Province ; rdfs:label ?provinceName .
+ OPTIONAL { ?record kz:listedForRegion ?province .
+            OPTIONAL { ?record kz:listingSector "private" . BIND(?record AS ?private) } }
+} GROUP BY ?provinceName ORDER BY DESC(?records)

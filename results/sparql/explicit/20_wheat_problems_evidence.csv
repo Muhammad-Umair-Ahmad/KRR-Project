@@ -1,0 +1,6 @@
+problemName,problemType,pathogenName,sourceName,locator,status
+aphid,https://w3id.org/kisan-zindabad/ontology/Pest,,Pakistan Ministry of National Food Security and Research Year Book 2023-24,68,source-text-curated
+leaf rust,https://w3id.org/kisan-zindabad/ontology/Disease,Puccinia triticina,Pakistan Ministry of National Food Security and Research Year Book 2023-24,78,source-text-curated
+stem rust,https://w3id.org/kisan-zindabad/ontology/Disease,Puccinia graminis,Pakistan Ministry of National Food Security and Research Year Book 2023-24,78,source-text-curated
+stripe rust,https://w3id.org/kisan-zindabad/ontology/Disease,Puccinia striiformis f. sp. tritici,FAO Bread Wheat chapter: The wheat rusts,Table 13.1,external-reference-curated
+yellow rust,https://w3id.org/kisan-zindabad/ontology/Disease,,Pakistan Ministry of National Food Security and Research Year Book 2023-24,90,source-text-curated
