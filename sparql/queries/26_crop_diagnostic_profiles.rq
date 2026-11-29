@@ -1,0 +1,8 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?cropLabel ?problemLabel ?symptomLabel ?part ?source ?locator WHERE {
+ ?claim a kz:AdvisoryClaim ; kz:claimType "symptom" ; kz:claimCrop ?crop ;
+        kz:claimDisease ?problem ; kz:claimSymptom ?symptom ; kz:recordOf ?source ; kz:sourceLocator ?locator .
+ ?crop rdfs:label ?cropLabel . ?problem rdfs:label ?problemLabel . ?symptom rdfs:label ?symptomLabel .
+ OPTIONAL { ?claim kz:plantPart ?part }
+} ORDER BY ?cropLabel ?problemLabel ?symptomLabel

@@ -1,11 +1,13 @@
 // Persistent farm sessions, scoped rule decisions and explicit why/why-not evidence.
 let farmSession = null, farmBusy = false, farmOptions = null;
-const farmFields = { province:'f-province', zone:'f-zone', district:'f-district', date:'f-date', crop:'f-crop', variety:'f-variety', irrigation:'f-irrigation', stage:'f-stage', plant_part:'f-part', problem:'f-problem', resistance_target:'f-resistance', units:'f-units' };
+const farmFields = {field_name:'f-field',language:'f-language',onset:'f-onset',spread:'f-spread', province:'f-province', zone:'f-zone', district:'f-district', date:'f-date', crop:'f-crop', variety:'f-variety', irrigation:'f-irrigation', stage:'f-stage', plant_part:'f-part', problem:'f-problem', resistance_target:'f-resistance', units:'f-units' };
 const savedFarmId = () => { try { return localStorage.getItem('kisan-farm-session'); } catch { return null; } };
 function retainFarmId(id) { try { if(id) localStorage.setItem('kisan-farm-session',id); else localStorage.removeItem('kisan-farm-session'); } catch {} }
 function farmContext() {
   const ctx = Object.fromEntries(Object.entries(farmFields).map(([key,id]) => [key,$(`#${id}`).value.trim()]));
   ctx.symptoms = $('#f-symptoms').value.split(',').map(s=>s.trim()).filter(Boolean);
+  ctx.absent_symptoms=$('#f-absent').value.split(',').map(s=>s.trim()).filter(Boolean);
+  ctx.uncertain_symptoms=$('#f-unknown').value.split(',').map(s=>s.trim()).filter(Boolean);
   ctx.soil_test = $('#f-soil').checked;
   return ctx;
 }
@@ -14,6 +16,8 @@ function fillFarm(ctx) {
   fillZones(ctx.zone || '');
   for(const [key,id] of Object.entries(farmFields)) if(!['province','zone'].includes(key)) $(`#${id}`).value=ctx[key] ?? '';
   $('#f-symptoms').value=(ctx.symptoms || []).join(', ');
+  $('#f-absent').value=(ctx.absent_symptoms||[]).join(', ');
+  $('#f-unknown').value=(ctx.uncertain_symptoms||[]).join(', ');
   $('#f-soil').checked=!!ctx.soil_test;
 }
 function fillZones(selected='') {
@@ -25,7 +29,7 @@ function fillZones(selected='') {
 }
 $('#f-province').addEventListener('change',()=>{fillZones();$('#f-district').value='';});
 $('#f-crop').addEventListener('change',()=>{
-  for(const id of ['f-variety','f-stage','f-part','f-symptoms','f-problem','f-resistance']) $(`#${id}`).value='';
+  for(const id of ['f-variety','f-stage','f-part','f-symptoms','f-absent','f-unknown','f-onset','f-problem','f-resistance']) $(`#${id}`).value='';
 });
 async function saveFarm() {
   const context=farmContext();
@@ -59,12 +63,14 @@ function decisionHTML(r) {
   return `<div class="decision-heading"><h2>${esc(({crops:'Crop candidates',varieties:'Variety candidates',diagnose:'Symptom investigation',management:'Management information',treatment:'Treatment evidence check'})[r.intent]||'Source-backed information')}</h2><span class="coverage">${esc(r.status.replaceAll('_',' '))}</span></div>
     <p class="count">${r.candidates.length} result(s) · ${r.evidence.length} evidence item(s). Farm observations are user-provided; these results do not establish universal suitability or a confirmed diagnosis.</p>
     ${follow?`<div class="follow-up"><h3>Help narrow the answer</h3><ul>${follow}</ul><p>Answer in the box above or update the farm context.</p></div>`:''}
+    ${r.localized_summary?`<p>${esc(r.localized_summary)}</p>`:''}
     <div class="decision-cards">${r.candidates.map(c=>candidateHTML(c,r.intent)).join('')}</div>
     ${groupHTML('Why alternatives were excluded',r.excluded)}${groupHTML('Unknown or unassessed',r.unknown)}${groupHTML('Conflicting evidence',r.conflicts)}
     ${gaps?`<div class="gaps"><h3>Evidence limits</h3><ul>${gaps}</ul></div>`:''}${explanation}
     <details class="decision-group"><summary>Sources and recorded facts (${r.evidence.length})</summary>${r.evidence.map(e=>evidenceHTML(e).replace('id="ev-','id="farm-ev-')+`<p class="source-detail">${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Open original source</a> · `:''}${esc(e.edition||'')}${e.checked_on?` · checked ${esc(e.checked_on)}`:''}</p>`).join('')}</details>
     <details class="decision-group"><summary>Technical reasoning trace</summary>
       <ol class="reasoning-path"><li>User-supplied farm context</li><li>Scoped graph evidence</li><li>Explicit application criteria</li><li>Candidate / excluded / unknown / conflicting</li></ol>
+      ${(r.sparql_queries||[]).map(q=>`<details><summary>SPARQL symptom query</summary><pre>${esc(q)}</pre></details>`).join('')}
       ${r.rules.map(rule=>`<p><b>${esc(rule.id)}</b> ${esc(rule.description)} <small>(${esc(rule.kind)})</small></p>`).join('')}
       <p><a href="/api/session/${encodeURIComponent(r.session_id)}/trace/${r.turn_id}">Download this decision as RDF/Turtle</a></p>
       <details><summary>Context snapshot</summary><pre>${esc(JSON.stringify(r.context,null,2))}</pre></details>

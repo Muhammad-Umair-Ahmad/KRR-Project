@@ -80,7 +80,7 @@ npm --prefix web/frontend run build
 .venv/bin/python -m pytest -q
 ```
 
-44 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
+48 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
 reversal, full-scene triangle budget, droplets, repeatable particles and the connected conversation.
 `@react-three/test-renderer` mounts the actual scene graph and advances frames headlessly. Its CJS Three
 instance is matched in `vitest.config.ts`; production uses Vite's normal ESM build. These tests do not
@@ -156,3 +156,8 @@ counts from saved validation, symbolic reasoning, regression, TransE and LLM exp
 Missing reports stay unrecorded; authored fixture agreement and automatic scores are explicitly
 distinguished from independent agronomic accuracy. Tests exercise real static scripts for report
 rendering, vertical tab navigation, mobile menu dismissal, focus restoration and tool selection.
+
+
+## Crop investigations
+
+`CropDoctorTools.tsx` provides optional photo upload/preview, current observation summary, fresh cases and saved-case selection. `useAdvisor` persists case/image state through existing sessions. `DecisionMessage` renders adaptive multilingual answer buttons, conditional next steps, possible causes and SPARQL details. `doctor.css` keeps these tools collapsible with large controls. Planning scope remains unchanged; FarmProfile also allows tomato/potato health cases. See [the end-to-end workflow](../../docs/crop_doctor.md).

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 from rdflib import Literal
-from kisan.common import DATA_CURATED, KZ, PROV, RDF, RDFS, RES, XSD, mint, slug
+from kisan.common import DATA_CURATED, KZ, PROV, RDF, RDFS, RES, XSD, SKOS, mint, slug
 
 
 def enrich(g):
@@ -45,11 +45,20 @@ def enrich(g):
             g.add((n, p, Literal(row.get(key, default))))
         g.add((n, KZ.checkedOn, Literal(content['checked_on']+'T00:00:00', datatype=XSD.dateTime)))
         g.add((n, KZ.excerpt, Literal('Paraphrase: ' + row['text'])))
+        g.add((n,KZ.diagnosticWeight,Literal(row.get('weight',1),datatype=XSD.decimal)))
         if row.get('value') is not None:g.add((n, KZ.measurementValue, Literal(str(row['value']), datatype=XSD.decimal)))
-        if row.get('disease'):g.add((n, KZ.claimDisease, entity(row['disease'], 'Disease')))
+        if row.get('disease'):g.add((n, KZ.claimDisease, entity(row['disease'], row.get('problem_class','Disease'))))
         if row.get('symptom'):g.add((n, KZ.claimSymptom, entity(row['symptom'], 'Symptom')))
         if row.get('variety'):g.add((n, KZ.claimVariety, entity(row['variety'], 'SeedVariety', crop)))
         for province in row.get('provinces', []):
             g.add((n, KZ.appliesInProvince, next(p for p in g.subjects(RDFS.label, Literal(province))
                                                if (p, RDF.type, KZ.Province) in g)))
+    from kisan.advisory.vocabulary import PHRASES, CROPS, ROMAN, URDU, ROMAN_ALIASES
+    for cls,vocabulary in [('Crop',CROPS),('Symptom',PHRASES)]:
+        for name,aliases in vocabulary.items():
+            nodes=[n for n in g.subjects(RDFS.label,Literal(name)) if cls!='Crop' or '/crop/' in str(n)]
+            for node in nodes:
+                for alias in aliases:g.add((node,SKOS.altLabel,Literal(alias,lang='ur' if any('\u0600'<=c<='\u06ff' for c in alias) else 'ur-Latn' if alias in ROMAN_ALIASES else 'en')))
+                if name in ROMAN:g.add((node,SKOS.altLabel,Literal(ROMAN[name],lang='ur-Latn')))
+                if name in URDU:g.add((node,SKOS.altLabel,Literal(URDU[name],lang='ur')))
     return {"sources": len(sources), "claims": len(content['claims'])}

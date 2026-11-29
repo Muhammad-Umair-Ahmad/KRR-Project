@@ -37,6 +37,10 @@ def main(argv=None) -> None:
     ap.add_argument('--generate-explanation',action='store_true')
     a = ap.parse_args(argv)
     c = a.command
+    if c == 'eval-diagnostics':
+        from kisan.eval.diagnostics import run
+        run()
+        return
     if c == 'eval-journey':
         from kisan.eval.journey import run
         run(a.questions)

@@ -28,7 +28,7 @@ for such questions.
 
 ## Scoped advisory additions
 
-`advisory_claims.json` contains 40 manually selected, paraphrased claims from seven primary sources.
+`advisory_claims.json` contains 80 selected, paraphrased claims from sixteen primary sources.
 Each retains crop, optional variety/problem, jurisdiction/scope, irrigation/stage conditions, edition,
 checked date and section/table locator. `data/sources/` holds three text-only source snapshots; their
 SHA-256 digests can be checked with `scripts/check_advisory_sources.py`. Four sources have links and
@@ -39,3 +39,5 @@ CCRI and Punjab sources are historical source reports. FAO, PhilRice and UC Davi
 principles retain their general/global scope; foreign pesticide approvals and varieties were excluded.
 No numerical fertilizer/irrigation dose or new chemical authorization was ingested. Source checking is
 not independent agronomic validation or proof that a variety is currently registered/available.
+
+The v1.3 crop-health extension adds tomato/potato symptom and nonchemical records, including a separate physiological-disorder class and pest associations. New sources retain URLs and section locators; they do not have local snapshots. Diagnostic weights are authored heuristics, not source-reported probabilities. The original snapshot audit remains limited to its original three sources.

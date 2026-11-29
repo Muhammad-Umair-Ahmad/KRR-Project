@@ -1,8 +1,7 @@
 """Forward-chaining symbolic reasoner with rule provenance.
 
 Implements the OWL 2 RL / RDFS rules that the Kisan Zindabad ontology actually uses, so every inferred
-triple can be explained (which rule, which premises). GraphDB's owl2-rl ruleset gives the same
-conclusions for these constructs; this local engine lets the application show the reasoning path.
+triple can be explained (which rule, which premises). This is a project-specific subset, not a complete OWL 2 RL implementation; this local engine lets the application show the reasoning path.
 
 Rules (W3C OWL 2 RL names):
   scm-sco/cax-sco  rdfs9   subclass                 x a C, C ⊑ D        ⟹ x a D
@@ -169,6 +168,7 @@ class Reasoner:
                 self.inferred[t] = rule
                 self.by_p[t[1]].add((t[0], t[2]))
         self.rounds = max_rounds
+        raise RuntimeError("Reasoning did not reach a fixed point within max_rounds; no complete materialization was written.")
 
     # ------------------------------------------------------------------ checks
     def check(self) -> dict:

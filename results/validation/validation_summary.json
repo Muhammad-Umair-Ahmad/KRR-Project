@@ -1,14 +1,17 @@
 {
+  "validation_scope": "SHACL on full explicit instances; HermiT on entity-level export excluding text records.",
+  "owl_profile_check_scope": "Partial structural check for non-simple functional properties; not a complete OWL 2 DL profile checker.",
+  "functional_check_scope": "Multiple distinct RDF values flagged for review; object-property multiplicity alone is not an OWL inconsistency under no unique-name assumption.",
   "functional_properties_are_simple": true,
   "non_simple_functional": [],
-  "with_data_triples": 37095,
+  "with_data_triples": 38222,
   "hermit_consistent": true,
   "hermit_unsatisfiable_classes": [],
-  "hermit_seconds": 1.3,
-  "individuals": 3349,
-  "classes": 49,
+  "hermit_seconds": 2.0,
+  "individuals": 3419,
+  "classes": 55,
   "shacl_conforms": true,
-  "shacl_seconds": 29.5,
+  "shacl_seconds": 33.6,
   "disjointness_violations": 0,
   "functional_violations": 0
 }

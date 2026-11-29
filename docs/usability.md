@@ -49,3 +49,5 @@ The research overview separates live knowledge counts from saved validation and 
 Its mobile menu supports Close, Escape and focus restoration; selecting a tool focuses its heading.
 Missing reports are labelled, prediction scores stay separate from verified advisory facts, and
 automatic model scores retain their human-review limitations. Tables scroll within their own region.
+
+Crop check tools are collapsible. Farmers can inspect present/absent/unknown observations, start or resume an investigation, and select reply language. Symptom questions expose Yes/No/Not sure or their Roman Urdu/Urdu equivalents; only current applicable actions stay enabled. Tomato/potato photos require explicit submission after selection and support a preview and removal. Original source evidence stays English where untranslated. Native Chrome verified a Roman Urdu diagnostic question and a negative follow-up; mobile and field ergonomics remain unverified.

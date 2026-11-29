@@ -1,18 +1,18 @@
 {
-  "explicit_triples": 198356,
-  "inferred_triples": 62038,
+  "explicit_triples": 199413,
+  "inferred_triples": 62104,
   "rounds": 3,
   "by_rule": {
-    "rdfs9-subclass": 30667,
-    "rdfs7-subproperty": 23012,
+    "rdfs9-subclass": 30733,
     "owl-inverse": 4216,
+    "rdfs7-subproperty": 23012,
     "rdfs3-range": 1369,
     "owl-sameas": 15,
     "owl-transitive": 16,
     "owl-property-chain": 2743
   },
   "top_inferred_predicates": {
-    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 32036,
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 32102,
     "https://w3id.org/kisan-zindabad/ontology/mentionsEntity": 23005,
     "https://w3id.org/kisan-zindabad/ontology/hasRecord": 1369,
     "https://w3id.org/kisan-zindabad/ontology/hasVariety": 1346,
@@ -42,5 +42,5 @@
   "disjointness_violation_count": 0,
   "functional_violations": [],
   "functional_violation_count": 0,
-  "seconds": 5.6
+  "seconds": 5.4
 }

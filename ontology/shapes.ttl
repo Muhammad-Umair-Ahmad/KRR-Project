@@ -124,3 +124,21 @@ kz:LabelDocumentShape a sh:NodeShape ; sh:targetObjectsOf kz:labelSource ;
  sh:property [ sh:path kz:sourcePurpose ; sh:hasValue "product-label" ; sh:maxCount 1 ] ;
  sh:property [ sh:path kz:sourceJurisdiction ; sh:hasValue "Pakistan" ; sh:maxCount 1 ] ;
  sh:property [ sh:path kz:checkedOn ; sh:minCount 1 ; sh:datatype xsd:dateTime ] .
+
+# v1.3 diagnostic snapshots keep observations and model predictions distinct.
+kz:DiagnosticCaseShape a sh:NodeShape ; sh:targetClass kz:DiagnosticCase ;
+ sh:property [ sh:path kz:caseIdentifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+kz:ObservationShape a sh:NodeShape ; sh:targetClass kz:Observation ;
+ sh:property [ sh:path kz:observationText ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:observationState ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ("present" "absent" "unknown") ] ;
+ sh:property [ sh:path kz:evidenceStatus ; sh:hasValue "user-provided" ] .
+kz:HypothesisShape a sh:NodeShape ; sh:targetClass kz:DiagnosticHypothesis ;
+ sh:property [ sh:path kz:hypothesisLabel ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:matchScore ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+ sh:property [ sh:path kz:evidenceStatus ; sh:hasValue "suspected" ] ;
+ sh:property [ sh:path kz:supportedBy ; sh:minCount 1 ; sh:class kz:SourceRecord ] .
+kz:ImagePredictionShape a sh:NodeShape ; sh:targetClass kz:ImagePrediction ;
+ sh:property [ sh:path kz:modelRevision ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:modelScore ; sh:minCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive 0 ; sh:maxInclusive 1 ] ;
+ sh:property [ sh:path kz:imageDigest ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:evidenceStatus ; sh:hasValue "predicted-unverified" ] .

@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { api, ApiError, sessionId } from '../lib/api';
 import { emptyContext } from '../lib/types';
-import type { FarmContext, Options, Turn, Decision } from '../lib/types';
+import type { FarmContext, Options, Turn, Decision, ImageAssessment } from '../lib/types';
 export function useAdvisor() {
   const [context,setContext]=useState<FarmContext>(emptyContext);const [options,setOptions]=useState<Options|null>(null);
   const [turns,setTurns]=useState<Turn[]>([]);const [busy,setBusy]=useState(false);const [ready,setReady]=useState(false);
   const [error,setError]=useState('');const [notice,setNotice]=useState('');const [pending,setPending]=useState('');
+  const [cases,setCases]=useState<FarmContext[]>([]);
+  const [image,setImage]=useState<ImageAssessment|null>(null);
   const sid=useRef<string|null>(null);const working=useRef(false);
   useEffect(()=>{let active=true;
     async function initialize(){
@@ -14,7 +16,7 @@ export function useAdvisor() {
         setContext({...emptyContext,date:opts.today});
         const stored=sessionId.get();
         if(stored){
-          try {const saved=await api<{context:FarmContext;turns:Turn[]}>(`/api/session/${encodeURIComponent(stored)}/history`);if(!active)return;sid.current=stored;setContext(saved.context);setTurns(saved.turns);setNotice('Your saved farm conversation is ready.');}
+          try {const saved=await api<{context:FarmContext;turns:Turn[];image?:ImageAssessment;cases?:FarmContext[]}>(`/api/session/${encodeURIComponent(stored)}/history`);if(!active)return;sid.current=stored;setContext({...emptyContext,...saved.context});setTurns(saved.turns);setImage(saved.image||null);setCases(saved.cases||[saved.context]);setNotice('Your saved farm conversation is ready.');}
           catch(err){if(err instanceof ApiError&&err.status===404){sessionId.set(null);}else throw err;}
         }
         if(active)setReady(true);
@@ -25,14 +27,14 @@ export function useAdvisor() {
   const update=useCallback((patch: Partial<FarmContext>)=>{
     setContext(previous=>{
       const value={...previous,...patch};
-      if(patch.crop!==undefined&&patch.crop!==previous.crop)Object.assign(value,{variety:'',stage:'',plant_part:'',symptoms:[],problem:'',resistance_target:''},patch);
+      if((patch.crop!==undefined&&patch.crop!==previous.crop)||(patch.field_name!==undefined&&patch.field_name!==previous.field_name))Object.assign(value,{variety:'',stage:'',plant_part:'',symptoms:[],absent_symptoms:[],uncertain_symptoms:[],onset:'',crop_age:'',spread:'unknown',severity:'unknown',problem:'',resistance_target:''},patch);
       if(patch.province!==undefined&&patch.province!==previous.province)Object.assign(value,{zone:'',district:''},patch);
       return value;
-    });setNotice('');
+    });if(patch.crop!==undefined||patch.field_name!==undefined)setImage(null);setNotice('');
   },[]);
   async function persist(value: FarmContext) {
     const result=await api<{session_id:string;context:FarmContext}>(sid.current?'/api/context':'/api/session',sid.current?{session_id:sid.current,context:value}:{context:value});
-    sid.current=result.session_id;sessionId.set(result.session_id);setContext(result.context);return result.session_id;
+    sid.current=result.session_id;sessionId.set(result.session_id);setContext(result.context);setCases(previous=>[result.context,...previous.filter(c=>c.case_id!==result.context.case_id&&(c.crop||c.field_name||c.symptoms.length))]);return result.session_id;
   }
   async function save(){
     if(working.current||!ready)return false;working.current=true;setBusy(true);setError('');
@@ -45,19 +47,45 @@ export function useAdvisor() {
     working.current=true;setBusy(true);setPending(question);setError('');setNotice('');
     try {
       let value={...context,...patch};
-      if(patch.crop!==undefined&&patch.crop!==context.crop)value={...value,variety:'',stage:'',plant_part:'',symptoms:[],problem:'',resistance_target:'',...patch};
+      if(patch.crop!==undefined&&patch.crop!==context.crop)value={...value,variety:'',stage:'',plant_part:'',symptoms:[],absent_symptoms:[],uncertain_symptoms:[],onset:'',crop_age:'',spread:'unknown',severity:'unknown',problem:'',resistance_target:'',...patch};
       const id=await persist(value);
       const result=await api<Decision>('/api/ask',{question:question.trim(),session_id:id,mode:'grounded',generate_explanation:generate});
-      setContext(result.context);setTurns(previous=>[...previous,{turn_id:result.turn_id,question:question.trim(),result,created_at:new Date().toISOString()}]);
+      setContext(result.context);setCases(previous=>[result.context,...previous.filter(c=>c.case_id!==result.context.case_id&&(c.crop||c.field_name||c.symptoms.length))]);setTurns(previous=>[...previous,{turn_id:result.turn_id,question:question.trim(),result,created_at:new Date().toISOString()}]);
       return true;
     }catch(err){setError(err instanceof Error?err.message:'Your question could not be answered. Try again.');return false;}
     finally{working.current=false;setBusy(false);setPending('');}
   }
   async function reset(){
     if(working.current||!ready)return;working.current=true;setBusy(true);setError('');
-    try{if(sid.current)await api(`/api/session/${encodeURIComponent(sid.current)}`,undefined,'DELETE');sid.current=null;sessionId.set(null);setTurns([]);setContext({...emptyContext,date:options?.today||''});setNotice('A fresh start. Your previous local session has been removed.');}
+    try{if(sid.current)await api(`/api/session/${encodeURIComponent(sid.current)}`,undefined,'DELETE');sid.current=null;sessionId.set(null);setTurns([]);setImage(null);setCases([]);setContext({...emptyContext,date:options?.today||''});setNotice('A fresh start. Your previous local session has been removed.');}
     catch(err){setError(err instanceof Error?err.message:'Could not reset the conversation.');}
     finally{working.current=false;setBusy(false);}
   }
-  return {context,options,turns,busy,ready,error,notice,pending,update,save,send,reset};
+  async function changeCase(caseId?:string){
+    if(working.current||!ready)return;working.current=true;setBusy(true);setError('');
+    try{
+      const id=await persist(context);
+      const result=await api<{context:FarmContext;image?:ImageAssessment}>(`/api/session/${encodeURIComponent(id)}/cases`,{case_id:caseId||null});
+      setContext(result.context);setImage(result.image||null);
+      const list=await api<{cases:FarmContext[]}>(`/api/session/${encodeURIComponent(id)}/cases`);setCases(list.cases);
+      setNotice(caseId?'Investigation restored. Earlier messages remain in history.':'New investigation started. Earlier cases are preserved.');
+    }catch(err){setError(err instanceof Error?err.message:'Could not switch investigation.');}
+    finally{working.current=false;setBusy(false);}
+  }
+  async function uploadImage(file:File){
+    if(working.current||!ready)return;working.current=true;setBusy(true);setError('');
+    try{
+      const id=await persist(context);const data=new FormData();data.append('file',file);
+      const response=await fetch(`/api/session/${encodeURIComponent(id)}/image`,{method:'POST',body:data});
+      const result=await response.json();if(!response.ok)throw new Error(result.detail||'Photo could not be checked.');setImage(result);
+    }catch(err){setError(err instanceof Error?err.message:'Photo could not be checked.');}
+    finally{working.current=false;setBusy(false);}
+  }
+  async function removeImage(){
+    if(working.current)return;working.current=true;setBusy(true);setError('');
+    try{if(sid.current)await api(`/api/session/${encodeURIComponent(sid.current)}/image`,undefined,'DELETE');setImage(null);}
+    catch(err){setError(err instanceof Error?err.message:'Photo could not be removed.');}
+    finally{working.current=false;setBusy(false);}
+  }
+  return {cases,changeCase,image,uploadImage,removeImage,context,options,turns,busy,ready,error,notice,pending,update,save,send,reset};
 }

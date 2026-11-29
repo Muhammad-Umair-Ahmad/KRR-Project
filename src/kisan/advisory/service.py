@@ -15,7 +15,7 @@ class AdvisoryService:
 
     def create(self, context=None):
         sid,ctx=self.store.create(context)
-        return {'session_id':sid,'context':ctx.to_dict(),'scope':{'crops':['Wheat','Rice','Cotton'],'provinces':['Punjab','Sindh']}}
+        return {'session_id':sid,'context':ctx.to_dict(),'scope':{'crops':['Wheat','Rice','Cotton'],'provinces':['Punjab','Sindh'],'health_crops':['Wheat','Rice','Cotton','Tomato','Potato']}}
 
     def update(self,sid,patch):
         return {'session_id':sid,'context':self.store.update(sid,patch).to_dict()}
@@ -24,8 +24,28 @@ class AdvisoryService:
         ctx,pending=self.store.get(sid)
         if patch:ctx=self.store.update(sid,patch)
         history=self.store.history(sid,1)
+        # Resolve a short response only against the most recent outstanding question.
+        if history and pending=='diagnose':
+            previous=history[-1]['result'];action=previous.get('follow_up_action')
+            reply=question.strip().casefold().rstrip('.!')
+            state=next((state for state,words in {'present':{'yes','haan','han','ji','ji haan','haan hai','haan hain','ہاں'},'absent':{'no','nahi','nahin','nahi hai','nahi hain','نہیں'},'unknown':{'not sure','pata nahi','maloom nahi','معلوم نہیں'}}.items() if reply in words),None)
+            if action and state and previous.get('context',{}).get('case_id')==ctx.case_id:
+                target=action['target'];data=ctx.to_dict()
+                for key in ['symptoms','absent_symptoms','uncertain_symptoms']:data[key]=[s for s in data[key] if s!=target]
+                data[{'present':'symptoms','absent':'absent_symptoms','unknown':'uncertain_symptoms'}[state]].append(target)
+                ctx=ctx.update(data)
         intent=self.engine.intent(question)
-        if intent=='explain' and history:
+        if history and pending=='diagnose' and intent=='help' and len(question.split())<=8:
+            previous=history[-1]['result'];field=previous.get('follow_up_field')
+            if previous.get('context',{}).get('case_id')==ctx.case_id:
+                unsure=question.strip().casefold() in {'not sure','pata nahi','maloom nahi','معلوم نہیں'}
+                if field=='crop_age' and (unsure or re.fullmatch(r'\d+ (?:days?|weeks?|months?)(?: old)?',question.strip(),re.I)):
+                    ctx=ctx.update({'crop_age':'unknown' if unsure else question.strip()})
+                elif field=='plant_part' and unsure:ctx=ctx.update({'plant_part':'unknown'})
+                elif field=='onset' and (unsure or re.search(r'\d|yesterday|today|kal|aaj',question,re.I)):
+                    ctx=ctx.update({'onset':'unknown' if unsure else question.strip()})
+
+        if intent=='explain' and history and history[-1]['result'].get('context',{}).get('case_id')==ctx.case_id:
             result=history[-1]['result'].copy()
             result['question']=question
             result['answer']='The previous decision used the following source-backed criteria.\n'+self.engine.render(result)
@@ -33,8 +53,8 @@ class AdvisoryService:
             # A short reply to a follow-up (e.g. "Punjab" or "flowering") resumes
             # the pending workflow. Arbitrary long questions do not inherit an intent.
             resumed=pending if len(question.split())<=6 else ''
-            result=self.engine.evaluate(question,ctx,resumed)
-        self.store.update(sid,result['context'],result['intent'] if result['follow_up'] else '')
+            result=self.engine.evaluate(question,ctx,resumed,self.store.image(sid))
+        self.store.update(sid,result['context'],result['intent'] if result['follow_up'] else '',trusted_case=True)
         if generate and result['evidence']:
             result['explanation']=self.explain(result)
         result['session_id']=sid

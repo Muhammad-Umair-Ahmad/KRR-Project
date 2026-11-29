@@ -29,15 +29,15 @@
   },
   "crop_categories": {
     "FodderCrop": 15,
-    "MedicinalCrop": 4,
-    "SugarCrop": 1,
-    "FruitCrop": 28,
+    "CerealCrop": 8,
     "VegetableCrop": 23,
     "OilseedCrop": 10,
-    "PulseCrop": 8,
-    "CerealCrop": 8,
     "FibreCrop": 3,
-    "FlowerCrop": 2
+    "PulseCrop": 8,
+    "MedicinalCrop": 4,
+    "FruitCrop": 28,
+    "FlowerCrop": 2,
+    "SugarCrop": 1
   },
   "uncategorised_crops": [
     "Bean"
@@ -68,10 +68,10 @@
     }
   },
   "advisory": {
-    "sources": 7,
-    "claims": 40
+    "sources": 16,
+    "claims": 80
   },
-  "output_triples": 311877,
-  "structured_triples": 197600,
+  "output_triples": 312852,
+  "structured_triples": 198575,
   "text_index_rows": 25839
 }

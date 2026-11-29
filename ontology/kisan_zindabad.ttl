@@ -18,7 +18,7 @@ kz: a owl:Ontology ;
     dct:title "Kisan Zindabad agriculture advisory ontology" ;
     rdfs:comment "Local project namespace; w3id prefix is a design IRI, not a registered resolver. Source statements and text mentions do not establish treatment efficacy or present-day authorization." ;
     owl:priorVersion kz:1.0.0 ;
-    owl:versionInfo "1.2.0" .
+    owl:versionInfo "1.3.0" .
 
 kz:CerealCrop a owl:Class ;
     rdfs:label "Cereal crop"@en ;
@@ -31,9 +31,6 @@ kz:CropCandidate a owl:Class ;
 kz:CulturalControl a owl:Class ;
     rdfs:label "Cultural control"@en ;
     rdfs:subClassOf kz:ControlMeasure .
-
-kz:DifferentialAssessment a owl:Class ;
-    rdfs:subClassOf kz:Recommendation .
 
 kz:FibreCrop a owl:Class ;
     rdfs:label "Fibre crop"@en ;
@@ -142,6 +139,13 @@ kz:authorizationProblem a owl:ObjectProperty ;
 kz:authorizationStage a owl:DatatypeProperty ;
     rdfs:range xsd:string .
 
+kz:caseCrop a owl:ObjectProperty ;
+    rdfs:domain kz:DiagnosticCase ;
+    rdfs:range kz:Crop .
+
+kz:caseIdentifier a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
 kz:causedBy a owl:ObjectProperty ;
     rdfs:label "caused by"@en ;
     rdfs:domain kz:Disease ;
@@ -239,6 +243,10 @@ kz:cropHeadingRaw a owl:DatatypeProperty ;
 kz:decisionStatus a owl:DatatypeProperty ;
     rdfs:range xsd:string .
 
+kz:diagnosticWeight a owl:DatatypeProperty ;
+    rdfs:comment "Authored heuristic importance, not calibrated clinical evidence."@en ;
+    rdfs:range xsd:decimal .
+
 kz:doseUnit a owl:DatatypeProperty ;
     rdfs:range xsd:string .
 
@@ -292,6 +300,9 @@ kz:extractionMethod a owl:DatatypeProperty ;
     rdfs:label "extraction method"@en ;
     rdfs:range xsd:string .
 
+kz:followUpText a owl:DatatypeProperty ;
+    rdfs:range rdf:langString .
+
 kz:forContext a owl:ObjectProperty ;
     rdfs:domain kz:Recommendation ;
     rdfs:range kz:FarmContext .
@@ -317,9 +328,33 @@ kz:hasActiveIngredient a owl:ObjectProperty ;
     rdfs:domain kz:ChemicalControl ;
     rdfs:range kz:ActiveIngredient .
 
+kz:hasCase a owl:ObjectProperty ;
+    rdfs:domain kz:DifferentialAssessment ;
+    rdfs:range kz:DiagnosticCase .
+
 kz:hasCriterion a owl:ObjectProperty ;
     rdfs:domain kz:Recommendation ;
     rdfs:range kz:CriterionEvaluation .
+
+kz:hasFollowUp a owl:ObjectProperty ;
+    rdfs:range kz:FollowUpQuestion .
+
+kz:hasHypothesis a owl:ObjectProperty ;
+    rdfs:domain kz:DifferentialAssessment ;
+    rdfs:range kz:DiagnosticHypothesis .
+
+kz:hasImagePrediction a owl:ObjectProperty ;
+    rdfs:range kz:ImagePrediction .
+
+kz:hasObservation a owl:ObjectProperty ;
+    rdfs:domain kz:DiagnosticCase ;
+    rdfs:range kz:Observation .
+
+kz:hypothesisLabel a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:imageDigest a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
 
 kz:inCountry a owl:ObjectProperty ;
     rdfs:label "in country"@en ;
@@ -349,6 +384,9 @@ kz:listingSector a owl:DatatypeProperty ;
 kz:mappingBasis a owl:DatatypeProperty ;
     rdfs:label "mapping basis"@en ;
     rdfs:range xsd:string .
+
+kz:matchScore a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
 
 kz:measurementBase a owl:DatatypeProperty ;
     rdfs:range xsd:string .
@@ -391,6 +429,12 @@ kz:metric a owl:DatatypeProperty ;
     rdfs:label "metric"@en ;
     rdfs:range xsd:string .
 
+kz:modelRevision a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:modelScore a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
 kz:numericValue a owl:DatatypeProperty ;
     rdfs:label "numeric value"@en ;
     rdfs:range xsd:decimal .
@@ -400,6 +444,16 @@ kz:observationLocation a owl:ObjectProperty ;
     rdfs:comment "Location an observation refers to."@en ;
     rdfs:domain kz:NumericObservation ;
     rdfs:range kz:Location .
+
+kz:observationState a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:observationText a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+kz:observedSymptom a owl:ObjectProperty ;
+    rdfs:domain kz:Observation ;
+    rdfs:range kz:Symptom .
 
 kz:pageNumber a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -421,8 +475,15 @@ kz:period a owl:DatatypeProperty ;
 kz:plantPart a owl:DatatypeProperty ;
     rdfs:range xsd:string .
 
+kz:predictionLabel a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
 kz:productName a owl:DatatypeProperty ;
     rdfs:range xsd:string .
+
+kz:proposedProblem a owl:ObjectProperty ;
+    rdfs:domain kz:DiagnosticHypothesis ;
+    rdfs:range kz:PlantHealthProblem .
 
 kz:qualityFlags a owl:DatatypeProperty ;
     rdfs:label "quality flags"@en ;
@@ -449,6 +510,9 @@ kz:rawRow a owl:ObjectProperty ;
     rdfs:comment "Original spreadsheet row of a record."@en ;
     rdfs:domain kz:SourceRecord ;
     rdfs:range kz:SpreadsheetRow .
+
+kz:recordedAt a owl:DatatypeProperty ;
+    rdfs:range xsd:dateTime .
 
 kz:regionResolution a owl:DatatypeProperty ;
     rdfs:label "region resolution"@en ;
@@ -622,6 +686,10 @@ kz:zoneUnits a owl:DatatypeProperty ;
     rdfs:label "zone units"@en ;
     rdfs:range xsd:string .
 
+kz:AbioticDisorder a owl:Class ;
+    rdfs:label "Physiological or environmental disorder"@en ;
+    rdfs:subClassOf kz:PlantHealthProblem .
+
 kz:ChemicalControl a owl:Class ;
     rdfs:label "Chemical control"@en ;
     rdfs:subClassOf kz:ControlMeasure .
@@ -727,15 +795,24 @@ kz:Country a owl:Class ;
     rdfs:comment "A country."@en ;
     rdfs:subClassOf kz:Location .
 
+kz:DifferentialAssessment a owl:Class ;
+    rdfs:subClassOf kz:Recommendation .
+
 kz:DocumentChunk a owl:Class ;
     rdfs:label "Searchable PDF passage"@en ;
     rdfs:comment "A searchable overlapping passage of a PDF page."@en ;
     rdfs:subClassOf kz:SourceRecord .
 
+kz:FollowUpQuestion a owl:Class ;
+    rdfs:label "Discriminating follow-up question"@en .
+
 kz:GrowthStage a owl:Class ;
     rdfs:label "Growth stage"@en ;
     rdfs:comment "Crop growth stage at which a control measure may be applied (schema only in v1.1)."@en ;
     rdfs:subClassOf kz:AgriculturalEntity .
+
+kz:ImagePrediction a owl:Class ;
+    rdfs:label "Unverified image-model prediction"@en .
 
 kz:NumericObservation a owl:Class ;
     rdfs:label "Source reported numeric observation"@en ;
@@ -746,12 +823,6 @@ kz:Pathogen a owl:Class ;
     rdfs:label "Pathogen"@en ;
     rdfs:comment "Organism that causes a disease, e.g. Puccinia striiformis f. sp. tritici."@en ;
     rdfs:subClassOf kz:AgriculturalEntity .
-
-kz:Pest a owl:Class ;
-    rdfs:label "Pest term"@en ;
-    rdfs:comment "An insect, mite or other pest term, e.g. whitefly."@en ;
-    rdfs:subClassOf kz:AgriculturalEntity,
-        kz:PlantHealthProblem .
 
 kz:Province a owl:Class ;
     rdfs:label "Province or territory"@en ;
@@ -776,15 +847,21 @@ kz:forCrop a owl:FunctionalProperty,
     rdfs:domain kz:SourceRecord ;
     rdfs:range kz:Crop .
 
-kz:Disease a owl:Class ;
-    rdfs:label "Disease term"@en ;
-    rdfs:comment "A plant disease term, e.g. yellow rust."@en ;
-    rdfs:subClassOf kz:AgriculturalEntity,
-        kz:PlantHealthProblem .
+kz:DiagnosticHypothesis a owl:Class ;
+    rdfs:label "Unconfirmed possible cause"@en .
+
+kz:Observation a owl:Class ;
+    rdfs:label "Reported observation"@en .
 
 kz:Organization a owl:Class ;
     rdfs:label "Organization"@en ;
     rdfs:comment "A breeding institute, university or company."@en .
+
+kz:Pest a owl:Class ;
+    rdfs:label "Pest term"@en ;
+    rdfs:comment "An insect, mite or other pest term, e.g. whitefly."@en ;
+    rdfs:subClassOf kz:AgriculturalEntity,
+        kz:PlantHealthProblem .
 
 kz:inZone a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -802,15 +879,19 @@ kz:AgroEcologicalZone a owl:Class ;
     rdfs:comment "An agro-ecological zone used by the crop calendar, e.g. Central Punjab."@en ;
     rdfs:subClassOf kz:Location .
 
+kz:DiagnosticCase a owl:Class ;
+    rdfs:label "Crop investigation case"@en .
+
+kz:Disease a owl:Class ;
+    rdfs:label "Disease term"@en ;
+    rdfs:comment "A plant disease term, e.g. yellow rust."@en ;
+    rdfs:subClassOf kz:AgriculturalEntity,
+        kz:PlantHealthProblem .
+
 kz:DocumentPage a owl:Class ;
     rdfs:label "PDF page text"@en ;
     rdfs:comment "The extracted text of one physical PDF page."@en ;
     rdfs:subClassOf kz:SourceRecord .
-
-kz:Symptom a owl:Class ;
-    rdfs:label "Symptom term"@en ;
-    rdfs:comment "A visible symptom term, e.g. yellow stripes."@en ;
-    rdfs:subClassOf kz:AgriculturalEntity .
 
 kz:mentionsEntity a owl:ObjectProperty ;
     rdfs:label "mentions entity"@en ;
@@ -837,6 +918,11 @@ kz:SourceDocument a owl:Class ;
     rdfs:label "Source document"@en ;
     rdfs:comment "One supplied source file (spreadsheet, CSV or PDF) with its hash and provenance note."@en .
 
+kz:Symptom a owl:Class ;
+    rdfs:label "Symptom term"@en ;
+    rdfs:comment "A visible symptom term, e.g. yellow stripes."@en ;
+    rdfs:subClassOf kz:AgriculturalEntity .
+
 kz:Recommendation a owl:Class ;
     rdfs:label "Contextual recommendation decision" ;
     rdfs:comment "Application-rule result with explicit matched, excluded, unknown or conflicting criteria. Never a universal suitability assertion." .
@@ -845,11 +931,6 @@ kz:VarietyRecord a owl:Class ;
     rdfs:label "Variety list record"@en ;
     rdfs:comment "One listing row of the registered/released variety workbook."@en ;
     rdfs:subClassOf kz:SourceRecord .
-
-kz:PlantHealthProblem a owl:Class ;
-    rdfs:label "Plant health problem"@en ;
-    rdfs:comment "A disease or pest that can damage a crop."@en ;
-    rdfs:subClassOf kz:AgriculturalEntity .
 
 kz:Location a owl:Class ;
     rdfs:label "Location"@en ;
@@ -867,6 +948,11 @@ kz:SeedVariety a owl:Class ;
             owl:someValuesFrom kz:Crop ],
         kz:AgriculturalEntity .
 
+kz:PlantHealthProblem a owl:Class ;
+    rdfs:label "Plant health problem"@en ;
+    rdfs:comment "A disease or pest that can damage a crop."@en ;
+    rdfs:subClassOf kz:AgriculturalEntity .
+
 kz:SourceRecord a owl:Class ;
     rdfs:label "Source record"@en ;
     rdfs:comment "A record extracted from a source document; every record keeps its source locator."@en .
@@ -875,6 +961,12 @@ kz:Crop a owl:Class ;
     rdfs:label "Crop"@en ;
     rdfs:comment "A crop species or crop type, e.g. wheat, cotton, mango."@en ;
     rdfs:subClassOf kz:AgriculturalEntity .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( kz:DiagnosticCase kz:Observation kz:DiagnosticHypothesis kz:ImagePrediction kz:FollowUpQuestion kz:PlantHealthProblem ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( kz:AbioticDisorder kz:Disease kz:Pest ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( kz:Crop kz:SeedVariety kz:PlantHealthProblem kz:Symptom kz:Pathogen kz:ControlMeasure kz:ActiveIngredient kz:GrowthStage ) .

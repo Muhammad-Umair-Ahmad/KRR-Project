@@ -12,3 +12,6 @@ node_modules/
 web/dist/
 *.tsbuildinfo
 
+
+# Downloaded image weights are pinned by models/crop-doctor/manifest.json
+models/**/*.onnx

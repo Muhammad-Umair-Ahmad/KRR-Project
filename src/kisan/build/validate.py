@@ -88,7 +88,9 @@ def owl_dl_profile() -> dict:
 
 
 def main() -> None:
-    res = {}
+    res = {'validation_scope': 'SHACL on full explicit instances; HermiT on entity-level export excluding text records.',
+           'owl_profile_check_scope': 'Partial structural check for non-simple functional properties; not a complete OWL 2 DL profile checker.',
+           'functional_check_scope': 'Multiple distinct RDF values flagged for review; object-property multiplicity alone is not an OWL inconsistency under no unique-name assumption.'}
     res.update(owl_dl_profile())
     res["with_data_triples"] = write_with_data()
     res.update(hermit())

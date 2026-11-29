@@ -6,7 +6,7 @@ Repository: https://github.com/Muhammad-Umair-Ahmad/KRR-Project
 
 The app retrieves source-backed agriculture facts, applies symbolic reasoning, and asks a local or
 API-hosted language model to explain the evidence. It shows stored facts, inferred facts, predictions,
-source passages and generated wording separately. No image data is ingested.
+source passages and generated wording separately. Optional tomato/potato leaf photos contribute separate, unverified model predictions; they never become source facts.
 
 ## What it can answer
 
@@ -15,7 +15,9 @@ source passages and generated wording separately. No image data is ingested.
 - Variety listings, breeders, release/registration years and province counts.
 - Calendar-to-variety-workbook joins, crop-specific symptom differentials, scoped resistance and maturity facts.
 - Persistent farm context with follow-ups, explainable candidates, exclusions and unknown/conflicting evidence.
-- Wheat, rice and cotton decisions in Punjab and Sindh; the wider graph remains available in Explore graph.
+- Wheat, rice and cotton planning in Punjab and Sindh; health investigations also cover tomato and potato.
+- Ranked possible causes, explicit negative/unknown observations, adaptive follow-ups and resumable field cases.
+- English, Roman Urdu and Urdu vocabulary; optional local CPU image assistance for tomato/potato.
 - Historical report indicators and source passages, with provenance.
 - All 15 original competency questions through graph retrieval and mapped SPARQL queries.
 
@@ -28,6 +30,8 @@ management and rotation records. Farm-specific numerical schedules, verified spr
 current weather and current market prices remain unsupported and report missing evidence. Historical variety lists
 are not proof of current registration or farm suitability. This is a bounded advisory prototype: it is not
 yet demonstrated to answer most arbitrary farmer questions. See [capabilities and next work](docs/project_status.md).
+
+See [the crop-doctor workflow and verification limits](docs/crop_doctor.md) for the new diagnosis, language, image and ontology modules.
 
 ## Setup
 
@@ -42,7 +46,7 @@ cp config/config.example.yaml config/config.yaml
 ```
 
 The requirements include the CLI, FastAPI website, Streamlit, raw-data ingestion, tests and optional OWL
-validation. For a minimal installation, use `pip install -e .` and select extras `web`, `app`, `ingest`, `owl`, `dev`.
+validation. For a minimal installation, use `pip install -e .` and select extras `web`, `app`, `ingest`, `owl`, `dev`, `image`.
 The project uses local data paths; run from this checkout with an editable installation.
 
 Install Ollama separately and pull the model named in your config, for example:
@@ -72,7 +76,7 @@ python -m kisan farm "What can I grow?" --province Punjab --date 2026-06-07
 python -m kisan ask "Which crops can be sown on June 7 in Punjab?" --mode both
 ```
 
-The React website opens with five native-scroll growth chapters and a real-time 3D soil-to-harvest diorama, then the
+The React website opens with five native-scroll growth chapters and a real-time 3D soil-to-harvest diorama, and a separate chat.
 The intro has no shared header or footer; its final **Open Kisan Assistant** button opens the separate **Kisan Assistant** at `/chat`: save your location/date/water supply, choose a crop,
 explore varieties, describe symptoms and inspect management evidence. The root URL always opens the full-screen intro. Direct `/chat` links remain available;
 `/?welcome=1` also replays the welcome. The chat page has its own animated 3D garden with pause/reduced-motion
@@ -104,8 +108,8 @@ python scripts/audit_app.py      # declared farmer-question sample; retrieval co
 
 The recovered ingestion runs in a temporary directory, retaining the v1.0 graph and source audit. Its
 rebuild was checked against the previous snapshot: 308,064 triples, with no added or missing triples.
-The current graph contains 311,877 explicit instance triples; the app loads 198,356 structured/schema
-triples and 62,038 inferred triples. It includes 99 crops, 1,346 varieties, 1,267 variety records, 102 calendar
+The current graph contains 312,831 explicit instance triples; the app loads 199,392 structured/schema
+triples and 62,102 inferred triples. It includes 99 crops, 1,346 varieties, 1,267 variety records, 102 calendar
 windows, 17 zones, 429 PDF passages and 25,410 unvalidated Q&A records.
 
 Build commands can also run separately: `build-ontology`, `upgrade`, `reason`, `queries`, `validate`, `linkpred`.

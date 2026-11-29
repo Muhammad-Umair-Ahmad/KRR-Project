@@ -345,8 +345,8 @@
         "IRRI-6",
         "Jhona 349",
         "KISSAN BASMATI",
+        "KS 282",
         "KS-133",
-        "KS-282",
         "KSK 133",
         "KSK-111 H (Hybrid Fine)",
         "KSK-434",
@@ -528,14 +528,14 @@
       "backed_candidates": 1,
       "valid_citation_ids": 1,
       "citation_count": 1,
-      "evidence_count": 1,
-      "located_evidence": 1,
+      "evidence_count": 2,
+      "located_evidence": 2,
       "follow_up": [
-        "What is the growth stage or approximate crop age?",
-        "Which plant part is affected?"
+        "What is the growth stage or approximate crop age?"
       ],
       "gaps": [
-        "Symptoms may have other causes; confirmation requires field assessment."
+        "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.",
+        "Some supporting sources are general non-Pakistan references; local applicability has not been established."
       ]
     },
     {
@@ -566,15 +566,14 @@
       "backed_candidates": 1,
       "valid_citation_ids": 1,
       "citation_count": 1,
-      "evidence_count": 1,
-      "located_evidence": 1,
+      "evidence_count": 2,
+      "located_evidence": 2,
       "follow_up": [
-        "Do you also see neck lesions?",
-        "What is the growth stage or approximate crop age?",
-        "Which plant part is affected?"
+        "Do you see neck lesions?"
       ],
       "gaps": [
-        "Symptoms may have other causes; confirmation requires field assessment."
+        "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.",
+        "Some supporting sources are general non-Pakistan references; local applicability has not been established."
       ]
     },
     {
@@ -609,12 +608,10 @@
       "evidence_count": 2,
       "located_evidence": 2,
       "follow_up": [
-        "Do you also see leaf enations?",
-        "What is the growth stage or approximate crop age?",
-        "Which plant part is affected?"
+        "Do you see leaf enations?"
       ],
       "gaps": [
-        "Symptoms may have other causes; confirmation requires field assessment."
+        "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential."
       ]
     },
     {
@@ -645,15 +642,14 @@
       "backed_candidates": 1,
       "valid_citation_ids": 1,
       "citation_count": 1,
-      "evidence_count": 1,
-      "located_evidence": 1,
+      "evidence_count": 2,
+      "located_evidence": 2,
       "follow_up": [
-        "Do you also see water-soaked streaks, seedling wilt?",
-        "What is the growth stage or approximate crop age?",
-        "Which plant part is affected?"
+        "Do you see water-soaked streaks?"
       ],
       "gaps": [
-        "Symptoms may have other causes; confirmation requires field assessment."
+        "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.",
+        "Some supporting sources are general non-Pakistan references; local applicability has not been established."
       ]
     },
     {
@@ -683,12 +679,11 @@
       "evidence_count": 0,
       "located_evidence": 0,
       "follow_up": [
-        "What is the growth stage or approximate crop age?",
-        "Which plant part is affected?"
+        "Do you see root decay?"
       ],
       "gaps": [
-        "No reviewed crop-specific symptom association matches. Do not infer a disease from a generic colour or an unvalidated archive answer.",
-        "Symptoms may have other causes; confirmation requires field assessment."
+        "No reviewed crop-specific symptom association matches the reported observations.",
+        "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential."
       ]
     },
     {
@@ -717,9 +712,13 @@
       "evidence_count": 0,
       "located_evidence": 0,
       "follow_up": [
-        "Describe the symptoms: shape, colour, affected part, and whether leaves, stems or roots are involved."
+        "Do you see water-soaked streaks?"
       ],
-      "gaps": []
+      "gaps": [
+        "Describe what you see; unknown and absent observations do not count as positive symptoms.",
+        "No reviewed crop-specific symptom association matches the reported observations.",
+        "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential."
+      ]
     },
     {
       "id": "F20",

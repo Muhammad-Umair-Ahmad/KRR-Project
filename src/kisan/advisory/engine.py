@@ -22,11 +22,14 @@ from kisan.qa.linker import Linker, MONTHS, MONTH_LEN, ordinal
 from kisan.advisory.context import FarmContext
 
 CORE_CROPS = ('Wheat', 'Rice', 'Cotton')
+HEALTH_CROPS = CORE_CROPS + ('Tomato', 'Potato')
 CORE_PROVINCES = ('Punjab', 'Sindh')
 RULES = {
     'CR-01': 'A loaded crop calendar window in the selected geography covers the requested recurring date.',
     'VR-01': 'A source lists this variety for the requested crop and province or calendar zone.',
     'VR-02': 'A scoped source records the requested resistance trait; tolerance is not resistance.',
+    'DX-02': 'Rank crop-specific source associations by supporting minus absent/opposing observations; image support adds at most one point. Scores are not probabilities.',
+    'DX-03': 'Ask one unanswered symptom question that separates remaining source profiles; do not repeatedly ask an unknown observation.',
     'DX-01': 'The crop and observed symptom match a scoped source association; this is a differential possibility, not a diagnosis.',
     'MG-01': 'Source scope, irrigation and stage conditions match before management information is shown.',
     'TX-01': 'Treatment eligibility requires matching crop, target, stage, jurisdiction, current dates, registration and label evidence.',
@@ -34,26 +37,11 @@ RULES = {
     'UNIT-01': 'Convert kg/ha to kg/acre using exactly 0.40468564224 hectares per international acre.',
 }
 
-# Input vocabulary is deliberately separate from biological assertions.
-PHRASES = {
-    'yellow stripes': ['yellow stripe', 'yellow stripes', 'peeli dhari', 'peeli lakeer'],
-    'scattered orange pustules': ['orange pustules', 'orange spots', 'orange powder', 'brown rust'],
-    'elongated reddish pustules': ['elongated reddish pustules', 'red pustules on stem'],
-    'leaf curling': ['leaf curling', 'leaves curling', 'curled leaves', 'leaves are curling', 'patte mur'],
-    'thickened veins': ['thickened veins', 'thick veins', 'vein thickening'],
-    'leaf enations': ['enations', 'leaf-like growths', 'growths under leaves'],
-    'sudden wilting': ['sudden wilting', 'suddenly wilt', 'rotted roots', 'roots are rotting'],
-    'angular dark lesions': ['angular lesions', 'angular dark lesions', 'angular black spots'],
-    'water-soaked streaks': ['water-soaked streaks', 'water soaked streaks', 'wavy lesions', 'water-soaked stripes'],
-    'bacterial ooze': ['bacterial ooze', 'milky ooze', 'milky drops'],
-    'seedling wilt': ['seedling wilt', 'seedlings wilting', 'kresek'],
-    'diamond-shaped lesions': ['diamond-shaped lesions', 'diamond shaped spots', 'diamond lesions', 'diamond-shaped spots'],
-    'neck lesions': ['neck lesions', 'lesions below the panicle', 'neck rot'],
-}
+from kisan.advisory.vocabulary import PHRASES, CROPS, canonical, observations, has
 
 
 def contains(text, phrases):
-    return any(re.search(r'\b' + re.escape(norm(p)) + r'\b', norm(text)) for p in phrases)
+    return any((bool(re.search(r'\b' + re.escape(norm(p)) + r'\b', norm(text))) if norm(p) else has(text,p)) for p in phrases)
 
 
 class EvidencePool:
@@ -84,12 +72,14 @@ class AdvisoryEngine:
         self.linker = Linker(kg)
         with (DATA_CURATED / 'district_zone.csv').open() as f:self.districts = list(csv.DictReader(f))
         self.by_type = {name: sorted(set(self.g.subjects(RDF.type, KZ[name])), key=lambda n: (kg.label(n), str(n)))
-                        for name in ['Crop','Province','AgroEcologicalZone','SeedVariety','Disease','Symptom','AdvisoryClaim']}
+                        for name in ['Crop','Province','AgroEcologicalZone','SeedVariety','Disease','Pest','AbioticDisorder','PlantHealthProblem','Symptom','AdvisoryClaim']}
         self.claims = [self._claim(n) for n in self.by_type['AdvisoryClaim']]
 
     def node(self, label, cls, crop=None):
-        matches = [n for n in self.by_type.get(cls, [])
-                   if any(compact(str(o)) == compact(label) for p in [RDFS.label, SKOS.altLabel] for o in self.g.objects(n,p))
+        def key(value):return ''.join(c for c in str(value).casefold() if c.isalnum())
+        if not key(label):return None
+        matches = [n for n in (self.by_type.get('PlantHealthProblem',[]) if cls=='Disease' else self.by_type.get(cls, []))
+                   if any(key(o) == key(label) for p in [RDFS.label, SKOS.altLabel] for o in self.g.objects(n,p))
                    and (crop is None or self.g.value(n, KZ.varietyOf) == crop)]
         return matches[0] if matches else None
 
@@ -124,23 +114,26 @@ class AdvisoryEngine:
                 patch['district'], patch['zone'] = row['district'], row['zone_label']
         if contains(question,['rainfed','barani']):patch['irrigation']='rainfed'
         elif contains(question,['irrigated','canal irrigated']):patch['irrigation']='irrigated'
-        symptoms,denied = [],[]
-        for symptom, words in PHRASES.items():
-            for word in words:
-                for match in re.finditer(r'\b'+re.escape(word)+r'\b',question.casefold()):
-                    prefix=question.casefold()[max(0,match.start()-45):match.start()]
-                    target=denied if re.search(r'\b(?:no|not|without|nahi|nahin)\b(?:\s+\w+){0,3}\s*$',prefix) else symptoms
-                    target.append(symptom)
-        if symptoms or denied:
-            previous=[] if patch.get('crop',ctx.crop) != ctx.crop else ctx.symptoms
-            patch['symptoms']=list(dict.fromkeys(s for s in previous+symptoms if s not in denied))
-        elif ctx.symptoms:
-            patch['symptoms']=list(dict.fromkeys(next((name for name,aliases in PHRASES.items() if contains(s,aliases)),s) for s in ctx.symptoms
-                if not re.search(r'\b(?:no|not|without|nahi|nahin)\b',s)))
+        for crop,aliases in CROPS.items():
+            if any(has(question,a) for a in aliases):patch['crop']=crop
+        changed=patch.get('crop',ctx.crop)!=ctx.crop
+        states={} if changed else {canonical(s):'present' for s in ctx.symptoms}
+        if not changed:
+            states.update({canonical(s):'absent' for s in ctx.absent_symptoms})
+            states.update({canonical(s):'unknown' for s in ctx.uncertain_symptoms})
+        states.update(observations(question))
+        patch.update(symptoms=[s for s,v in states.items() if v=='present'],absent_symptoms=[s for s,v in states.items() if v=='absent'],uncertain_symptoms=[s for s,v in states.items() if v=='unknown'])
         for stage in ['nursery','sowing','seedling','tillering','vegetative','booting','heading','flowering','fruiting','ripening','harvest']:
             if contains(question,[stage]):patch['stage']=stage;break
-        for part in ['leaf','stem','root','panicle','boll']:
-            if contains(question,[part,part+'s']):patch['plant_part']=part;break
+        for part,aliases in {'leaf':['leaf','leaves','patte','پتے'],'stem':['stem','stems','tana'],'root':['root','roots','jar'],'panicle':['panicle'],'boll':['boll'],'fruit':['fruit','fruits','phal'],'tuber':['tuber','tubers']}.items():
+            if contains(question,aliases):patch['plant_part']=part;break
+        for spread,aliases in {'rapid':['rapid spread','spreading quickly','tezi se phail'],'one_plant':['one plant','single plant','aik poda'],'scattered':['scattered plants','few plants'],'widespread':['whole field','many plants','poora khet']}.items():
+            if contains(question,aliases):patch['spread']=spread;break
+        if contains(question,['severe damage','severely damaged']):patch['severity']='severe'
+        onset=re.search(r'\b(?:since|for) (\d+ (?:days?|weeks?))\b',question,re.I)
+        if onset:patch['onset']=onset.group(1)
+        age=re.search(r'\b(\d+ (?:days?|weeks?|months?)) old\b',question,re.I)
+        if age:patch['crop_age']=age.group(1)
         diseases = links.entities.get('Disease',[])
         if len(diseases)==1:
             patch['problem']=self.kg.label(diseases[0])
@@ -152,37 +145,41 @@ class AdvisoryEngine:
         if contains(question,['weather','forecast','market price','mandi price']):return 'unavailable'
         if contains(question,['spray','fungicide','pesticide','insecticide','active ingredient','dose']):return 'treatment'
         if contains(question,['bred','breeder','release year','registration year','who developed']):return 'variety_details'
-        if contains(question,['wrong','symptom','symptoms','diagnose','which disease','what disease','yellow stripes','curled leaves','diamond shaped spots','milky ooze']) or any(contains(question,v) for v in PHRASES.values()):return 'diagnose'
+        if contains(question,['management','manage','nonchemical','non chemical']):return 'management'
+        if contains(question,['بیماری','علامات','مسئلہ','bimari','bemari','masla','bimari kya','wrong','symptom','symptoms','diagnose','which disease','what disease','yellow stripes','curled leaves','diamond shaped spots','milky ooze']) or any(contains(question,v) for v in PHRASES.values()):return 'diagnose'
         if contains(question,['fertilizer','fertiliser','urea','dap','khad']):return 'fertilizer'
         if contains(question,['irrigation','how much water','water schedule','pani','watering']):return 'irrigation'
         if contains(question,['rotation','grow after','plant after','previous crop']):return 'rotation'
-        if contains(question,['manage','management','nonchemical','non chemical','what should i do','control']):return 'management'
+        if contains(question,['kya karun','kya karoon','ilaj','manage','management','nonchemical','non chemical','what should i do','control']):return 'management'
         if contains(question,['seed rate','sowing rate','how long','maturity','harvest']):return 'calendar_details'
         if contains(question,['variety','varieties','seed variety','which seed','resistant','resistance']):return 'varieties'
         if contains(question,['sow','sown','plant','grow','calendar','bona','kasht']):return 'crops'
         return pending or 'help'
 
-    def evaluate(self, question, context, pending=''):
+    def evaluate(self, question, context, pending='', image=None):
         ctx, date_error = self.infer_context(question, context)
+        if ctx.case_id!=context.case_id:image=None
         intent = self.intent(question,pending)
         pool = EvidencePool(self.kg)
         result = dict(decision_id=uuid4().hex, question=question, context=ctx.to_dict(), intent=intent,
             status='complete', candidates=[], excluded=[], unknown=[], conflicts=[], evidence=[],
             follow_up=[], gaps=[], rules=[], knowledge_state='inferred',
-            scope={'crops':list(CORE_CROPS),'provinces':list(CORE_PROVINCES)},
+            scope={'crops':list(CORE_CROPS),'health_crops':list(HEALTH_CROPS),'provinces':list(CORE_PROVINCES)},
             explanation={'status':'not_requested','text':'','model':'none'})
         if date_error:
             result['follow_up'].append('Please provide a valid calendar date (YYYY-MM-DD).')
         elif intent == 'unavailable':
             result['gaps'].append('No live weather or market-price feed is connected. Historical reports cannot answer a live query.')
-        elif ctx.crop and self.kg.label(self.node(ctx.crop,'Crop')) not in CORE_CROPS:
+        elif ctx.crop and ctx.crop not in (HEALTH_CROPS if intent in {'diagnose','management','treatment'} else CORE_CROPS):
             result['gaps'].append('This decision workflow is scoped to wheat, rice and cotton; the separate graph explorer retains other crops.')
         elif ctx.province and ctx.province not in CORE_PROVINCES:
             result['gaps'].append('This decision workflow is scoped to Punjab and Sindh; no nationwide suitability is inferred.')
         elif intent == 'crops':self.crop_candidates(ctx,result,pool)
         elif intent == 'varieties':self.variety_candidates(ctx,result,pool)
         elif intent == 'variety_details':self.variety_details(ctx,result,pool)
-        elif intent == 'diagnose':self.diagnose(ctx,result,pool)
+        elif intent == 'diagnose':
+            from kisan.advisory.diagnostics import diagnose
+            diagnose(self,ctx,result,pool,image)
         elif intent == 'treatment':self.treatment(ctx,result,pool)
         elif intent in {'management','fertilizer','irrigation','rotation'}:self.management(ctx,result,pool,intent)
         elif intent == 'calendar_details':self.calendar_details(ctx,result,pool,question)
@@ -194,6 +191,8 @@ class AdvisoryEngine:
         result['evidence']=pool.items
         result['rules']=[{'id':k,'description':RULES[k],'kind':'application-policy'} for k in dict.fromkeys(result['rules'])]
         result['answer']=self.render(result)
+        from kisan.advisory.diagnostics import localize
+        localize(result,ctx.language)
         result['trace_ttl']=self.trace(result)
         return result
 
@@ -288,7 +287,7 @@ class AdvisoryEngine:
         return {k for k,v in grouped.items() if {'supports','opposes'}<=v}
 
     def same_problem(self,a,b):
-        return a==b or (a,OWL.sameAs,b) in self.g or (b,OWL.sameAs,a) in self.g
+        return bool(a is not None and b is not None and (a==b or (a,OWL.sameAs,b) in self.g or (b,OWL.sameAs,a) in self.g))
 
     def variety_details(self,ctx,result,pool):
         if not ctx.crop or not ctx.variety:
@@ -400,33 +399,6 @@ class AdvisoryEngine:
                 [{'name':'regional listing','state':'matched'},{'name':'variety date' if variety_windows else 'crop-level date','state':'matched' if date_ok else 'not_assessed'}],limits))
         if not varieties:result['gaps'].append('No crop-scoped variety listings match the selected location.')
         if result['unknown']:result['gaps'].append('Unknown varieties are not declared unsuitable; their requested criteria lack evidence.')
-
-    def diagnose(self,ctx,result,pool):
-        if not ctx.crop:result['follow_up'].append('Which crop shows the symptoms?')
-        if not ctx.symptoms:result['follow_up'].append('Describe the symptoms: shape, colour, affected part, and whether leaves, stems or roots are involved.')
-        if not ctx.crop or not ctx.symptoms:return
-        crop=self.node(ctx.crop,'Crop')
-        groups=defaultdict(list)
-        for c in self.claims:
-            if c['crop']==crop and c['type']=='symptom' and self.applicable(c,ctx):
-                if ctx.plant_part and c['part'] and compact(ctx.plant_part)!=compact(c['part']):continue
-                groups[c['disease']].append(c)
-        result['rules'].append('DX-01')
-        observed={compact(s) for s in ctx.symptoms}
-        for disease,claims in sorted(groups.items(),key=lambda x:self.kg.label(x[0])):
-            matched=[c for c in claims if compact(self.kg.label(c['symptom'])) in observed]
-            if not matched:continue
-            ids=[self.claim_evidence(c,pool) for c in matched]
-            missing=[self.kg.label(c['symptom']) for c in claims if c not in matched]
-            result['candidates'].append(self.candidate(self.kg.label(disease),'possible','DX-01',
-                f'{len(matched)} recorded symptom association(s) match the reported crop and observations.',ids,
-                [{'name':self.kg.label(c['symptom']),'state':'observed_match'} for c in matched],
-                ['This is a differential possibility, not a confirmed diagnosis or a calibrated probability.']))
-            if missing:result['follow_up'].append('Do you also see '+', '.join(missing)+'?')
-        if not result['candidates']:result['gaps'].append('No reviewed crop-specific symptom association matches. Do not infer a disease from a generic colour or an unvalidated archive answer.')
-        if not ctx.stage:result['follow_up'].append('What is the growth stage or approximate crop age?')
-        if not ctx.plant_part:result['follow_up'].append('Which plant part is affected?')
-        result['gaps'].append('Symptoms may have other causes; confirmation requires field assessment.')
 
     def management(self,ctx,result,pool,topic):
         if not ctx.crop:result['follow_up'].append('Which crop needs management information?');return
@@ -560,4 +532,6 @@ class AdvisoryEngine:
                 g.add((ref,RDF.type,KZ.SourceRecord));g.add((ref,KZ.claimText,Literal(ev['statement'])));g.add((node,KZ.supportedBy,ref))
                 if ev['source_uri']:g.add((ref,KZ.recordOf,URIRef(ev['source_uri'])))
                 g.add((ref,KZ.sourceLocator,Literal(ev['locator'])))
+        from kisan.advisory.diagnostics import trace_case
+        trace_case(g,r,decision)
         return g.serialize(format='turtle')

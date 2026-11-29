@@ -12,7 +12,7 @@ function SidebarContent({close}:{close?:()=>void}){
       <a href="/explorer#graph" aria-label="Research lab" onClick={close}><Network size={19}/><span>Research lab<small>Graph, rules & comparisons</small></span><ArrowUpRight size={13}/></a>
     </nav>
     <div className="workspace-sidebar-note"><Sprout size={25} strokeWidth={1.4}/><p>For the hands<br/>that feed us.</p><span lang="ur" dir="rtl">کسان کا ساتھی</span></div>
-    <div className="workspace-sidebar-foot"><span>Wheat · Rice · Cotton</span><small>Punjab & Sindh</small></div>
+    <div className="workspace-sidebar-foot"><span>Planning: Wheat · Rice · Cotton</span><small>Health: + Tomato · Potato</small></div>
   </>;
 }
 export default function ChatWorkspace({children}:{children:ReactNode}){

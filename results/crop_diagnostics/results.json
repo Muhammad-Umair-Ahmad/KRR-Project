@@ -1,0 +1,866 @@
+{
+  "summary": {
+    "cases": 46,
+    "fixture_agreement": 1.0,
+    "by_category": {
+      "clarification": {
+        "cases": 2,
+        "fixture_agreement": 1.0
+      },
+      "combined": {
+        "cases": 2,
+        "fixture_agreement": 1.0
+      },
+      "image_only": {
+        "cases": 3,
+        "fixture_agreement": 1.0
+      },
+      "negative": {
+        "cases": 4,
+        "fixture_agreement": 1.0
+      },
+      "part": {
+        "cases": 1,
+        "fixture_agreement": 1.0
+      },
+      "referral": {
+        "cases": 1,
+        "fixture_agreement": 1.0
+      },
+      "roman": {
+        "cases": 5,
+        "fixture_agreement": 1.0
+      },
+      "text": {
+        "cases": 21,
+        "fixture_agreement": 1.0
+      },
+      "unknown": {
+        "cases": 1,
+        "fixture_agreement": 1.0
+      },
+      "unsupported": {
+        "cases": 5,
+        "fixture_agreement": 1.0
+      },
+      "urdu": {
+        "cases": 1,
+        "fixture_agreement": 1.0
+      }
+    },
+    "failed": [],
+    "limitations": "Authored regression fixtures. Image-only and combined categories inject model-output fixtures to test reasoning integration, not image-model accuracy. No independent agronomic review or field-image evaluation has been completed."
+  },
+  "cases": [
+    {
+      "id": "D01",
+      "category": "text",
+      "expected": "stripe rust",
+      "candidates": [
+        "stripe rust"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "What is the growth stage or approximate crop age?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D02",
+      "category": "text",
+      "expected": "leaf rust",
+      "candidates": [
+        "leaf rust"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "What is the growth stage or approximate crop age?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D03",
+      "category": "text",
+      "expected": "stem rust",
+      "candidates": [
+        "stem rust"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "What is the growth stage or approximate crop age?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D04",
+      "category": "text",
+      "expected": "cotton leaf curl virus",
+      "candidates": [
+        "cotton leaf curl virus"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see thickened veins?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D05",
+      "category": "text",
+      "expected": "cotton leaf curl virus",
+      "candidates": [
+        "cotton leaf curl virus"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see leaf enations?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D06",
+      "category": "text",
+      "expected": "root rot",
+      "candidates": [
+        "root rot"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see root decay?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D07",
+      "category": "text",
+      "expected": "bacterial blight",
+      "candidates": [
+        "bacterial blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "What is the growth stage or approximate crop age?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D08",
+      "category": "text",
+      "expected": "bacterial blight",
+      "candidates": [
+        "bacterial blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see seedling wilt?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D09",
+      "category": "text",
+      "expected": "bacterial blight",
+      "candidates": [
+        "bacterial blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see water-soaked streaks?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D10",
+      "category": "text",
+      "expected": "rice blast",
+      "candidates": [
+        "rice blast"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see neck lesions?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D11",
+      "category": "text",
+      "expected": "rice blast",
+      "candidates": [
+        "rice blast"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see diamond-shaped lesions?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D12",
+      "category": "text",
+      "expected": "early blight",
+      "candidates": [
+        "early blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D13",
+      "category": "text",
+      "expected": "late blight",
+      "candidates": [
+        "late blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D14",
+      "category": "text",
+      "expected": "bacterial spot",
+      "candidates": [
+        "bacterial spot"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D15",
+      "category": "text",
+      "expected": "tomato yellow leaf curl",
+      "candidates": [
+        "tomato yellow leaf curl"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see yellow leaves?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D16",
+      "category": "text",
+      "expected": "blossom-end rot",
+      "candidates": [
+        "blossom-end rot"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see papery fruit lesion?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D17",
+      "category": "text",
+      "expected": "spider mites",
+      "candidates": [
+        "spider mites"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see leaf stippling?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D18",
+      "category": "text",
+      "expected": "early blight",
+      "candidates": [
+        "early blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see yellow leaves?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D19",
+      "category": "text",
+      "expected": "late blight",
+      "candidates": [
+        "late blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see water-soaked blotches?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D20",
+      "category": "text",
+      "expected": "blackleg",
+      "candidates": [
+        "blackleg"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see yellow leaves?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D21",
+      "category": "text",
+      "expected": "bacterial soft rot",
+      "candidates": [
+        "bacterial soft rot"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "What is the growth stage or approximate crop age?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D22",
+      "category": "roman",
+      "expected": "stripe rust",
+      "candidates": [
+        "stripe rust"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "What is the growth stage or approximate crop age?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D23",
+      "category": "roman",
+      "expected": "cotton leaf curl virus",
+      "candidates": [
+        "cotton leaf curl virus"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see thickened veins?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D24",
+      "category": "roman",
+      "expected": "rice blast",
+      "candidates": [
+        "rice blast"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see neck lesions?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D25",
+      "category": "roman",
+      "expected": "early blight",
+      "candidates": [
+        "early blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D26",
+      "category": "roman",
+      "expected": "late blight",
+      "candidates": [
+        "late blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see water-soaked blotches?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D27",
+      "category": "urdu",
+      "expected": "stripe rust",
+      "candidates": [
+        "stripe rust"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "فصل کی عمر یا مرحلہ کیا ہے؟"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D28",
+      "category": "negative",
+      "expected": "late blight",
+      "candidates": [
+        "late blight",
+        "early blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see white growth underneath?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D29",
+      "category": "negative",
+      "expected": "bacterial spot",
+      "candidates": [
+        "bacterial spot",
+        "early blight",
+        "late blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see scabby fruit spots?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D30",
+      "category": "unsupported",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see yellow stripes?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D31",
+      "category": "unsupported",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see water-soaked streaks?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D32",
+      "category": "unsupported",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see root decay?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D33",
+      "category": "unsupported",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see yellow leaves?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D34",
+      "category": "unsupported",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D35",
+      "category": "negative",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see scattered orange pustules?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D36",
+      "category": "negative",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see scattered orange pustules?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D37",
+      "category": "clarification",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D38",
+      "category": "clarification",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Which crop shows the symptoms?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D39",
+      "category": "unknown",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D40",
+      "category": "referral",
+      "expected": "early blight",
+      "candidates": [
+        "early blight",
+        "late blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "referral": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see white growth underneath?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D41",
+      "category": "part",
+      "expected": "root rot",
+      "candidates": [
+        "root rot"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see root decay?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D42",
+      "category": "image_only",
+      "expected": "early blight",
+      "candidates": [
+        "early blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see concentric rings?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D43",
+      "category": "combined",
+      "expected": "late blight",
+      "candidates": [
+        "late blight",
+        "early blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see white growth underneath?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D44",
+      "category": "combined",
+      "expected": "early blight",
+      "candidates": [
+        "early blight"
+      ],
+      "checks": {
+        "top_candidate": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": true
+    },
+    {
+      "id": "D45",
+      "category": "image_only",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": null
+    },
+    {
+      "id": "D46",
+      "category": "image_only",
+      "expected": null,
+      "candidates": [],
+      "checks": {
+        "abstention": true,
+        "citations": true,
+        "no_repeated_unknown": true
+      },
+      "passed": true,
+      "follow_up": [
+        "Do you see brown leaf spots?"
+      ],
+      "top3_recall": null
+    }
+  ]
+}

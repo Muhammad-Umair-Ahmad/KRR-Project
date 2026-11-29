@@ -16,6 +16,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a> ;
     kz:claimText "Stripe rust can produce narrow yellow stripes on leaves." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Stripe rust can produce narrow yellow stripes on leaves." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> ;
@@ -33,6 +34,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/scattered-orange-pustules-b0f8269be9> ;
     kz:claimText "Leaf rust produces scattered red to orange-red pustules." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Leaf rust produces scattered red to orange-red pustules." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> ;
@@ -50,6 +52,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/elongated-reddish-pustules-42d17d5ddf> ;
     kz:claimText "Stem rust pustules are elongated with torn epidermal margins." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Stem rust pustules are elongated with torn epidermal margins." ;
     kz:plantPart "stem" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> ;
@@ -66,6 +69,7 @@
     kz:claimScope "general" ;
     kz:claimText "Controlling volunteer wheat between crops can interrupt the rust green bridge." ;
     kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Controlling volunteer wheat between crops can interrupt the rust green bridge." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> ;
     kz:reviewStatus "source-checked" ;
@@ -80,6 +84,7 @@
     kz:claimScope "general" ;
     kz:claimText "Rust management uses resistant cultivars, but pathogen populations can overcome resistance." ;
     kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Rust management uses resistant cultivars, but pathogen populations can overcome resistance." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> ;
     kz:reviewStatus "source-checked" ;
@@ -96,6 +101,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "Rainfed Punjab fertilizer guidance depends on rainfall category and applies fertilizer at sowing. Obtain a soil-specific recommendation." ;
     kz:claimType "fertilizer" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Rainfed Punjab fertilizer guidance depends on rainfall category and applies fertilizer at sowing. Obtain a soil-specific recommendation." ;
     kz:irrigationRequirement "rainfed" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat> ;
@@ -112,6 +118,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "For rainfed Punjab, pre-monsoon deep ploughing is described for conserving soil moisture." ;
     kz:claimType "irrigation" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: For rainfed Punjab, pre-monsoon deep ploughing is described for conserving soil moisture." ;
     kz:irrigationRequirement "rainfed" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat> ;
@@ -128,6 +135,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "Hoeing and a bar-harrow are listed as nonchemical weed methods for rainfed wheat." ;
     kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Hoeing and a bar-harrow are listed as nonchemical weed methods for rainfed wheat." ;
     kz:irrigationRequirement "rainfed" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat> ;
@@ -145,6 +153,7 @@
     kz:claimText "Ihsan-2016 is listed for rainfed Punjab in the BARI guide." ;
     kz:claimType "regional_listing" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-ihsan2016-ef6a76ab63> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Ihsan-2016 is listed for rainfed Punjab in the BARI guide." ;
     kz:irrigationRequirement "rainfed" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat> ;
@@ -162,6 +171,7 @@
     kz:claimText "Fatehjang-2016 is listed for rainfed Punjab in the BARI guide." ;
     kz:claimType "regional_listing" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-fatehjang20-93dc94579c> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Fatehjang-2016 is listed for rainfed Punjab in the BARI guide." ;
     kz:irrigationRequirement "rainfed" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat> ;
@@ -179,6 +189,7 @@
     kz:claimText "Dharabi-11 is listed for rainfed Punjab in the BARI guide." ;
     kz:claimType "regional_listing" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/seedvariety/dharabi-11-784682c1a7> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Dharabi-11 is listed for rainfed Punjab in the BARI guide." ;
     kz:irrigationRequirement "rainfed" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat> ;
@@ -196,6 +207,7 @@
     kz:claimText "Chakwal-50 is listed for rainfed Punjab in the BARI guide." ;
     kz:claimType "regional_listing" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-chakwal50-d89d43a61c> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Chakwal-50 is listed for rainfed Punjab in the BARI guide." ;
     kz:irrigationRequirement "rainfed" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat> ;
@@ -213,6 +225,7 @@
     kz:claimText "BARS-09 is listed for rainfed Punjab in the BARI guide." ;
     kz:claimType "regional_listing" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-bars09-a4a1683c1f> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: BARS-09 is listed for rainfed Punjab in the BARI guide." ;
     kz:irrigationRequirement "rainfed" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/bari-wheat> ;
@@ -228,6 +241,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "CCRI bases cotton fertilizer use on a soil-analysis report." ;
     kz:claimType "fertilizer" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: CCRI bases cotton fertilizer use on a soil-analysis report." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy> ;
     kz:reviewStatus "source-checked" ;
@@ -242,6 +256,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "Cotton water requirements vary with locality and soil water-holding capacity." ;
     kz:claimType "irrigation" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Cotton water requirements vary with locality and soil water-holding capacity." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy> ;
     kz:reviewStatus "source-checked" ;
@@ -257,6 +272,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "Flowering and fruiting are critical cotton stages for avoiding water stress." ;
     kz:claimType "irrigation" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Flowering and fruiting are critical cotton stages for avoiding water stress." ;
     kz:irrigationRequirement "irrigated" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy> ;
@@ -272,6 +288,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "CCRI describes incorporating green-manure crops such as berseem or alfalfa before cotton." ;
     kz:claimType "rotation" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: CCRI describes incorporating green-manure crops such as berseem or alfalfa before cotton." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy> ;
     kz:reviewStatus "source-checked" ;
@@ -286,6 +303,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "Mechanical weed control should avoid damaging cotton roots." ;
     kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Mechanical weed control should avoid damaging cotton roots." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-agronomy> ;
     kz:reviewStatus "source-checked" ;
@@ -302,6 +320,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/leaf-curling-6a952bf05a> ;
     kz:claimText "Cotton leaf curl can cause upward or downward leaf curling." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Cotton leaf curl can cause upward or downward leaf curling." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
@@ -319,6 +338,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/thickened-veins-92e9c1957a> ;
     kz:claimText "Cotton leaf curl can thicken leaf veins." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Cotton leaf curl can thicken leaf veins." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
@@ -336,6 +356,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/leaf-enations-05e9fd07af> ;
     kz:claimText "Leaf-like enations may occur under leaves affected by cotton leaf curl." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Leaf-like enations may occur under leaves affected by cotton leaf curl." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
@@ -353,6 +374,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/sudden-wilting-b2919683ed> ;
     kz:claimText "Cotton root rot can cause sudden wilting and rotted roots." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Cotton root rot can cause sudden wilting and rotted roots." ;
     kz:plantPart "plant" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
@@ -370,6 +392,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/angular-dark-lesions-f2923cae1d> ;
     kz:claimText "Cotton bacterial blight can produce angular dark leaf lesions." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Cotton bacterial blight can produce angular dark leaf lesions." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
@@ -387,6 +410,7 @@
     kz:claimText "CIM-70 was reported resistant to cotton root rot in the cited historical work." ;
     kz:claimType "resistance" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-cim70-b02aef56c2> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: CIM-70 was reported resistant to cotton root rot in the cited historical work." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
     kz:reviewStatus "source-checked" ;
@@ -404,6 +428,7 @@
     kz:claimText "NIAB-78 was reported tolerant, rather than resistant, to cotton root rot." ;
     kz:claimType "resistance" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-cotton-38ba214454-niab78-252eb36373> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: NIAB-78 was reported tolerant, rather than resistant, to cotton root rot." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
     kz:reviewStatus "source-checked" ;
@@ -419,6 +444,7 @@
     kz:claimScope "Pakistan" ;
     kz:claimText "Disease-free seed and crop rotation are described as parts of integrated cotton disease management." ;
     kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Disease-free seed and crop rotation are described as parts of integrated cotton disease management." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
     kz:reviewStatus "source-checked" ;
@@ -435,6 +461,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/water-soaked-streaks-873c6344c2> ;
     kz:claimText "Bacterial blight can cause water-soaked streaks extending from leaf tips with wavy margins." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Bacterial blight can cause water-soaked streaks extending from leaf tips with wavy margins." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight> ;
@@ -452,6 +479,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/bacterial-ooze-503ac73fdd> ;
     kz:claimText "Milky bacterial ooze may occur on young blight lesions." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Milky bacterial ooze may occur on young blight lesions." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight> ;
@@ -469,6 +497,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/seedling-wilt-68d3acdb81> ;
     kz:claimText "Bacterial blight may cause seedling wilt, called kresek." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Bacterial blight may cause seedling wilt, called kresek." ;
     kz:plantPart "plant" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight> ;
@@ -485,6 +514,7 @@
     kz:claimScope "general" ;
     kz:claimText "Removing weed hosts and volunteer rice is described as field sanitation for bacterial blight." ;
     kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Removing weed hosts and volunteer rice is described as field sanitation for bacterial blight." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight> ;
     kz:reviewStatus "source-checked" ;
@@ -500,6 +530,7 @@
     kz:claimScope "general" ;
     kz:claimText "The source describes shallow nursery water and drainage during severe flooding." ;
     kz:claimType "irrigation" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: The source describes shallow nursery water and drainage during severe flooding." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight> ;
     kz:reviewStatus "source-checked" ;
@@ -515,6 +546,7 @@
     kz:claimScope "general" ;
     kz:claimText "Proper nitrogen management and plant spacing are described for bacterial blight management." ;
     kz:claimType "fertilizer" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Proper nitrogen management and plant spacing are described for bacterial blight management." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight> ;
     kz:reviewStatus "source-checked" ;
@@ -531,6 +563,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/diamond-shaped-lesions-ccd37a58e0> ;
     kz:claimText "Rice blast can produce diamond-shaped leaf lesions with a yellow halo." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Rice blast can produce diamond-shaped leaf lesions with a yellow halo." ;
     kz:plantPart "leaf" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast> ;
@@ -548,6 +581,7 @@
     kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/neck-lesions-bfe26b7a67> ;
     kz:claimText "Rice neck blast can affect the node below the panicle around heading." ;
     kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Rice neck blast can affect the node below the panicle around heading." ;
     kz:plantPart "panicle" ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast> ;
@@ -564,6 +598,7 @@
     kz:claimScope "general" ;
     kz:claimText "Certified seed reduces the risk of introducing blast inoculum into a field." ;
     kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Certified seed reduces the risk of introducing blast inoculum into a field." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast> ;
     kz:reviewStatus "source-checked" ;
@@ -579,6 +614,7 @@
     kz:claimScope "general" ;
     kz:claimText "Excess nitrogen can increase rice susceptibility to blast." ;
     kz:claimType "fertilizer" ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Excess nitrogen can increase rice susceptibility to blast." ;
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast> ;
     kz:reviewStatus "source-checked" ;
@@ -595,6 +631,7 @@
     kz:claimText "Basmati 198 is reported to mature in 130 days after transplanting." ;
     kz:claimType "maturity" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-rice-1b9bc7b737-basmati198-1ef3edceea> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Basmati 198 is reported to mature in 130 days after transplanting." ;
     kz:measurementBase "after transplanting" ;
     kz:measurementUnit "days" ;
@@ -614,6 +651,7 @@
     kz:claimText "Kissan Basmati is reported to mature in 94 days after transplanting." ;
     kz:claimType "maturity" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-rice-1b9bc7b737-kissanbasmat-73934d4d41> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: Kissan Basmati is reported to mature in 94 days after transplanting." ;
     kz:measurementBase "after transplanting" ;
     kz:measurementUnit "days" ;
@@ -633,6 +671,7 @@
     kz:claimText "KSK 434 is reported to mature in 111 days after transplanting." ;
     kz:claimType "maturity" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-rice-1b9bc7b737-ksk434-3103abffee> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: KSK 434 is reported to mature in 111 days after transplanting." ;
     kz:measurementBase "after transplanting" ;
     kz:measurementUnit "days" ;
@@ -652,6 +691,7 @@
     kz:claimText "KS 282 is reported to mature in 100 days after transplanting." ;
     kz:claimType "maturity" ;
     kz:claimVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-rice-1b9bc7b737-ks282-d2524c28f5> ;
+    kz:diagnosticWeight 1.0 ;
     kz:excerpt "Paraphrase: KS 282 is reported to mature in 100 days after transplanting." ;
     kz:measurementBase "after transplanting" ;
     kz:measurementUnit "days" ;
@@ -659,6 +699,718 @@
     kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/punjab-rice> ;
     kz:reviewStatus "source-checked" ;
     kz:sourceLocator "Achievements: maturity period after transplanting" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "tomato/symptom/early blight/concentric rings" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/concentric-rings-1781e44bbc> ;
+    kz:claimText "Early blight lesions may develop concentric target-like rings." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Early blight lesions may develop concentric target-like rings." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC042> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "tomato/symptom/early blight/older leaves affected" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/older-leaves-affected-39f8f150d4> ;
+    kz:claimText "Early blight symptoms commonly begin on older foliage." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Early blight symptoms commonly begin on older foliage." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC043> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "tomato/symptom/early blight/brown leaf spots" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/brown-leaf-spots-b55aa28646> ;
+    kz:claimText "Early blight can produce dark brown leaf lesions." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Early blight can produce dark brown leaf lesions." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC044> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "tomato/symptom/early blight/yellow leaves" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f> ;
+    kz:claimText "Leaves affected by early blight may yellow as disease progresses." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Leaves affected by early blight may yellow as disease progresses." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC045> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "potato/symptom/early blight/concentric rings" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/concentric-rings-1781e44bbc> ;
+    kz:claimText "Early blight lesions may develop concentric target-like rings." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Early blight lesions may develop concentric target-like rings." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC046> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "potato/symptom/early blight/older leaves affected" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/older-leaves-affected-39f8f150d4> ;
+    kz:claimText "Early blight symptoms commonly begin on older foliage." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Early blight symptoms commonly begin on older foliage." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC047> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "potato/symptom/early blight/brown leaf spots" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/brown-leaf-spots-b55aa28646> ;
+    kz:claimText "Early blight can produce dark brown leaf lesions." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Early blight can produce dark brown leaf lesions." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "potato/symptom/early blight/yellow leaves" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f> ;
+    kz:claimText "Leaves affected by early blight may yellow as disease progresses." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Leaves affected by early blight may yellow as disease progresses." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC049> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "tomato/symptom/late blight/water-soaked blotches" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/water-soaked-blotches-c120db8860> ;
+    kz:claimText "Late blight can produce water-soaked leaf lesions that enlarge into brown blotches." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 2.0 ;
+    kz:excerpt "Paraphrase: Late blight can produce water-soaked leaf lesions that enlarge into brown blotches." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC050> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "tomato/symptom/late blight/white growth underneath" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/white-growth-underneath-675db9b0b3> ;
+    kz:claimText "Whitish growth can occur beneath affected leaves in moist conditions." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Whitish growth can occur beneath affected leaves in moist conditions." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC051> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "tomato/symptom/late blight/brown leaf spots" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/brown-leaf-spots-b55aa28646> ;
+    kz:claimText "Late blight can produce brown necrotic leaf lesions." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Late blight can produce brown necrotic leaf lesions." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC052> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "tomato/symptom/late blight/rapid spread" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/rapid-spread-6ab41367d0> ;
+    kz:claimText "Late blight can spread rapidly in conditions favorable to the disease." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Late blight can spread rapidly in conditions favorable to the disease." ;
+    kz:plantPart "plant" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC053> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "tomato/nonchemical/late blight/AC053" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimText "Avoid sprinkler irrigation where practical and inspect planting material for disease." ;
+    kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Avoid sprinkler irrigation where practical and inspect planting material for disease." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Management" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC054> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "potato/symptom/late blight/water-soaked blotches" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/water-soaked-blotches-c120db8860> ;
+    kz:claimText "Late blight can produce water-soaked leaf lesions that enlarge into brown blotches." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 2.0 ;
+    kz:excerpt "Paraphrase: Late blight can produce water-soaked leaf lesions that enlarge into brown blotches." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC055> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "potato/symptom/late blight/white growth underneath" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/white-growth-underneath-675db9b0b3> ;
+    kz:claimText "Whitish growth can occur beneath affected leaves in moist conditions." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Whitish growth can occur beneath affected leaves in moist conditions." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC056> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "potato/symptom/late blight/brown leaf spots" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/brown-leaf-spots-b55aa28646> ;
+    kz:claimText "Late blight can produce brown necrotic leaf lesions." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Late blight can produce brown necrotic leaf lesions." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC057> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "potato/symptom/late blight/rapid spread" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/rapid-spread-6ab41367d0> ;
+    kz:claimText "Late blight can spread rapidly in conditions favorable to the disease." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Late blight can spread rapidly in conditions favorable to the disease." ;
+    kz:plantPart "plant" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC058> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> ;
+    kz:claimKey "potato/nonchemical/late blight/AC058" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimText "Use certified seed tubers and remove volunteer potatoes and cull piles; encourage foliage drying." ;
+    kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Use certified seed tubers and remove volunteer potatoes and cull piles; encourage foliage drying." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Management" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "tomato/nonchemical/early blight/AC059" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimText "Encourage leaf drying through air circulation and avoid overhead watering where practical." ;
+    kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Encourage leaf drying through air circulation and avoid overhead watering where practical." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Spacing and Trellising Plants; Irrigation" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;
+    kz:claimKey "potato/nonchemical/early blight/AC060" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimText "Maintain suitable growing conditions and record observations during routine crop monitoring." ;
+    kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Maintain suitable growing conditions and record observations during routine crop monitoring." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Management" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC061> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/bacterial-spot-11e81ea97e> ;
+    kz:claimKey "tomato/symptom/bacterial spot/brown leaf spots" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/brown-leaf-spots-b55aa28646> ;
+    kz:claimText "Bacterial spot leaf lesions can become dark brown or black." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Bacterial spot leaf lesions can become dark brown or black." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC062> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/bacterial-spot-11e81ea97e> ;
+    kz:claimKey "tomato/symptom/bacterial spot/older leaves affected" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/older-leaves-affected-39f8f150d4> ;
+    kz:claimText "On mature tomato plants, bacterial spot infections occur primarily on older leaves." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: On mature tomato plants, bacterial spot infections occur primarily on older leaves." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC063> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/bacterial-spot-11e81ea97e> ;
+    kz:claimKey "tomato/symptom/bacterial spot/scabby fruit spots" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/scabby-fruit-spots-6d3b45ba57> ;
+    kz:claimText "Bacterial spot can cause brown scabby spots on tomato fruit." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Bacterial spot can cause brown scabby spots on tomato fruit." ;
+    kz:plantPart "fruit" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC064> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/tomato-yellow-leaf-curl-8e970b6087> ;
+    kz:claimKey "tomato/symptom/tomato yellow leaf curl/leaf curling" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/leaf-curling-6a952bf05a> ;
+    kz:claimText "Tomato yellow leaf curl can produce small upward-curling leaves." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 2.0 ;
+    kz:excerpt "Paraphrase: Tomato yellow leaf curl can produce small upward-curling leaves." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC065> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/tomato-yellow-leaf-curl-8e970b6087> ;
+    kz:claimKey "tomato/symptom/tomato yellow leaf curl/yellow leaves" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f> ;
+    kz:claimText "Leaves affected by tomato yellow leaf curl may show yellowing between veins and at margins." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Leaves affected by tomato yellow leaf curl may show yellowing between veins and at margins." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC066> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/tomato-yellow-leaf-curl-8e970b6087> ;
+    kz:claimKey "tomato/symptom/tomato yellow leaf curl/stunted growth" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/stunted-growth-6aed7f2db1> ;
+    kz:claimText "Tomato yellow leaf curl can cause stunted growth, especially after early infection." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 2.0 ;
+    kz:excerpt "Paraphrase: Tomato yellow leaf curl can cause stunted growth, especially after early infection." ;
+    kz:plantPart "plant" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC067> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7> ;
+    kz:claimKey "Potato/symptom/blackleg/black stem base" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/black-stem-base-64922f6f7d> ;
+    kz:claimText "Blackleg can cause inky black decay at the stem base." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Blackleg can cause inky black decay at the stem base." ;
+    kz:plantPart "stem" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC068> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7> ;
+    kz:claimKey "Potato/symptom/blackleg/stunted growth" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/stunted-growth-6aed7f2db1> ;
+    kz:claimText "Potato plants with blackleg can be stunted." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Potato plants with blackleg can be stunted." ;
+    kz:plantPart "plant" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC069> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7> ;
+    kz:claimKey "Potato/symptom/blackleg/leaf curling" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/leaf-curling-6a952bf05a> ;
+    kz:claimText "Blackleg can cause potato leaflets to roll upward at the margins." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Blackleg can cause potato leaflets to roll upward at the margins." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7> ;
+    kz:claimKey "Potato/symptom/blackleg/yellow leaves" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f> ;
+    kz:claimText "Potato foliage affected by blackleg can become yellow." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Potato foliage affected by blackleg can become yellow." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7> ;
+    kz:claimKey "Potato/nonchemical/blackleg/management" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimText "Use pathogen-free seed tubers, provide drainage, avoid over-irrigation and eliminate potato volunteers and cull piles." ;
+    kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Use pathogen-free seed tubers, provide drainage, avoid over-irrigation and eliminate potato volunteers and cull piles." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Management / Cultural Control" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC072> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/bacterial-soft-rot-6c3e190ca6> ;
+    kz:claimKey "Potato/symptom/bacterial soft rot/soft wet tuber rot" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/soft-wet-tuber-rot-87de296779> ;
+    kz:claimText "Bacterial soft rot can produce wet, soft, tan or cream-colored rotting tuber tissue." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Bacterial soft rot can produce wet, soft, tan or cream-colored rotting tuber tissue." ;
+    kz:plantPart "tuber" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC073> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/bacterial-soft-rot-6c3e190ca6> ;
+    kz:claimKey "Potato/nonchemical/bacterial soft rot/management" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimText "Use high-quality seed and avoid harvest injury, excessive preharvest soil moisture and water films during storage." ;
+    kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Use high-quality seed and avoid harvest injury, excessive preharvest soil moisture and water films during storage." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Management / Cultural Control" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC074> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/abioticdisorder/blossom-end-rot-16a174f5f4> ;
+    kz:claimKey "Tomato/symptom/blossom-end rot/dark blossom-end patch" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/dark-blossom-end-patch-e1ff7b1fcc> ;
+    kz:claimText "Blossom-end rot can produce a brown or black lesion at the blossom end of tomato fruit." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Blossom-end rot can produce a brown or black lesion at the blossom end of tomato fruit." ;
+    kz:plantPart "fruit" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC075> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/abioticdisorder/blossom-end-rot-16a174f5f4> ;
+    kz:claimKey "Tomato/symptom/blossom-end rot/papery fruit lesion" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/papery-fruit-lesion-9a0496e3c2> ;
+    kz:claimText "Blossom-end rot tissue can feel thin and papery; soft tissue can indicate secondary infection." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 2.0 ;
+    kz:excerpt "Paraphrase: Blossom-end rot tissue can feel thin and papery; soft tissue can indicate secondary infection." ;
+    kz:plantPart "fruit" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC076> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/abioticdisorder/blossom-end-rot-16a174f5f4> ;
+    kz:claimKey "Tomato/nonchemical/blossom-end rot/management" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimText "Maintain consistent soil moisture and use a soil test to assess nutrient and pH needs before adding amendments." ;
+    kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Maintain consistent soil moisture and use a soil test to assess nutrient and pH needs before adding amendments." ;
+    kz:plantPart "fruit" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Management / Cultural Control" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC077> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/pest/spider-mites-b70c750c2c> ;
+    kz:claimKey "Tomato/symptom/spider mites/leaf stippling" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/leaf-stippling-1868b803ce> ;
+    kz:claimText "Spider-mite feeding can produce white or yellow stippling that develops a bronzed appearance." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 2.0 ;
+    kz:excerpt "Paraphrase: Spider-mite feeding can produce white or yellow stippling that develops a bronzed appearance." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC078> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/pest/spider-mites-b70c750c2c> ;
+    kz:claimKey "Tomato/symptom/spider mites/fine webbing" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/fine-webbing-72c74f6d00> ;
+    kz:claimText "Fine webs may be visible during heavy spider-mite infestations." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 3.0 ;
+    kz:excerpt "Paraphrase: Fine webs may be visible during heavy spider-mite infestations." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Symptoms and Signs" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC079> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/pest/spider-mites-b70c750c2c> ;
+    kz:claimKey "Tomato/nonchemical/spider mites/management" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "general" ;
+    kz:claimText "Inspect leaf undersides for mites and continue scouting for evidence of infestation." ;
+    kz:claimType "nonchemical" ;
+    kz:diagnosticWeight 1.0 ;
+    kz:excerpt "Paraphrase: Inspect leaf undersides for mites and continue scouting for evidence of infestation." ;
+    kz:plantPart "leaf" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Management / Cultural Control" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-claim/AC080> a kz:AdvisoryClaim ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
+    kz:checkedOn "2026-11-29T00:00:00"^^xsd:dateTime ;
+    kz:claimCrop <https://w3id.org/kisan-zindabad/resource/crop/cotton-38ba214454> ;
+    kz:claimDisease <https://w3id.org/kisan-zindabad/resource/disease/root-rot-fe6c176fee> ;
+    kz:claimKey "cotton/symptom/root rot/root decay" ;
+    kz:claimPolarity "supports" ;
+    kz:claimScope "Pakistan" ;
+    kz:claimSymptom <https://w3id.org/kisan-zindabad/resource/symptom/root-decay-4d0dc83279> ;
+    kz:claimText "Cotton root rot can be associated with rotted roots." ;
+    kz:claimType "symptom" ;
+    kz:diagnosticWeight 2.0 ;
+    kz:excerpt "Paraphrase: Cotton root rot can be associated with rotted roots." ;
+    kz:plantPart "root" ;
+    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> ;
+    kz:reviewStatus "source-checked" ;
+    kz:sourceLocator "Root rot: Symptoms" .
 
 <https://w3id.org/kisan-zindabad/resource/calendar/row-0003> a kz:PlantingWindow ;
     prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;
@@ -341745,37 +342497,160 @@ conserving plant genetic resources. It is mandated to support breeders engaged i
     kz:sourceRow 99 .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/angular-dark-lesions-f2923cae1d> a kz:Symptom ;
-    rdfs:label "angular dark lesions" .
+    rdfs:label "angular dark lesions" ;
+    skos:altLabel "angular black spots"@en,
+        "angular dark lesions"@en,
+        "angular lesions"@en,
+        "کونے دار کالے دھبے"@ur,
+        "konay daar kaalay dhabbe"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/bacterial-ooze-503ac73fdd> a kz:Symptom ;
-    rdfs:label "bacterial ooze" .
+    rdfs:label "bacterial ooze" ;
+    skos:altLabel "bacterial ooze"@en,
+        "milky drops"@en,
+        "milky ooze"@en,
+        "دودھیا قطرے"@ur,
+        "doodhiya qatray"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/black-stem-base-64922f6f7d> a kz:Symptom ;
+    rdfs:label "black stem base" ;
+    skos:altLabel "black stem"@en,
+        "black stem base"@en,
+        "inky black stem"@en,
+        "تنے کی جڑ پر کالا پن"@ur,
+        "tana kala"@ur-Latn,
+        "tanay ki jar par kalapan"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/dark-blossom-end-patch-e1ff7b1fcc> a kz:Symptom ;
+    rdfs:label "dark blossom-end patch" ;
+    skos:altLabel "black bottom on fruit"@en,
+        "dark blossom end"@en,
+        "dark blossom-end patch"@en,
+        "fruit bottom black"@en,
+        "پھل کے نچلے سرے پر کالا دھبہ"@ur,
+        "phal ke nichlay siray par kala dhabba"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/diamond-shaped-lesions-ccd37a58e0> a kz:Symptom ;
-    rdfs:label "diamond-shaped lesions" .
+    rdfs:label "diamond-shaped lesions" ;
+    skos:altLabel "diamond lesions"@en,
+        "diamond shaped spots"@en,
+        "diamond-shaped lesions"@en,
+        "diamond-shaped spots"@en,
+        "ہیرے جیسے دھبے"@ur,
+        "heeray jaisay dhabbe"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/elongated-reddish-pustules-42d17d5ddf> a kz:Symptom ;
-    rdfs:label "elongated reddish pustules" .
+    rdfs:label "elongated reddish pustules" ;
+    skos:altLabel "elongated reddish pustules"@en,
+        "red pustules on stem"@en,
+        "تنے پر لمبے سرخ دانے"@ur,
+        "tanay par lambay surkh danay"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/fine-webbing-72c74f6d00> a kz:Symptom ;
+    rdfs:label "fine webbing" ;
+    skos:altLabel "fine webbing"@en,
+        "fine webs"@en,
+        "small webs"@en,
+        "باریک جالے"@ur,
+        "bareek jaalay"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/leaf-enations-05e9fd07af> a kz:Symptom ;
-    rdfs:label "leaf enations" .
+    rdfs:label "leaf enations" ;
+    skos:altLabel "enations"@en,
+        "growths under leaves"@en,
+        "leaf enations"@en,
+        "leaf-like growths"@en,
+        "پتوں کے نیچے ابھار"@ur,
+        "patton ke neechay ubhar"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/leaf-stippling-1868b803ce> a kz:Symptom ;
+    rdfs:label "leaf stippling" ;
+    skos:altLabel "leaf stippling"@en,
+        "tiny pale specks"@en,
+        "white yellow specks"@en,
+        "پتوں پر باریک نقطے"@ur,
+        "patton par bareek nuqtay"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/neck-lesions-bfe26b7a67> a kz:Symptom ;
-    rdfs:label "neck lesions" .
+    rdfs:label "neck lesions" ;
+    skos:altLabel "lesions below the panicle"@en,
+        "neck lesions"@en,
+        "neck rot"@en,
+        "بالی کے نیچے دھبے"@ur,
+        "bali ke neechay dhabbe"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/papery-fruit-lesion-9a0496e3c2> a kz:Symptom ;
+    rdfs:label "papery fruit lesion" ;
+    skos:altLabel "papery fruit lesion"@en,
+        "papery patch"@en,
+        "thin papery tissue"@en,
+        "پھل پر کاغذ جیسا دھبہ"@ur,
+        "phal par kaghaz jaisa dhabba"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/root-decay-4d0dc83279> a kz:Symptom ;
+    rdfs:label "root decay" ;
+    skos:altLabel "root decay"@en,
+        "roots are rotting"@en,
+        "rotted roots"@en,
+        "جڑوں کا سڑنا"@ur,
+        "jaron ka sarna"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/scabby-fruit-spots-6d3b45ba57> a kz:Symptom ;
+    rdfs:label "scabby fruit spots" ;
+    skos:altLabel "fruit scabs"@en,
+        "scabby fruit spots"@en,
+        "scabby spots"@en,
+        "پھل پر کھردرے دھبے"@ur,
+        "phal par khurdaray dhabbe"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/scattered-orange-pustules-b0f8269be9> a kz:Symptom ;
-    rdfs:label "scattered orange pustules" .
+    rdfs:label "scattered orange pustules" ;
+    skos:altLabel "orange powder"@en,
+        "orange pustules"@en,
+        "orange spots"@en,
+        "scattered orange pustules"@en,
+        "نارنجی دانے"@ur,
+        "narangi rang ke danay"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/seedling-wilt-68d3acdb81> a kz:Symptom ;
-    rdfs:label "seedling wilt" .
+    rdfs:label "seedling wilt" ;
+    skos:altLabel "kresek"@en,
+        "seedling wilt"@en,
+        "seedlings wilting"@en,
+        "چھوٹے پودوں کا مرجھانا"@ur,
+        "chotay podon ka murjhana"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/soft-wet-tuber-rot-87de296779> a kz:Symptom ;
+    rdfs:label "soft wet tuber rot" ;
+    skos:altLabel "soft rotting tubers"@en,
+        "soft wet tuber rot"@en,
+        "wet tuber rot"@en,
+        "آلو کا گیلا نرم سڑنا"@ur,
+        "aloo ka geela naram sarna"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/sudden-wilting-b2919683ed> a kz:Symptom ;
-    rdfs:label "sudden wilting" .
+    rdfs:label "sudden wilting" ;
+    skos:altLabel "sudden wilting"@en,
+        "suddenly wilt"@en,
+        "اچانک مرجھانا"@ur,
+        "achanak murjhana"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/thickened-veins-92e9c1957a> a kz:Symptom ;
-    rdfs:label "thickened veins" .
+    rdfs:label "thickened veins" ;
+    skos:altLabel "thick veins"@en,
+        "thickened veins"@en,
+        "vein thickening"@en,
+        "موٹی رگیں"@ur,
+        "moti ragein"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/symptom/water-soaked-streaks-873c6344c2> a kz:Symptom ;
-    rdfs:label "water-soaked streaks" .
+    rdfs:label "water-soaked streaks" ;
+    skos:altLabel "water soaked streaks"@en,
+        "water-soaked streaks"@en,
+        "water-soaked stripes"@en,
+        "wavy lesions"@en,
+        "پانی جیسی لکیریں"@ur,
+        "pani jaisi lakeerain"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-acid-lime-a14454d6a2-narcmex-5d7116d92a> a kz:SeedVariety ;
     rdfs:label "NARC-Mexican-Lime" ;
@@ -346832,6 +347707,9 @@ conserving plant genetic resources. It is mandated to support breeders engaged i
 <https://w3id.org/kisan-zindabad/resource/disease/apple-scab-8a350877ef> a kz:Disease ;
     rdfs:label "apple scab" ;
     kz:affectsCrop <https://w3id.org/kisan-zindabad/resource/crop/apple-f223faa96f> .
+
+<https://w3id.org/kisan-zindabad/resource/disease/bacterial-soft-rot-6c3e190ca6> a kz:Disease ;
+    rdfs:label "bacterial soft rot" .
 
 <https://w3id.org/kisan-zindabad/resource/disease/charcoal-rot-892b9a83b3> a kz:Disease ;
     rdfs:label "charcoal rot" ;
@@ -354072,6 +354950,52 @@ Treatment and Ensilation (ALP)
     rdfs:label "two-spotted spider mite" ;
     kz:affectsCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> .
 
+<https://w3id.org/kisan-zindabad/resource/symptom/concentric-rings-1781e44bbc> a kz:Symptom ;
+    rdfs:label "concentric rings" ;
+    skos:altLabel "concentric rings"@en,
+        "target rings"@en,
+        "target-like rings"@en,
+        "گول دائرے"@ur,
+        "gol dairay"@ur-Latn,
+        "gol daire"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/rapid-spread-6ab41367d0> a kz:Symptom ;
+    rdfs:label "rapid spread" ;
+    skos:altLabel "rapid spread"@en,
+        "spreading quickly"@en,
+        "spreading rapidly"@en,
+        "تیزی سے پھیل"@ur,
+        "تیزی سے پھیلنا"@ur,
+        "tezi se phail"@ur-Latn,
+        "tezi se phailna"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/stunted-growth-6aed7f2db1> a kz:Symptom ;
+    rdfs:label "stunted growth" ;
+    skos:altLabel "growth stopped"@en,
+        "small plants"@en,
+        "stunted growth"@en,
+        "بڑھوتری رکنا"@ur,
+        "barhna ruk"@ur-Latn,
+        "barhna rukna"@ur-Latn,
+        "qad chota"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/water-soaked-blotches-c120db8860> a kz:Symptom ;
+    rdfs:label "water-soaked blotches" ;
+    skos:altLabel "water soaked blotches"@en,
+        "water-soaked blotches"@en,
+        "wet brown patches"@en,
+        "پانی جیسے دھبے"@ur,
+        "pani jaisay dhabbe"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/white-growth-underneath-675db9b0b3> a kz:Symptom ;
+    rdfs:label "white growth underneath" ;
+    skos:altLabel "white fuzz"@en,
+        "white growth under leaves"@en,
+        "white growth underneath"@en,
+        "پتوں کے نیچے سفید روئی"@ur,
+        "neechay safed rooi"@ur-Latn,
+        "patton ke neechay safed rooi"@ur-Latn .
+
 <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-bean-1d086001c6-y84andparcms-10e2a391d0> a kz:SeedVariety ;
     rdfs:label "Y-84 and PARC MS-1" ;
     kz:varietyOf <https://w3id.org/kisan-zindabad/resource/crop/bean-1d086001c6> .
@@ -354374,6 +355298,9 @@ Treatment and Ensilation (ALP)
     kz:locatedIn <https://w3id.org/kisan-zindabad/resource/province/sindh> ;
     kz:mappingBasis "zone name" .
 
+<https://w3id.org/kisan-zindabad/resource/abioticdisorder/blossom-end-rot-16a174f5f4> a kz:AbioticDisorder ;
+    rdfs:label "blossom-end rot" .
+
 <https://w3id.org/kisan-zindabad/resource/crop/apricot-55848726df> a kz:FruitCrop ;
     rdfs:label "Apricot" ;
     skos:altLabel "Apricot" .
@@ -354394,15 +355321,13 @@ Treatment and Ensilation (ALP)
     rdfs:label "Stevia" ;
     skos:altLabel "STEVIA" .
 
-<https://w3id.org/kisan-zindabad/resource/disease/bacterial-spot-11e81ea97e> a kz:Disease ;
-    rdfs:label "bacterial spot" ;
-    kz:affectsCrop <https://w3id.org/kisan-zindabad/resource/crop/peach-2b1f3f0b7a>,
-        <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> .
-
 <https://w3id.org/kisan-zindabad/resource/disease/black-rot-c8f098f799> a kz:Disease ;
     rdfs:label "black rot" ;
     kz:affectsCrop <https://w3id.org/kisan-zindabad/resource/crop/apple-f223faa96f>,
         <https://w3id.org/kisan-zindabad/resource/crop/grape-24adb72e01> .
+
+<https://w3id.org/kisan-zindabad/resource/disease/tomato-yellow-leaf-curl-8e970b6087> a kz:Disease ;
+    rdfs:label "tomato yellow leaf curl" .
 
 <https://w3id.org/kisan-zindabad/resource/organization/al-seemi-seeds-multan-58ca7c89d9> a kz:Organization ;
     rdfs:label "Al Seemi Seeds, Multan" .
@@ -356687,8 +357612,28 @@ Mountain Agriculture Research Centre, Gilgit: Tuesday, 04 February, 2025, 4:33:5
                                                                                                                  Page 89 of 173
 """ .
 
+<https://w3id.org/kisan-zindabad/resource/pest/spider-mites-b70c750c2c> a kz:Pest ;
+    rdfs:label "spider mites" .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/older-leaves-affected-39f8f150d4> a kz:Symptom ;
+    rdfs:label "older leaves affected" ;
+    skos:altLabel "lower leaves"@en,
+        "older leaves"@en,
+        "older leaves affected"@en,
+        "پرانے پتے متاثر"@ur,
+        "neechay ke patte"@ur-Latn,
+        "purane patte"@ur-Latn,
+        "purane patte mutasir"@ur-Latn .
+
 <https://w3id.org/kisan-zindabad/resource/symptom/yellow-stripes-e0f919d57a> a kz:Symptom ;
-    rdfs:label "yellow stripes" .
+    rdfs:label "yellow stripes" ;
+    skos:altLabel "yellow stripe"@en,
+        "yellow stripes"@en,
+        "پیلی دھاریاں"@ur,
+        "peeli dhari"@ur-Latn,
+        "peeli dhariyan"@ur-Latn,
+        "peeli lakeer"@ur-Latn,
+        "peeli lakeerain"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-berseem-0575a74c51-agaiti-72ac4fbc99> a kz:SeedVariety ;
     rdfs:label "Agaiti" ;
@@ -357869,6 +358814,14 @@ February, 2025
     kz:sourceNote "USDA Agricultural Research Service, Cereal Disease Laboratory. Wheat stripe rust (web page). Cited for the common names stripe rust / yellow rust and the stripe symptom." ;
     kz:sourceURL "https://www.ars.usda.gov/midwest-area/stpaul/cereal-disease-lab/docs/cereal-rusts/wheat-stripe-rust/"^^xsd:anyURI .
 
+<https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f> a kz:Symptom ;
+    rdfs:label "yellow leaves" ;
+    skos:altLabel "leaves yellow"@en,
+        "yellow leaves"@en,
+        "پیلے پتے"@ur,
+        "patte peelay"@ur-Latn,
+        "peelay patte"@ur-Latn .
+
 <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-lentil-c64f07e118-sheraz96-20ab2e97e6> a kz:SeedVariety ;
     rdfs:label "Sheraz 96",
         "Sheraz-96" ;
@@ -357898,6 +358851,9 @@ February, 2025
     rdfs:label "Moth bean" ;
     skos:altLabel "MOTH BEAN",
         "MOTHBEAN" .
+
+<https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7> a kz:Disease ;
+    rdfs:label "blackleg" .
 
 <https://w3id.org/kisan-zindabad/resource/organization/bars-jarma-kohat-75a044185e> a kz:Organization ;
     rdfs:label "BARS, Jarma, Kohat" .
@@ -358222,6 +359178,38 @@ Abamectin did not significantly reduce the population of thrips.
                                                                                                                   Page 78 of 173
 """ .
 
+<https://w3id.org/kisan-zindabad/resource/symptom/brown-leaf-spots-b55aa28646> a kz:Symptom ;
+    rdfs:label "brown leaf spots" ;
+    skos:altLabel "brown leaf spots"@en,
+        "brown spots"@en,
+        "dark brown spots"@en,
+        "بھورے دھبے"@ur,
+        "bhuray dhabbe"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites> a kz:SourceDocument ;
+    rdfs:label "University of Arkansas Extension: Tomato Spider Mite Damage" ;
+    kz:sourceEdition "web edition checked 2026-11-29" ;
+    kz:sourceNote "General non-Pakistan extension guidance; local applicability unverified. No product or dose advice imported." ;
+    kz:sourceURL "https://www.uaex.uada.edu/yard-garden/plant-health-clinic/disease-notes/posts/tomato-spider-mite-damage.aspx"^^xsd:anyURI .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl> a kz:SourceDocument ;
+    rdfs:label "UC IPM: Tomato Yellow Leaf Curl" ;
+    kz:sourceEdition "undated web edition" ;
+    kz:sourceNote "General California extension guidance; local applicability not established." ;
+    kz:sourceURL "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"^^xsd:anyURI .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot> a kz:SourceDocument ;
+    rdfs:label "UC IPM: Bacterial Spot" ;
+    kz:sourceEdition "undated web edition" ;
+    kz:sourceNote "General California extension guidance; local applicability not established." ;
+    kz:sourceURL "https://ipm.ucanr.edu/agriculture/tomato/bacterial-spot/"^^xsd:anyURI .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber> a kz:SourceDocument ;
+    rdfs:label "UConn IPM: Tomato Blossom End Rot" ;
+    kz:sourceEdition "web edition checked 2026-11-29" ;
+    kz:sourceNote "General non-Pakistan extension guidance; local applicability unverified. No product or dose advice imported." ;
+    kz:sourceURL "https://ipm.cahnr.uconn.edu/tomato-blossom-end-rot/"^^xsd:anyURI .
+
 <https://w3id.org/kisan-zindabad/resource/crop/fodder-maize-0ab6ead053> a kz:FodderCrop ;
     rdfs:label "Fodder maize" ;
     skos:altLabel "MAIZE (FODDER)" .
@@ -358229,6 +359217,11 @@ Abamectin did not significantly reduce the population of thrips.
 <https://w3id.org/kisan-zindabad/resource/crop/quinoa-5df56fd846> a kz:MedicinalCrop ;
     rdfs:label "Quinoa" ;
     skos:altLabel "QUINOA" .
+
+<https://w3id.org/kisan-zindabad/resource/disease/bacterial-spot-11e81ea97e> a kz:Disease ;
+    rdfs:label "bacterial spot" ;
+    kz:affectsCrop <https://w3id.org/kisan-zindabad/resource/crop/peach-2b1f3f0b7a>,
+        <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> .
 
 <https://w3id.org/kisan-zindabad/resource/disease/cotton-leaf-curl-virus-1d6dde08e5> a kz:Disease ;
     rdfs:label "cotton leaf curl virus" ;
@@ -358501,11 +359494,35 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
     kz:sourceNote "Historical Pakistan cotton guidance; soil and water conditions matter. Chemical directions were not ingested." ;
     kz:sourceURL "https://ccri.gov.pk/agronomy.html"^^xsd:anyURI .
 
+<https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> a kz:SourceDocument ;
+    rdfs:label "CSU Extension: Tomato Early Blight" ;
+    kz:sourceEdition "Reviewed July 2024" ;
+    kz:sourceNote "General non-Pakistan extension guidance; local agronomic applicability not established. No chemical authorizations imported." ;
+    kz:sourceURL "https://extension.colostate.edu/resource/tomato-early-blight/"^^xsd:anyURI .
+
 <https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts> a kz:SourceDocument ;
     rdfs:label "FAO Bread Wheat chapter The wheat rusts" ;
     kz:sourceEdition "2002" ;
     kz:sourceNote "General wheat biology and nonchemical principles; not Pakistan product-label advice." ;
     kz:sourceURL "https://www.fao.org/4/y4011e/y4011e0g.htm"^^xsd:anyURI .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> a kz:SourceDocument ;
+    rdfs:label "UC IPM: Potato Early Blight" ;
+    kz:sourceEdition "undated web edition" ;
+    kz:sourceNote "General non-Pakistan extension guidance; local agronomic applicability not established. No chemical authorizations imported." ;
+    kz:sourceURL "https://ipm.ucanr.edu/agriculture/potato/early-blight/"^^xsd:anyURI .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late> a kz:SourceDocument ;
+    rdfs:label "UC IPM: Potato Late Blight" ;
+    kz:sourceEdition "undated web edition" ;
+    kz:sourceNote "General non-Pakistan extension guidance; local agronomic applicability not established. No chemical authorizations imported." ;
+    kz:sourceURL "https://ipm.ucanr.edu/agriculture/potato/late-blight/"^^xsd:anyURI .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late> a kz:SourceDocument ;
+    rdfs:label "UC IPM: Tomato Late Blight" ;
+    kz:sourceEdition "undated web edition" ;
+    kz:sourceNote "General non-Pakistan extension guidance; local agronomic applicability not established. No chemical authorizations imported." ;
+    kz:sourceURL "https://ipm.ucanr.edu/agriculture/tomato/late-blight/"^^xsd:anyURI .
 
 <https://w3id.org/kisan-zindabad/resource/crop/acid-lime-a14454d6a2> a kz:FruitCrop ;
     rdfs:label "Acid lime" ;
@@ -358599,6 +359616,12 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
 <https://w3id.org/kisan-zindabad/resource/organization/sri-aari-faisalabad-954903ee27> a kz:Organization ;
     rdfs:label "SRI, AARI, Faisalabad" .
 
+<https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> a kz:SourceDocument ;
+    rdfs:label "UC IPM: Potato Bacterial Soft Rot and Blackleg" ;
+    kz:sourceEdition "web edition checked 2026-11-29" ;
+    kz:sourceNote "General non-Pakistan extension guidance; local applicability unverified. No product or dose advice imported." ;
+    kz:sourceURL "https://ipm.ucanr.edu/agriculture/potato/bacterial-soft-rot-and-blackleg/"^^xsd:anyURI .
+
 <https://w3id.org/kisan-zindabad/resource/crop/almond-81fda04b5c> a kz:FruitCrop ;
     rdfs:label "Almond" ;
     skos:altLabel "ALMOND" .
@@ -358641,12 +359664,6 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
     kz:sourceNote "Rainfed Punjab only. Checked against indexed official document text; direct download unavailable with certificate verification. Source link and section locators retained." ;
     kz:sourceURL "https://barichakwal.punjab.gov.pk/system/files/Wheat%20Production%20Technology_0.pdf"^^xsd:anyURI .
 
-<https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> a kz:SourceDocument ;
-    rdfs:label "CCRI Multan Plant Pathology" ;
-    kz:sourceEdition "undated historical studies" ;
-    kz:sourceNote "Pakistan cotton symptom and historical trait claims; not current pesticide authorization." ;
-    kz:sourceURL "https://ccri.gov.pk/pathology.html"^^xsd:anyURI .
-
 <https://w3id.org/kisan-zindabad/resource/crop/napier-grass-341c538982> a kz:FodderCrop ;
     rdfs:label "Napier grass" ;
     skos:altLabel "NAPIER GRASS" .
@@ -358663,6 +359680,12 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
 
 <https://w3id.org/kisan-zindabad/resource/organization/crs-aari-multan-e4a9204b75> a kz:Organization ;
     rdfs:label "CRS, AARI, Multan" .
+
+<https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology> a kz:SourceDocument ;
+    rdfs:label "CCRI Multan Plant Pathology" ;
+    kz:sourceEdition "undated historical studies" ;
+    kz:sourceNote "Pakistan cotton symptom and historical trait claims; not current pesticide authorization." ;
+    kz:sourceURL "https://ccri.gov.pk/pathology.html"^^xsd:anyURI .
 
 <https://w3id.org/kisan-zindabad/resource/crop/broccoli-473a89ae09> a kz:VegetableCrop ;
     rdfs:label "Broccoli" ;
@@ -358854,12 +359877,21 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
     rdfs:label "Turmeric" ;
     skos:altLabel "TURMERIC" .
 
-<https://w3id.org/kisan-zindabad/resource/symptom/leaf-curling-6a952bf05a> a kz:Symptom ;
-    rdfs:label "leaf curling" .
-
 <https://w3id.org/kisan-zindabad/resource/crop/olive-3038ab334a> a kz:FruitCrop ;
     rdfs:label "Olive" ;
     skos:altLabel "OLIVE/ZAITOON" .
+
+<https://w3id.org/kisan-zindabad/resource/symptom/leaf-curling-6a952bf05a> a kz:Symptom ;
+    rdfs:label "leaf curling" ;
+    skos:altLabel "curled leaves"@en,
+        "leaf curling"@en,
+        "leaves are curling"@en,
+        "leaves curling"@en,
+        "پتوں کا مڑنا"@ur,
+        "پتے مڑ رہے ہیں"@ur,
+        "patte mur"@ur-Latn,
+        "patte mur rahe hain"@ur-Latn,
+        "patton ka murna"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/disease/downy-mildew-029ccfdf41> a kz:Disease ;
     rdfs:label "downy mildew" ;
@@ -359020,14 +360052,14 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
         "NWFP" ;
     kz:inCountry <https://w3id.org/kisan-zindabad/resource/country/pakistan-e2567312ec> .
 
+<https://w3id.org/kisan-zindabad/resource/crop/mustard-4ec51082ce> a kz:OilseedCrop ;
+    rdfs:label "Mustard" ;
+    skos:altLabel "Mustard" .
+
 <https://w3id.org/kisan-zindabad/resource/disease/late-blight-795f0eea54> a kz:Disease ;
     rdfs:label "late blight" ;
     kz:affectsCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4>,
         <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> .
-
-<https://w3id.org/kisan-zindabad/resource/crop/mustard-4ec51082ce> a kz:OilseedCrop ;
-    rdfs:label "Mustard" ;
-    skos:altLabel "Mustard" .
 
 <https://w3id.org/kisan-zindabad/resource/crop/citrus-16eddf1578> a kz:FruitCrop ;
     rdfs:label "Citrus" ;
@@ -359083,13 +360115,17 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
 
 <https://w3id.org/kisan-zindabad/resource/crop/cotton-38ba214454> a kz:FibreCrop ;
     rdfs:label "Cotton" ;
-    skos:altLabel "Cotton" .
+    skos:altLabel "Cotton",
+        "کپاس"@ur,
+        "kapas"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f> a kz:CerealCrop ;
     rdfs:label "Wheat" ;
     skos:altLabel "WHEAT",
         "Wheat",
-        "Wheat, bread" .
+        "Wheat, bread",
+        "گندم"@ur,
+        "gandum"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/crop/sugarcane-ad32d6a383> a kz:SugarCrop ;
     rdfs:label "Sugarcane" ;
@@ -359107,12 +360143,17 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
 <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> a kz:VegetableCrop ;
     rdfs:label "Tomato" ;
     skos:altLabel "TOMATO",
-        "Tomato" .
+        "Tomato",
+        "ٹماٹر"@ur,
+        "tamatar"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> a kz:VegetableCrop ;
     rdfs:label "Potato" ;
     skos:altLabel "POTATO",
-        "Potato" .
+        "Potato",
+        "آلو"@ur,
+        "aalu"@ur-Latn,
+        "aloo"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/crop/chickpea-8c158d04f8> a kz:PulseCrop ;
     rdfs:label "Chickpea" ;
@@ -359123,7 +360164,11 @@ collected from diverse ecologies are being cultivated in the Botanical Conservat
 <https://w3id.org/kisan-zindabad/resource/crop/rice-1b9bc7b737> a kz:CerealCrop ;
     rdfs:label "Rice" ;
     skos:altLabel "RICE",
-        "Rice" .
+        "Rice",
+        "دھان"@ur,
+        "چاول"@ur,
+        "chawal"@ur-Latn,
+        "dhan"@ur-Latn .
 
 <https://w3id.org/kisan-zindabad/resource/source/10be6983ab9e> a kz:SourceDocument ;
     rdfs:label "Registered and released varieties workbook supplied by the team" ;

@@ -1,7 +1,7 @@
-# Current application coverage (v1.2, 29 November 2026)
+# Current application coverage (v1.3, 29 November 2026)
 
-The repository now supports a connected, text-only farmer workflow with persistent context and explicit
-application rules. The decision scope is wheat, rice and cotton in Punjab and Sindh. The wider existing
+The repository now supports a connected farmer workflow with optional local photo assistance with persistent context and explicit
+application rules. Planning remains scoped to wheat, rice and cotton in Punjab and Sindh; health investigations also cover tomato and potato. The wider existing
 knowledge graph is preserved in the explorer, planner and original CQ experiment. The sibling directory
 remains an untouched backup; this checkout has no runtime dependency on it.
 
@@ -9,17 +9,17 @@ remains an untouched backup; this checkout has no runtime dependency on it.
 |---|---|---|
 | What should I grow here and now? | Date/province/zone filtering, supported district aliases, source-backed crop candidates, exclusions and follow-ups | Calendar candidates; no soil/weather/profitability suitability ranking |
 | Which variety? | Regional and zone listings, breeders, historical years, scoped resistance/tolerance and maturity, missing-trait/conflict handling | Historical listings; current seed availability/registration and best-yield ranking not established; crop-level dates labelled when variety dates are absent |
-| What is wrong with my crop? | Crop-specific multi-symptom differential, growth-stage/plant-part follow-ups, positive symptom matching with basic English/Roman Urdu negation handling | Possible causes only; no confirmed diagnosis, calibrated probability or image processing; limited vocabulary |
+| What is wrong with my crop? | Crop-specific multi-symptom differential, growth-stage/plant-part follow-ups, weighted positive/absent observations, adaptive questions, saved cases, English/Roman Urdu/Urdu aliases and optional tomato/potato image suggestions | Possible causes only; no confirmed diagnosis or calibrated diagnostic probability; image assistance is experimental and field accuracy is unmeasured |
 | What can I safely spray, and when? | Explicit context/provenance/current-label/registration eligibility gate and missing-evidence answer | Zero reviewed product authorizations loaded; no product or dose recommendation enabled |
 | What should I do next? | Scoped nonchemical management, irrigation/fertilizer principles, limited rotation facts, seed-rate conversion and maturity time origin | No farm-specific numerical fertilizer/water schedule or comprehensive rotation planner |
 
 ## New knowledge and representation
 
-Forty paraphrased claims from seven primary sources retain crop/variety/problem, source edition and
+Eighty paraphrased claims from sixteen primary sources retain crop/variety/problem, source edition and
 section/table locator, checked date, jurisdiction/scope and relevant irrigation/stage conditions.
 CCRI and Punjab claims remain historical reports. FAO/PhilRice/UC Davis biological associations and
 nonchemical principles retain general scope; foreign chemical approvals and varieties were excluded.
-Three text snapshots have checked hashes. Four sources retain URLs/locators without local snapshots;
+Three original text snapshots have checked hashes. Thirteen sources retain URLs/locators without local snapshots;
 BARI's direct PDF certificate failure is recorded, with its indexed official text used for source checking.
 Source-checked is not independent agronomic validation or proof of currentness.
 
@@ -37,12 +37,12 @@ This conservative mechanism is not a general semantic-entailment checker.
 ## Executed verification
 
 - Raw ingestion previously reproduced the original 308,064 triples exactly; six raw sources are retained.
-- Current full build: 311,877 explicit instance triples, 198,356 application structured/schema triples,
-  62,038 inferred triples, 49 classes, 54 object properties and 88 datatype properties.
+- Current full build: 312,831 explicit instance triples, 199,392 application structured/schema triples,
+  62,102 inferred triples, 55 classes, 62 object properties and 100 datatype properties.
 - SHACL conforms; HermiT reports consistency and no unsatisfiable classes; zero disjointness/functional
   violations. Dates use OWL-compatible dateTime, with source-check day precision encoded at midnight.
 - All 27 SPARQL queries ran with inference off/on; TransE ran across three seeds with baselines.
-- 78 tests pass, including connected sessions, source-backed decisions, conflicts, maturity/conversion,
+- 104 backend tests pass, including connected sessions, source-backed decisions, conflicts, maturity/conversion,
   incomplete authorizations, negated symptoms, conservative model rendering and RDF export ownership.
 - Actual localhost HTTP journey and Streamlit AppTest passed; audit JSONs are in `results/audit/`.
   Browser visual QA remains unavailable because the computer-use browser host is unavailable.
@@ -66,7 +66,7 @@ remain deferred submission work; no usernames, recordings or contribution histor
 
 The 25,410 Q&A archive rows remain unvalidated context. Their limited source provenance and known
 quality issues prevent automatically turning them into agricultural or chemical instructions. The
-GraphRAG PDF is a research paper, not its underlying disease corpus. No image dataset is used.
+GraphRAG PDF is a research paper, not its underlying disease corpus. No image dataset is ingested into the evidence graph; an optional pretrained PlantVillage classifier supplies separately labelled predictions.
 
 
 ## React frontend and real-time 3D welcome
@@ -81,8 +81,8 @@ The scene uses actual 3D geometry; no flat image or SVG replaces it. Reduced mot
 manual chapter controls. A WebGL failure displays accessible text with access to the assistant.
 
 The complete model contains 13,184 triangles including every particle instance. Headless tests mount the
-actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Forty-four
-frontend regression tests and 78 backend tests pass. Production TypeScript/Vite build and HTTP checks
+actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Forty-eight
+frontend regression tests and 104 backend tests pass. Production TypeScript/Vite build and HTTP checks
 pass. Visual browser inspection, shader appearance and Android FPS remain unverified because the
 browser host is unavailable. The research workspace stays at `/explorer`. No sample answers are faked.
 See `web/frontend/README.md` for component boundaries, setup and verification limits.
@@ -110,5 +110,8 @@ The research lab now shares the full-screen sidebar/navigation pattern with the 
 remain functional, while the overview distinguishes live inventory from saved validation, inference,
 farmer-journey fixtures, TransE rankings and LLM comparison scores. Supporting report text is enlarged,
 mobile navigation uses a native dialog, and vertical keyboard tabs are supported. The current checks
-pass 44 frontend tests, 78 backend tests and the production build. API/asset verification is recorded
+pass 48 frontend tests, 104 backend tests and the production build. API/asset verification is recorded
 in `results/audit/research_lab.json`; browser/device visual verification remains unavailable.
+
+
+The crop investigation extension is documented in [crop_doctor.md](crop_doctor.md), including RDF/OWL boundaries, source scope, optional image setup and evaluation limits. The 46 diagnostic fixtures and 30 existing farmer-journey fixtures pass their authored checks; neither establishes field accuracy. Native Chrome verified Roman Urdu input and a negative follow-up; complete mobile/device visual QA remains outstanding.

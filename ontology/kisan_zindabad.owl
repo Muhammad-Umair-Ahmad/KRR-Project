@@ -5,126 +5,167 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <dct:title>Kisan Zindabad agriculture advisory ontology</dct:title>
-    <rdfs:comment>Local project namespace; w3id prefix is a design IRI, not a registered resolver. Source statements and text mentions do not establish treatment efficacy or present-day authorization.</rdfs:comment>
-    <owl:versionInfo>1.2.0</owl:versionInfo>
-    <dct:modified>2026-11-24</dct:modified>
-    <owl:priorVersion rdf:resource="https://w3id.org/kisan-zindabad/ontology/1.0.0"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/varietyListedInZone">
-    <owl:propertyChainAxiom rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb5"/>
-    <rdfs:comment xml:lang="en">Shortcut inferred from listedInCalendar o inZone: a calendar window in the zone names this variety.</rdfs:comment>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">variety listed in zone</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/affectsCrop">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:comment xml:lang="en">A disease or pest is reported (by the cited source) to damage the crop.</rdfs:comment>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
-    <rdfs:label xml:lang="en">affects crop</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceSubject">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">evidence subject</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsCrop">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">mentions crop</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/mentionsEntity"/>
-    <rdfs:comment xml:lang="en">A record's text mentions a crop.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/registrationYearRaw">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/duplicateOfRow">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">registration year raw</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimSymptom">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/doseUnit">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DocumentPage">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">PDF page text</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:comment xml:lang="en">The extracted text of one physical PDF page.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/labelSource">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceDocument"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsDisease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">mentions disease</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Disease"/>
-    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/mentionsEntity"/>
-    <rdfs:comment xml:lang="en">A record's text mentions a disease term.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/chunkIndex">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">chunk index</rdfs:label>
+    <rdfs:label xml:lang="en">duplicate of row</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Organization">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Organization</rdfs:label>
-    <rdfs:comment xml:lang="en">A breeding institute, university or company.</rdfs:comment>
+    <rdfs:label xml:lang="en">Spreadsheet row</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment xml:lang="en">A non-empty worksheet row kept as cell-addressed JSON.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasVariety">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">has variety</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <rdfs:comment xml:lang="en">Inverse of varietyOf (never asserted; always inferred).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Pest">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/TreatmentAuthorization">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Pest term</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment>Crop-target-stage-jurisdiction-specific label and registration record. No instance can be inferred from a generic treatment mention.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SeedVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Seed variety</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="n1df87593ae404c389aac3f6d8daf7252b3"/>
     <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
-    <rdfs:comment xml:lang="en">An insect, mite or other pest term, e.g. whitefly.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A named, crop-scoped seed variety or cultivar, e.g. wheat variety Akbar-2019.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/rawQuestion">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/traitStrength">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">raw question</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/commentsZH">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/inCountry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">in country</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Country"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/locatedIn"/>
+    <rdfs:comment xml:lang="en">Country of a location (sub-property of locatedIn).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Location">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Location</rdfs:label>
+    <rdfs:comment xml:lang="en">A geographic place.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/extractionMethod">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">comments z h</rdfs:label>
+    <rdfs:label xml:lang="en">extraction method</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/PulseCrop">
+    <rdfs:label xml:lang="en">Pulse crop</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:comment xml:lang="en">Grain legume crop, e.g. chickpea, lentil, mung bean (workbook sheet PULSES).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/varietyOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">variety of</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/hasVariety"/>
+    <rdfs:comment xml:lang="en">The crop of a seed variety.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n1df87593ae404c389aac3f6d8daf7252b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/kisan-zindabad/ontology/forCrop"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasSymptom">
+    <rdfs:label xml:lang="en">has symptom</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/startMonth">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">start month</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb22">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb23"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/ActiveIngredient"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/validFrom">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sowingRate">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/endDay">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">sowing rate</rdfs:label>
+    <rdfs:label xml:lang="en">end day</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">evidence status</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Evidence status of a record or fact, e.g. unvalidated-qa, source-listed-variety.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/locatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">located in</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+    <rdfs:comment xml:lang="en">Transitive geographic containment.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimPolarity">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/caseCrop">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/DiagnosticCase"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/followUpText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceURL">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">source u r l</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hypothesisLabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimScope">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/reviewStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsSymptom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">mentions symptom</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/mentionsEntity"/>
+    <rdfs:comment xml:lang="en">A record's text mentions a symptom term.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/commentsES">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">comments e s</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb11">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb12"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#altLabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb18">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb19"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/GrowthStage">
-    <rdfs:label xml:lang="en">Growth stage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
     <rdfs:comment xml:lang="en">Crop growth stage at which a control measure may be applied (schema only in v1.1).</rdfs:comment>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/authorizationStage">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">Growth stage</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/pageOf">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -135,421 +176,43 @@
     <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/recordOf"/>
     <rdfs:comment xml:lang="en">Source document of a PDF page (sub-property of recordOf).</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CerealCrop">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Cereal crop</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:comment xml:lang="en">Cereal grain crop, e.g. wheat, rice, maize.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CalendarRecord">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Crop calendar record</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:comment xml:lang="en">A row of the crop calendar.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb21">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb22"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasActiveIngredient">
-    <rdfs:label xml:lang="en">has active ingredient</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ChemicalControl"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/ActiveIngredient"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceObject">
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">evidence object</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n296e90b0c236438cbc82425c2fd5e422b1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="https://w3id.org/kisan-zindabad/ontology/forCrop"/>
-    <owl:someValuesFrom rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim">
-    <rdfs:comment>A scoped source-checked claim. Retrieval date is not source validity or legal approval.</rdfs:comment>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SeedVariety">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Seed variety</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="n296e90b0c236438cbc82425c2fd5e422b3"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-    <rdfs:comment xml:lang="en">A named, crop-scoped seed variety or cultivar, e.g. wheat variety Akbar-2019.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/VegetableCrop">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Vegetable crop</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:comment xml:lang="en">Vegetable crop (workbook sheet VEGETABLES).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/regionResolution">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:comment xml:lang="en">How the raw region text was resolved: exact, spelling-variant, multi-region, sector-only, organization-in-region-column, ...</rdfs:comment>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
-    <rdfs:label xml:lang="en">region resolution</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/endDay">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">end day</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Disease term</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
-    <rdfs:comment xml:lang="en">A plant disease term, e.g. yellow rust.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/zoneUnits">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">zone units</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/startDay">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">start day</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimText">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/startMonth">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">start month</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listedForRegion">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">listed for region</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-    <rdfs:comment xml:lang="en">Province or territory for which the variety record is listed. Multi-region source values give several links.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/metric">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">metric</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb14">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceDocument"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/PlantingWindow">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Planting window</rdfs:label>
-    <rdfs:subClassOf rdf:nodeID="n296e90b0c236438cbc82425c2fd5e422b1"/>
-    <rdfs:subClassOf rdf:nodeID="n296e90b0c236438cbc82425c2fd5e422b2"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
-    <rdfs:comment xml:lang="en">A crop-calendar sowing window binding a crop, a zone and a date interval.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/recordOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">record of</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceDocument"/>
-    <rdfs:comment xml:lang="en">Source document a record comes from.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/answer">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">answer</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimCrop">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/measurementValue">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/describesVariety">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">describes variety</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <rdfs:comment xml:lang="en">The seed variety a variety-list record describes.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb5">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/listedInCalendar"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsEntity">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">mentions entity</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-    <rdfs:comment xml:lang="en">A record's text mentions an agricultural entity (lexical match, not a diagnosis).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FodderCrop">
-    <rdfs:label xml:lang="en">Fodder crop</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:comment xml:lang="en">Fodder or forage crop (workbook sheet Fodder Crops).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SugarCrop">
-    <rdfs:label xml:lang="en">Sugar crop</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment xml:lang="en">Crop grown for sugar, e.g. sugarcane.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/statusCode">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">status code</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb11">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb12"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/PulseCrop">
-    <rdfs:comment xml:lang="en">Grain legume crop, e.g. chickpea, lentil, mung bean (workbook sheet PULSES).</rdfs:comment>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Pulse crop</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/varietyListedInRegion">
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-    <rdfs:comment xml:lang="en">Shortcut inferred from describedBy o listedForRegion.</rdfs:comment>
-    <rdfs:label xml:lang="en">variety listed in region</rdfs:label>
-    <owl:propertyChainAxiom rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb3"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/cropHasWindowInZone">
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <owl:propertyChainAxiom rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb7"/>
-    <rdfs:comment xml:lang="en">Shortcut inferred from hasRecord o inZone: the crop calendar has a sowing window for the crop in the zone.</rdfs:comment>
-    <rdfs:label xml:lang="en">crop has window in zone</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/forContext">
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/FarmContext"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasCriterion">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/CriterionEvaluation"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sowingRateUnit">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">sowing rate unit</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mappingBasis">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">mapping basis</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb31">
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b8">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb32"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb2">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/bredBy"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/harvestEnd">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">harvest end</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FruitCrop">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:label xml:lang="en">Fruit crop</rdfs:label>
-    <rdfs:comment xml:lang="en">Fruit or nut crop (workbook sheet Fruit varieties).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/varietyBredBy">
-    <rdfs:comment xml:lang="en">Shortcut inferred from describedBy o bredBy.</rdfs:comment>
-    <rdfs:label xml:lang="en">variety bred by</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Organization"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <owl:propertyChainAxiom rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb1"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb1">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb2"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/describedBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/duplicateOfRow">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">duplicate of row</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/applicableAtStage">
-    <rdfs:label xml:lang="en">applicable at stage</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/GrowthStage"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb9">
-    <owl:members rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb10"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DecisionRule">
-    <rdfs:comment>Documented closed-world eligibility policy over loaded evidence, separate from OWL open-world entailment.</rdfs:comment>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Application decision rule</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/resistantTo">
-    <rdfs:label xml:lang="en">reported resistant to</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <rdfs:comment xml:lang="en">A source reports that the variety was developed or screened as resistant to the problem. It is a reported, historical claim, not a guarantee.</rdfs:comment>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/MedicinalCrop">
-    <rdfs:label xml:lang="en">Medicinal crop</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment xml:lang="en">Crop listed in the workbook sheet MEDICINAL CROPS.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/rawRow">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">raw row</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow"/>
-    <rdfs:comment xml:lang="en">Original spreadsheet row of a record.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimType">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listedInCalendar">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
-    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/listsVariety"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <rdfs:label xml:lang="en">listed in calendar</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimPolarity">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/zonePractices">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">zone practices</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceNote">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">source note</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb12">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Organization"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb13"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb27">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb28"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsSymptom">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">mentions symptom</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
-    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/mentionsEntity"/>
-    <rdfs:comment xml:lang="en">A record's text mentions a symptom term.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/unit">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">unit</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/question">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">question</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb24">
-    <owl:members rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb25"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FarmContext">
-    <rdfs:comment>User assertions for one farm session, not verified agronomic facts.</rdfs:comment>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Farmer supplied context</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/VarietyRecord">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Variety list record</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:comment xml:lang="en">One listing row of the registered/released variety workbook.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/OilseedCrop">
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:label xml:lang="en">Oilseed crop</rdfs:label>
-    <rdfs:comment xml:lang="en">Crop grown mainly for seed oil (workbook sheet OIL SEEDS).</rdfs:comment>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listsVariety">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">lists variety</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <rdfs:comment xml:lang="en">A seed variety named in a calendar record.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/activeIngredientName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasSymptom">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">has symptom</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FlowerCrop">
-    <rdfs:label xml:lang="en">Flower crop</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment xml:lang="en">Ornamental flower crop (workbook sheet Flower varieties).</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/growingPeriodUnit">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">growing period unit</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/traitStrength">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Symptom">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Symptom term</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-    <rdfs:comment xml:lang="en">A visible symptom term, e.g. yellow stripes.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ChemicalControl">
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Chemical control</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/pageNumber">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">page number</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:members rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b9"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/growingPeriod">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
     <rdfs:label xml:lang="en">growing period</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/checkedOn">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/PlantingWindow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Planting window</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="n1df87593ae404c389aac3f6d8daf7252b1"/>
+    <rdfs:subClassOf rdf:nodeID="n1df87593ae404c389aac3f6d8daf7252b2"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
+    <rdfs:comment xml:lang="en">A crop-calendar sowing window binding a crop, a zone and a date interval.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/endMonth">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="en">end month</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CropCandidate">
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/varietyListedInRegion">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+    <rdfs:label xml:lang="en">variety listed in region</rdfs:label>
+    <owl:propertyChainAxiom rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb3"/>
+    <rdfs:comment xml:lang="en">Shortcut inferred from describedBy o listedForRegion.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourcePurpose">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/bredBy">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -559,354 +222,12 @@
     <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Organization"/>
     <rdfs:comment xml:lang="en">Breeding organisation named in a variety-list record.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceEdition">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/inCountry">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">in country</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Country"/>
-    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/locatedIn"/>
-    <rdfs:comment xml:lang="en">Country of a location (sub-property of locatedIn).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SourceDocument">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Disease">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Source document</rdfs:label>
-    <rdfs:comment xml:lang="en">One supplied source file (spreadsheet, CSV or PDF) with its hash and provenance note.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb29">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Province"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb30"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sha256">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">sha256</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CulturalControl">
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Cultural control</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceStatus">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">evidence status</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:comment xml:lang="en">Evidence status of a record or fact, e.g. unvalidated-qa, source-listed-variety.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Recommendation">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>Application-rule result with explicit matched, excluded, unknown or conflicting criteria. Never a universal suitability assertion.</rdfs:comment>
-    <rdfs:label>Contextual recommendation decision</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/chunkOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">chunk of</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentChunk"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentPage"/>
-    <rdfs:comment xml:lang="en">Page a PDF passage belongs to.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/measurementBase">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimVariety">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/causedBy">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pathogen"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Disease"/>
-    <rdfs:label xml:lang="en">caused by</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb28">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Country"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb29"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/endMonth">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">end month</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n296e90b0c236438cbc82425c2fd5e422b3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="https://w3id.org/kisan-zindabad/ontology/varietyOf"/>
-    <owl:someValuesFrom rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/releaseYear">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">release year</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence">
-    <rdfs:label xml:lang="en">Crop protection evidence record</rdfs:label>
-    <rdfs:comment xml:lang="en">Record that states which source supports one crop-protection fact (subject, property, object, source locator, excerpt).</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ruleDescription">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb26">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pest"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/NumericObservation">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Source reported numeric observation</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:comment xml:lang="en">A numeric indicator manually transcribed from a report page.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/allYear">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">all year</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb16">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb17"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SourceRecord">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Source record</rdfs:label>
-    <rdfs:comment xml:lang="en">A record extracted from a source document; every record keeps its source locator.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n296e90b0c236438cbc82425c2fd5e422b2">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="https://w3id.org/kisan-zindabad/ontology/inZone"/>
-    <owl:someValuesFrom rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/inZone">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">in zone</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone"/>
-    <rdfs:comment xml:lang="en">The agro-ecological zone of a calendar record.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/commentsFR">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">comments f r</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/registrationIdentifier">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/authorizationCrop">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb34">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb35"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentChunk"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb8">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/inZone"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimKey">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DifferentialAssessment">
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sheetName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">sheet name</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/VarietyCandidate">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/period">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">period</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/scientificName">
-    <rdfs:label xml:lang="en">scientific name</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/supportedBy">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb3">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb4"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/describedBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb36">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb37"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ControlMeasure">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Disease term</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-    <rdfs:label xml:lang="en">Control measure</rdfs:label>
-    <rdfs:comment xml:lang="en">A way of managing a plant health problem. No instance is asserted yet: the supplied sources contain no Pakistan pesticide registration list.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb37">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb38"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsPest">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">mentions pest</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pest"/>
-    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/mentionsEntity"/>
-    <rdfs:comment xml:lang="en">A record's text mentions a pest term.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/symptomOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/hasSymptom"/>
-    <rdfs:label xml:lang="en">symptom of</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/measurementUnit">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb19">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb20"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimDisease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceProperty">
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
-    <rdfs:label xml:lang="en">evidence property</rdfs:label>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/rawAnswer">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">raw answer</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/harvestStart">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">harvest start</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/affectedBy">
-    <rdfs:label xml:lang="en">affected by</rdfs:label>
-    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/affectsCrop"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/registrationYear">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">registration year</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourcePath">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">source path</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/QAPair">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Unvalidated agriculture question and answer</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:comment xml:lang="en">An unvalidated agriculture question-answer record from the merged Q&amp;A corpus.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/registrationSource">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceDocument"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FibreCrop">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:label xml:lang="en">Fibre crop</rdfs:label>
-    <rdfs:comment xml:lang="en">Crop grown for fibre, e.g. cotton, jute.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb23">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/GrowthStage"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb32">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/QAPair"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb33"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/validUntil">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/decisionStatus">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimScope">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/appliesInProvince">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Province"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb4">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/listedForRegion"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb10">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb11"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/doseValue">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/criterionStatus">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/qualityFlags">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">quality flags</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/endOrdinal">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">end ordinal</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/waitingInterval">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/describedBy">
-    <rdfs:label xml:lang="en">described by</rdfs:label>
-    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/describesVariety"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/locatedIn">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
-    <rdfs:label xml:lang="en">located in</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-    <rdfs:comment xml:lang="en">Transitive geographic containment.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+    <rdfs:comment xml:lang="en">A plant disease term, e.g. yellow rust.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/forCrop">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -916,10 +237,469 @@
     <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
     <rdfs:comment xml:lang="en">The crop a record is about.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceURL">
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb23">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/GrowthStage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/modelRevision">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">source u r l</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/qualityFlags">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">quality flags</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/startOrdinal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">start ordinal</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FibreCrop">
+    <rdfs:label xml:lang="en">Fibre crop</rdfs:label>
+    <rdfs:comment xml:lang="en">Crop grown for fibre, e.g. cotton, jute.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence">
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment xml:lang="en">Record that states which source supports one crop-protection fact (subject, property, object, source locator, excerpt).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Crop protection evidence record</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/releaseYearRaw">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">release year raw</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Agricultural entity</rdfs:label>
+    <rdfs:comment xml:lang="en">Agricultural thing a farmer asks about: crop, variety, disease, pest, symptom, pathogen.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/plantPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/allYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">all year</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasCase">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/DifferentialAssessment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/DiagnosticCase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsPest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">mentions pest</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pest"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/mentionsEntity"/>
+    <rdfs:comment xml:lang="en">A record's text mentions a pest term.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/statusRaw">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">status raw</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimGrowthStage">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/symptomOf">
+    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/hasSymptom"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">symptom of</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FodderCrop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Fodder crop</rdfs:label>
+    <rdfs:comment xml:lang="en">Fodder or forage crop (workbook sheet Fodder Crops).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ManagementDecision">
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/forContext">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/FarmContext"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb12">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb13"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasActiveIngredient">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ChemicalControl"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/ActiveIngredient"/>
+    <rdfs:label xml:lang="en">has active ingredient</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/cropHasWindowInZone">
+    <owl:propertyChainAxiom rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb7"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+    <rdfs:comment xml:lang="en">Shortcut inferred from hasRecord o inZone: the crop calendar has a sowing window for the crop in the zone.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">crop has window in zone</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ControlMeasure">
+    <rdfs:comment xml:lang="en">A way of managing a plant health problem. No instance is asserted yet: the supplied sources contain no Pakistan pesticide registration list.</rdfs:comment>
+    <rdfs:label xml:lang="en">Control measure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listedForRegionRaw">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">listed for region (raw)</rdfs:label>
+    <rdfs:comment xml:lang="en">Original region text of the workbook row, kept unchanged.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasObservation">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/DiagnosticCase"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Observation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has variety</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <rdfs:comment xml:lang="en">Inverse of varietyOf (never asserted; always inferred).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/matchScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/zoneDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">zone description</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FruitCrop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:comment xml:lang="en">Fruit or nut crop (workbook sheet Fruit varieties).</rdfs:comment>
+    <rdfs:label xml:lang="en">Fruit crop</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsCrop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">mentions crop</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/mentionsEntity"/>
+    <rdfs:comment xml:lang="en">A record's text mentions a crop.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb32">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb33"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/QAPair"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb13">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb14"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ruleDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/commentsZH">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">comments z h</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/describesVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">describes variety</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <rdfs:comment xml:lang="en">The seed variety a variety-list record describes.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsDisease">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">mentions disease</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Disease"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/mentionsEntity"/>
+    <rdfs:comment xml:lang="en">A record's text mentions a disease term.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/harvestStart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">harvest start</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/describedBy">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
+    <rdfs:label xml:lang="en">described by</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/describesVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb10">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb11"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sowingRate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">sowing rate</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CulturalControl">
+    <rdfs:label xml:lang="en">Cultural control</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasFollowUp">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/FollowUpQuestion"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/VegetableCrop">
+    <rdfs:comment xml:lang="en">Vegetable crop (workbook sheet VEGETABLES).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Vegetable crop</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/commentsEN">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">comments e n</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/affectedBy">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+    <rdfs:label xml:lang="en">affected by</rdfs:label>
+    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/affectsCrop"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Organization</rdfs:label>
+    <rdfs:comment xml:lang="en">A breeding institute, university or company.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/registrationSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/validUntil">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/OilseedCrop">
+    <rdfs:comment xml:lang="en">Crop grown mainly for seed oil (workbook sheet OIL SEEDS).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Oilseed crop</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/contextJSON">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/zonePractices">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">zone practices</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb29">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb30"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Province"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceJurisdiction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim">
+    <rdfs:comment>A scoped source-checked claim. Retrieval date is not source validity or legal approval.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/predictionLabel">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/chunkOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">chunk of</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentChunk"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentPage"/>
+    <rdfs:comment xml:lang="en">Page a PDF passage belongs to.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b5">
+    <rdf:rest rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b6"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/ImagePrediction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/varietyBredBy">
+    <rdfs:comment xml:lang="en">Shortcut inferred from describedBy o bredBy.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <owl:propertyChainAxiom rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb1"/>
+    <rdfs:label xml:lang="en">variety bred by</rdfs:label>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Organization"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/answer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">answer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/varietyListedInZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <rdfs:label xml:lang="en">variety listed in zone</rdfs:label>
+    <owl:propertyChainAxiom rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb5"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone"/>
+    <rdfs:comment xml:lang="en">Shortcut inferred from listedInCalendar o inZone: a calendar window in the zone names this variety.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listingSector">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
+    <rdfs:comment xml:lang="en">'private' when the source marks the listing as PVT / private sector.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">listing sector</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimKey">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CerealCrop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Cereal crop</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:comment xml:lang="en">Cereal grain crop, e.g. wheat, rice, maize.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/regionResolution">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">region resolution</rdfs:label>
+    <rdfs:comment xml:lang="en">How the raw region text was resolved: exact, spelling-variant, multi-region, sector-only, organization-in-region-column, ...</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mappingBasis">
+    <rdfs:label xml:lang="en">mapping basis</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/inZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">in zone</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone"/>
+    <rdfs:comment xml:lang="en">The agro-ecological zone of a calendar record.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b6">
+    <rdf:rest rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b7"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/FollowUpQuestion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b7">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/recordOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">record of</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceDocument"/>
+    <rdfs:comment xml:lang="en">Source document a record comes from.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listedForRegion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">listed for region</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+    <rdfs:comment xml:lang="en">Province or territory for which the variety record is listed. Multi-region source values give several links.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/supportedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/forCrop"/>
+    <rdfs:label xml:lang="en">has record</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceNote">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">source note</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/additionalInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">additional information</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FollowUpQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Discriminating follow-up question</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/appliesInProvince">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Province"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/affectsCrop">
+    <rdfs:comment xml:lang="en">A disease or pest is reported (by the cited source) to damage the crop.</rdfs:comment>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+    <rdfs:label xml:lang="en">affects crop</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/doseUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/observationState">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CalendarRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Crop calendar record</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment xml:lang="en">A row of the crop calendar.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Pathogen">
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Organism that causes a disease, e.g. Puccinia striiformis f. sp. tritici.</rdfs:comment>
+    <rdfs:label xml:lang="en">Pathogen</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/cropHeadingRaw">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">crop heading raw</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/metric">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">metric</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/applicableAtStage">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/GrowthStage"/>
+    <rdfs:label xml:lang="en">applicable at stage</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceRow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">source row</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/zoneUnits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">zone units</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/observationLocation">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -928,131 +708,20 @@
     <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
     <rdfs:comment xml:lang="en">Location an observation refers to.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/varietyOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label xml:lang="en">variety of</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/hasVariety"/>
-    <rdfs:comment xml:lang="en">The crop of a seed variety.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listingSector">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
-    <rdfs:comment xml:lang="en">'private' when the source marks the listing as PVT / private sector.</rdfs:comment>
-    <rdfs:label xml:lang="en">listing sector</rdfs:label>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/waitingInterval">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem">
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:comment xml:lang="en">A disease or pest that can damage a crop.</rdfs:comment>
     <rdfs:label xml:lang="en">Plant health problem</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/ns/prov#wasDerivedFrom">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listedForRegionRaw">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">listed for region (raw)</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
-    <rdfs:comment xml:lang="en">Original region text of the workbook row, kept unchanged.</rdfs:comment>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Spreadsheet row</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:comment xml:lang="en">A non-empty worksheet row kept as cell-addressed JSON.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ActiveIngredient">
-    <rdfs:label xml:lang="en">Active ingredient</rdfs:label>
-    <rdfs:comment xml:lang="en">Active ingredient of a chemical control product (schema only in v1.1).</rdfs:comment>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/irrigationRequirement">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DocumentChunk">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Searchable PDF passage</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdfs:comment xml:lang="en">A searchable overlapping passage of a PDF page.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceRow">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">source row</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/reviewStatus">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/statusRaw">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">status raw</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceLocator">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:comment xml:lang="en">Page number, table or dataset class label that locates the evidence inside the source.</rdfs:comment>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdfs:label xml:lang="en">source locator</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/cropHeadingRaw">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">crop heading raw</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/appliedRule">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/DecisionRule"/>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/observedSymptom">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/numericValue">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">numeric value</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb13">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb14"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Location">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Location</rdfs:label>
-    <rdfs:comment xml:lang="en">A geographic place.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/authorizationProblem">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb39">
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/contextJSON">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb7">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb8"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/hasRecord"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb6">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/inZone"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/text">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">text</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/releaseYearRaw">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">release year raw</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Observation"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/controlledBy">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -1060,77 +729,47 @@
     <rdfs:label xml:lang="en">controlled by</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb30">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Province">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Province or territory</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-    <rdfs:comment xml:lang="en">Province or federally administered territory of Pakistan.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasRecord">
-    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/forCrop"/>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
-    <rdfs:label xml:lang="en">has record</rdfs:label>
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/startOrdinal">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/chunkIndex">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">start ordinal</rdfs:label>
+    <rdfs:label xml:lang="en">chunk index</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/rawJSON">
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb15">
+    <owl:members rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb16"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/endOrdinal">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">raw j s o n</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">end ordinal</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb17">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb18"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/commentsES">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">comments e s</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/commentsEN">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">comments e n</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/excerpt">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">excerpt</rdfs:label>
-    <rdfs:comment xml:lang="en">Short excerpt from the source supporting the fact.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Crop">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DocumentPage">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Crop</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-    <rdfs:comment xml:lang="en">A crop species or crop type, e.g. wheat, cotton, mango.</rdfs:comment>
+    <rdfs:label xml:lang="en">PDF page text</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment xml:lang="en">The extracted text of one physical PDF page.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/zoneDescription">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimSymptom">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b10">
+    <rdf:rest rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b11"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Disease"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourcePath">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">zone description</rdfs:label>
+    <rdfs:label xml:lang="en">source path</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Agroecological zone</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
-    <rdfs:comment xml:lang="en">An agro-ecological zone used by the crop calendar, e.g. Central Punjab.</rdfs:comment>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/appliedRule">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/DecisionRule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ManagementDecision">
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/plantPart">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb2">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/bredBy"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Country">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -1138,99 +777,616 @@
     <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
     <rdfs:comment xml:lang="en">A country.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/TreatmentAuthorization">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>Crop-target-stage-jurisdiction-specific label and registration record. No instance can be inferred from a generic treatment mention.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb30">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidencePage">
-    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentPage"/>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listedInCalendar">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
+    <rdfs:label xml:lang="en">listed in calendar</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/listsVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/text">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">text</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/QAPair">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Unvalidated agriculture question and answer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment xml:lang="en">An unvalidated agriculture question-answer record from the merged Q&amp;A corpus.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb39">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/recordedAt">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb21">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb22"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ImagePrediction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Unverified image-model prediction</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/releaseYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">release year</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb3">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/describedBy"/>
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Pest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Pest term</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+    <rdfs:comment xml:lang="en">An insect, mite or other pest term, e.g. whitefly.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Crop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Crop</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
+    <rdfs:comment xml:lang="en">A crop species or crop type, e.g. wheat, cotton, mango.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ActiveIngredient">
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
+    <rdfs:comment xml:lang="en">Active ingredient of a chemical control product (schema only in v1.1).</rdfs:comment>
+    <rdfs:label xml:lang="en">Active ingredient</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/proposedProblem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/DiagnosticHypothesis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/doseValue">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb28"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceSubject">
     <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
-    <rdfs:label xml:lang="en">evidence page</rdfs:label>
+    <rdfs:label xml:lang="en">evidence subject</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceJurisdiction">
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb1">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/describedBy"/>
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/mentionsEntity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">mentions entity</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
+    <rdfs:comment xml:lang="en">A record's text mentions an agricultural entity (lexical match, not a diagnosis).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb14">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/resistantTo">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <rdfs:label xml:lang="en">reported resistant to</rdfs:label>
+    <rdfs:comment xml:lang="en">A source reports that the variety was developed or screened as resistant to the problem. It is a reported, historical claim, not a guarantee.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/NumericObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Source reported numeric observation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment xml:lang="en">A numeric indicator manually transcribed from a report page.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/startDay">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">start day</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb31">
+    <owl:members rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb32"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb38">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb39"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/NumericObservation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceLocator">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Page number, table or dataset class label that locates the evidence inside the source.</rdfs:comment>
+    <rdfs:label xml:lang="en">source locator</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DocumentChunk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Searchable PDF passage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment xml:lang="en">A searchable overlapping passage of a PDF page.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb36">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb37"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/labelSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/listsVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">lists variety</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/CalendarRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <rdfs:comment xml:lang="en">A seed variety named in a calendar record.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b4">
+    <rdf:rest rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b5"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/DiagnosticHypothesis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dct:title>Kisan Zindabad agriculture advisory ontology</dct:title>
+    <rdfs:comment>Local project namespace; w3id prefix is a design IRI, not a registered resolver. Source statements and text mentions do not establish treatment efficacy or present-day authorization.</rdfs:comment>
+    <owl:versionInfo>1.3.0</owl:versionInfo>
+    <dct:modified>2026-11-24</dct:modified>
+    <owl:priorVersion rdf:resource="https://w3id.org/kisan-zindabad/ontology/1.0.0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FlowerCrop">
+    <rdfs:comment xml:lang="en">Ornamental flower crop (workbook sheet Flower varieties).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:label xml:lang="en">Flower crop</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/registrationYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">registration year</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/caseIdentifier">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CropCandidate">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimCrop">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb37">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/VarietyRecord"/>
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb38"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidencePage">
+    <rdfs:label xml:lang="en">evidence page</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentPage"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sha256">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">sha256</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/excerpt">
+    <rdfs:comment xml:lang="en">Short excerpt from the source supporting the fact.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">excerpt</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/rawQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">raw question</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/VarietyCandidate">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/productName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/irrigationRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DiagnosticCase">
+    <rdfs:label xml:lang="en">Crop investigation case</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Agricultural entity</rdfs:label>
-    <rdfs:comment xml:lang="en">Agricultural thing a farmer asks about: crop, variety, disease, pest, symptom, pathogen.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#altLabel">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/checkedOn">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb35">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb36"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Pathogen">
-    <rdfs:label xml:lang="en">Pathogen</rdfs:label>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Symptom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Symptom term</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity"/>
-    <rdfs:comment xml:lang="en">Organism that causes a disease, e.g. Puccinia striiformis f. sp. tritici.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A visible symptom term, e.g. yellow stripes.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/rawAnswer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">raw answer</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DiagnosticHypothesis">
+    <rdfs:label xml:lang="en">Unconfirmed possible cause</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb18">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb19"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Recommendation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Application-rule result with explicit matched, excluded, unknown or conflicting criteria. Never a universal suitability assertion.</rdfs:comment>
+    <rdfs:label>Contextual recommendation decision</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb15">
-    <owl:members rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb16"/>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b11">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pest"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb24">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb25"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb33">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb34"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentPage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/authorizationCrop">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb4">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/listedForRegion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb6">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/inZone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/FarmContext">
+    <rdfs:label>Farmer supplied context</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>User assertions for one farm session, not verified agronomic facts.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sheetName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">sheet name</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sowingRateUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">sowing rate unit</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/CriterionEvaluation">
     <rdfs:label>Evaluated criterion</rdfs:label>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/extractionMethod">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DifferentialAssessment">
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/AbioticDisorder">
+    <rdfs:label xml:lang="en">Physiological or environmental disorder</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb16">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb17"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimDisease">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasCriterion">
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Recommendation"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/CriterionEvaluation"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Province">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Province or territory</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+    <rdfs:comment xml:lang="en">Province or federally administered territory of Pakistan.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/commentsFR">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">extraction method</rdfs:label>
+    <rdfs:label xml:lang="en">comments f r</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb22">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb23"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/ActiveIngredient"/>
+  <rdf:Description rdf:nodeID="n1df87593ae404c389aac3f6d8daf7252b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/kisan-zindabad/ontology/varietyOf"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb38">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb39"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/NumericObservation"/>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb35">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb36"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb25">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Disease"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb26"/>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/VarietyRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Variety list record</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:comment xml:lang="en">One listing row of the registered/released variety workbook.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/productName">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/registrationIdentifier">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimGrowthStage">
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimVariety">
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceObject">
+    <rdfs:label xml:lang="en">evidence object</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/growingPeriodUnit">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">growing period unit</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/period">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">period</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb20">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb21"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pathogen"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/authorizationProblem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb34">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb35"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentChunk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/MedicinalCrop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Medicinal crop</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:comment xml:lang="en">Crop listed in the workbook sheet MEDICINAL CROPS.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SugarCrop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Sugar crop</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Crop"/>
+    <rdfs:comment xml:lang="en">Crop grown for sugar, e.g. sugarcane.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/activeIngredientName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/ChemicalControl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Chemical control</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/ControlMeasure"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b3">
+    <rdf:rest rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b4"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Observation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/harvestEnd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">harvest end</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/criterionName">
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/additionalInformation">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/registrationYearRaw">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label xml:lang="en">additional information</rdfs:label>
+    <rdfs:label xml:lang="en">registration year raw</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourcePurpose">
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/decisionStatus">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceProperty">
+    <rdfs:label xml:lang="en">evidence property</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/question">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">question</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb7">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/hasRecord"/>
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/observationText">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/rawRow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">raw row</rdfs:label>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/SourceRecord"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow"/>
+    <rdfs:comment xml:lang="en">Original spreadsheet row of a record.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/pageNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">page number</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/diagnosticWeight">
+    <rdfs:comment xml:lang="en">Authored heuristic importance, not calibrated clinical evidence.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n1df87593ae404c389aac3f6d8daf7252b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://w3id.org/kisan-zindabad/ontology/inZone"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb17">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb18"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/sourceEdition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb20">
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb21"/>
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pathogen"/>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/rawJSON">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">raw j s o n</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb33">
-    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/DocumentPage"/>
-    <rdf:rest rdf:nodeID="n7a059ca400f84553a423d281e2cece4bb34"/>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/unit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">unit</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b2">
+    <rdf:rest rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b3"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/DiagnosticCase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SourceDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Source document</rdfs:label>
+    <rdfs:comment xml:lang="en">One supplied source file (spreadsheet, CSV or PDF) with its hash and provenance note.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/modelScore">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/Observation">
+    <rdfs:label xml:lang="en">Reported observation</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb25">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Disease"/>
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb26"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/measurementUnit">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/SourceRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Source record</rdfs:label>
+    <rdfs:comment xml:lang="en">A record extracted from a source document; every record keeps its source locator.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/causedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/Disease"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pathogen"/>
+    <rdfs:label xml:lang="en">caused by</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/prov#wasDerivedFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/imageDigest">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb5">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/listedInCalendar"/>
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasHypothesis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/DifferentialAssessment"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/DiagnosticHypothesis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/measurementValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/measurementBase">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb28">
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb29"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Country"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/claimText">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/scientificName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">scientific name</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b9">
+    <rdf:rest rdf:nodeID="n3147b2a5def542a8a74f816c5d55c209b10"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/AbioticDisorder"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb19">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Symptom"/>
+    <rdf:rest rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb20"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/DecisionRule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Application decision rule</rdfs:label>
+    <rdfs:comment>Documented closed-world eligibility policy over loaded evidence, separate from OWL open-world entailment.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb8">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/inZone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Agroecological zone</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/kisan-zindabad/ontology/Location"/>
+    <rdfs:comment xml:lang="en">An agro-ecological zone used by the crop calendar, e.g. Central Punjab.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/criterionStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/statusCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">status code</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/numericValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">numeric value</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/hasImagePrediction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://w3id.org/kisan-zindabad/ontology/ImagePrediction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb26">
+    <rdf:first rdf:resource="https://w3id.org/kisan-zindabad/ontology/Pest"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="nbb5fff8530aa45f1b34206f21f535f8fb10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/authorizationStage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
 </rdf:RDF>

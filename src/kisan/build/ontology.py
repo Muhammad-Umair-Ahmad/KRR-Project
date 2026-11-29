@@ -79,14 +79,15 @@ def build() -> None:
         g.set((KZ[local], RDFS.comment, Literal(text, lang="en")))
     g += load_graph(ONTOLOGY_ADDITIONS)
     g += load_graph(ONTOLOGY_TTL.parent / "advisory_v1_2.ttl")
-    g.set((KZ[""], OWL.versionInfo, Literal("1.2.0")))
+    g += load_graph(ONTOLOGY_TTL.parent / "diagnostics_v1_3.ttl")
+    g.set((KZ[""], OWL.versionInfo, Literal("1.3.0")))
     bind(g)
     g.serialize(ONTOLOGY_TTL, format="turtle")
     g.serialize(ONTOLOGY_OWL, format="xml")
     classes = len(set(g.subjects(RDF.type, OWL.Class)) - {None})
     ops = len(set(g.subjects(RDF.type, OWL.ObjectProperty)))
     dps = len(set(g.subjects(RDF.type, OWL.DatatypeProperty)))
-    print(f"ontology v1.2 written: {len(g)} triples, {classes} classes, {ops} object properties, "
+    print(f"ontology v1.3 written: {len(g)} triples, {classes} classes, {ops} object properties, "
           f"{dps} datatype properties -> {ONTOLOGY_TTL.name}, {ONTOLOGY_OWL.name}")
 
 

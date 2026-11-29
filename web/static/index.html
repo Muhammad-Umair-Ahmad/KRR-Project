@@ -34,22 +34,28 @@
   <section class="view" id="view-farm" role="tabpanel" hidden>
     <div class="page-head"><p class="lab-section-kicker">05 / CONTEXTUAL REASONING</p><h1>Rule workbench</h1>
       <p>Inspect the rule workflow using structured inputs. For the farmer-facing conversation, <a href="/chat">open the Chat assistant</a>. Each result here shows its evidence and why alternatives were excluded.</p>
-      <p class="scope-note">Decision scope: wheat, rice and cotton in Punjab and Sindh. Other crops remain available through Evidence search. Images are not used.</p></div>
+      <p class="scope-note">Planning scope: wheat, rice and cotton in Punjab and Sindh. Health investigations also include tomato and potato. Optional experimental photo assistance is available in the Chat assistant.</p></div>
     <div class="farm-layout">
       <aside class="farm-profile">
         <h2>Your farm context</h2>
         <form id="farm-profile">
+          <label>Field / plot<input id="f-field" maxlength="120" placeholder="Optional field name"></label>
+          <label>Reply language<select id="f-language"><option value="en">English</option><option value="ur-Latn">Roman Urdu</option><option value="ur">Urdu</option></select></label>
           <label>Province<select id="f-province"><option value="">Choose province</option><option>Punjab</option><option>Sindh</option></select></label>
           <label>Calendar zone<select id="f-zone"><option value="">All zones in province</option></select></label>
           <label>District or city (optional)<input id="f-district" maxlength="120" placeholder="e.g. Faisalabad"></label>
           <label>Planning date<input type="date" id="f-date"></label>
-          <label>Crop<select id="f-crop"><option value="">Help me choose</option><option>Wheat</option><option>Rice</option><option>Cotton</option></select></label>
+          <label>Crop<select id="f-crop"><option value="">Help me choose</option><option>Wheat</option><option>Rice</option><option>Cotton</option><option>Tomato</option><option>Potato</option></select></label>
           <label>Water supply<select id="f-irrigation"><option value="unknown">Not specified</option><option value="irrigated">Irrigated</option><option value="rainfed">Rainfed / barani</option></select></label>
           <details><summary>Variety and crop health</summary>
             <label>Selected variety<input id="f-variety" maxlength="120" placeholder="Optional"></label>
             <label>Growth stage<select id="f-stage"><option value="">Not specified</option><option value="sowing">Sowing</option><option value="nursery">Nursery</option><option value="seedling">Seedling</option><option value="tillering">Tillering</option><option value="vegetative">Vegetative</option><option value="booting">Booting</option><option value="heading">Heading</option><option value="flowering">Flowering</option><option value="fruiting">Fruiting / boll formation</option><option value="ripening">Ripening</option><option value="harvest">Harvest</option></select></label>
             <label>Affected plant part<select id="f-part"><option value="">Not specified</option><option value="leaf">Leaf</option><option value="stem">Stem</option><option value="root">Root</option><option value="panicle">Panicle</option><option value="boll">Boll</option><option value="plant">Whole plant</option></select></label>
             <label>Observed symptoms<input id="f-symptoms" maxlength="1000" placeholder="Comma-separated descriptions"></label>
+            <label>Absent symptoms<input id="f-absent" maxlength="1000" placeholder="Comma-separated"></label>
+            <label>Unknown observations<input id="f-unknown" maxlength="1000" placeholder="Comma-separated"></label>
+            <label>First noticed<input id="f-onset" maxlength="120" placeholder="e.g. three days ago"></label>
+            <label>Spread<select id="f-spread"><option value="unknown">Unknown</option><option value="one_plant">One plant</option><option value="scattered">Scattered</option><option value="widespread">Widespread</option><option value="rapid">Rapid</option></select></label>
             <label>Problem being investigated<input id="f-problem" maxlength="120" placeholder="Optional; not automatically a diagnosis"></label>
             <label>Desired resistance trait<input id="f-resistance" maxlength="120" placeholder="e.g. yellow rust"></label>
             <label class="check"><input type="checkbox" id="f-soil"> I have a soil-test report</label>

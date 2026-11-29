@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from fastapi import FastAPI, HTTPException                      # noqa: E402
+from fastapi import FastAPI, HTTPException, UploadFile, File                      # noqa: E402
 from fastapi.responses import FileResponse, Response             # noqa: E402
 from fastapi.staticfiles import StaticFiles                      # noqa: E402
 from pydantic import BaseModel, Field, model_validator             # noqa: E402
@@ -99,7 +99,7 @@ def session_history(session_id: str):
     try:
         with _lock:
             ctx,_=advisor().store.get(session_id)
-            return {'context':ctx.to_dict(),'turns':advisor().store.history(session_id)}
+            return {'context':ctx.to_dict(),'turns':advisor().store.history(session_id),'image':advisor().store.image(session_id),'cases':advisor().store.cases(session_id)}
     except KeyError:raise HTTPException(404,'Session not found.')
 
 
@@ -187,7 +187,57 @@ def options():
             "core_provinces":['Punjab','Sindh'],"core_crops":['Wheat','Rice','Cotton'],
             "zones": [{"name":q.kg.label(z),'provinces':[q.kg.label(p) for p in q.kg.g.objects(z,KZ.locatedIn)
                         if (p,RDF.type,KZ.Province) in q.kg.g]} for z in sorted(q.kg.g.subjects(RDF.type,KZ.AgroEcologicalZone),key=q.kg.label)],
+            "health_crops":["Wheat","Rice","Cotton","Tomato","Potato"],
+            "languages":["en","ur-Latn","ur"],
+            "image_assistance":__import__("kisan.advisory.images",fromlist=["availability"]).availability(),
             "today":datetime.now(ZoneInfo('Asia/Karachi')).date().isoformat()}
+
+
+@app.get('/api/session/{sid}/cases')
+def list_cases(sid: str):
+    try:
+        with _lock:return {'cases':advisor().store.cases(sid)}
+    except KeyError:raise HTTPException(404,'Session not found.')
+
+
+class CaseIn(BaseModel):
+    case_id: str | None = None
+
+
+@app.post('/api/session/{sid}/cases')
+def select_case(sid: str, body: CaseIn):
+    try:
+        with _lock:
+            context=advisor().store.select_case(sid,body.case_id)
+            return {'context':context.to_dict(),'image':advisor().store.image(sid)}
+    except KeyError:raise HTTPException(404,'Case not found in this session.')
+
+
+@app.post('/api/session/{sid}/image')
+async def inspect_image(sid: str, file: UploadFile = File(...)):
+    from kisan.advisory.images import predict, MAX_BYTES
+    try:
+        with _lock:context,_=advisor().store.get(sid)
+        content=await file.read(MAX_BYTES+1)
+        from starlette.concurrency import run_in_threadpool
+        prediction=await run_in_threadpool(predict,content,context.crop)
+        with _lock:
+            current,_=advisor().store.get(sid)
+            if current.case_id!=context.case_id:raise HTTPException(409,'The crop case changed. Please attach the photo again.')
+            advisor().store.image(sid,prediction)
+        return prediction
+    except KeyError:raise HTTPException(404,'Session not found; start a new farm session.')
+    except ValueError as exc:raise HTTPException(422,str(exc))
+    except (ImportError,FileNotFoundError):raise HTTPException(503,'Photo model unavailable. Run python scripts/fetch_crop_model.py and install the image extra. Text investigations remain available.')
+    finally:await file.close()
+
+
+@app.delete('/api/session/{sid}/image')
+def clear_image(sid: str):
+    try:
+        with _lock:advisor().store.image(sid,clear=True)
+        return {'cleared':True}
+    except KeyError:raise HTTPException(404,'Session not found.')
 
 
 @app.post("/api/ask")
@@ -242,11 +292,12 @@ def graph_stats():
         "llm": q.llm.name,
         "classes": {c: count(c) for c in ("Crop", "SeedVariety", "VarietyRecord", "PlantingWindow", "AgroEcologicalZone",
                                           "Province", "Organization", "Disease", "Pest", "Pathogen", "QAPair",
-                                          "DocumentChunk", "SourceDocument", "ProtectionEvidence", "AdvisoryClaim", "TreatmentAuthorization")},
+                                          "DocumentChunk", "SourceDocument", "AbioticDisorder", "ProtectionEvidence", "AdvisoryClaim", "TreatmentAuthorization")},
         "inference": _json(RESULTS / "reasoning" / "inference_summary.json"),
         "linkpred": _json(RESULTS / "linkpred" / "metrics.json"),
         "eval": _json(max((RESULTS / "eval").rglob("summary.json"), key=lambda p: p.stat().st_mtime, default=Path("-"))),
         "validation": _json(RESULTS / "validation" / "validation_summary.json"),
+        "diagnostic_evaluation": (_json(RESULTS / "crop_diagnostics" / "results.json") or {}).get("summary"),
         "journey_evaluation": (_json(RESULTS / "farmer_journeys" / "results.json") or {}).get("summary"),
     }
 

@@ -1,0 +1,36 @@
+@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+kz:DiagnosticCase a owl:Class ; rdfs:label "Crop investigation case"@en .
+kz:Observation a owl:Class ; rdfs:label "Reported observation"@en .
+kz:DiagnosticHypothesis a owl:Class ; rdfs:label "Unconfirmed possible cause"@en .
+kz:ImagePrediction a owl:Class ; rdfs:label "Unverified image-model prediction"@en .
+kz:FollowUpQuestion a owl:Class ; rdfs:label "Discriminating follow-up question"@en .
+[] a owl:AllDisjointClasses ; owl:members (kz:DiagnosticCase kz:Observation kz:DiagnosticHypothesis kz:ImagePrediction kz:FollowUpQuestion kz:PlantHealthProblem) .
+kz:hasCase a owl:ObjectProperty ; rdfs:domain kz:DifferentialAssessment ; rdfs:range kz:DiagnosticCase .
+kz:hasObservation a owl:ObjectProperty ; rdfs:domain kz:DiagnosticCase ; rdfs:range kz:Observation .
+kz:hasHypothesis a owl:ObjectProperty ; rdfs:domain kz:DifferentialAssessment ; rdfs:range kz:DiagnosticHypothesis .
+kz:hasImagePrediction a owl:ObjectProperty ; rdfs:range kz:ImagePrediction .
+kz:hasFollowUp a owl:ObjectProperty ; rdfs:range kz:FollowUpQuestion .
+kz:observationState a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:observationText a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:caseIdentifier a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:hypothesisLabel a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:matchScore a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+kz:diagnosticWeight a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:comment "Authored heuristic importance, not calibrated clinical evidence."@en .
+kz:modelScore a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+kz:modelRevision a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:imageDigest a owl:DatatypeProperty ; rdfs:range xsd:string .
+kz:predictionLabel a owl:DatatypeProperty ; rdfs:range xsd:string .
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+kz:followUpText a owl:DatatypeProperty ; rdfs:range rdf:langString .
+
+kz:AbioticDisorder a owl:Class ; rdfs:subClassOf kz:PlantHealthProblem ; rdfs:label "Physiological or environmental disorder"@en .
+[] a owl:AllDisjointClasses ; owl:members (kz:AbioticDisorder kz:Disease kz:Pest) .
+
+kz:caseCrop a owl:ObjectProperty ; rdfs:domain kz:DiagnosticCase ; rdfs:range kz:Crop .
+kz:observedSymptom a owl:ObjectProperty ; rdfs:domain kz:Observation ; rdfs:range kz:Symptom .
+kz:proposedProblem a owl:ObjectProperty ; rdfs:domain kz:DiagnosticHypothesis ; rdfs:range kz:PlantHealthProblem .
+kz:recordedAt a owl:DatatypeProperty ; rdfs:range xsd:dateTime .

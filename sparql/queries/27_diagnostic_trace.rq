@@ -1,0 +1,6 @@
+# Run on a downloaded decision Turtle graph, rather than the canonical source graph.
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+SELECT ?decision ?case ?hypothesis ?problem ?score ?sourceRecord WHERE {
+ ?decision kz:hasCase ?case ; kz:hasHypothesis ?hypothesis .
+ ?hypothesis kz:proposedProblem ?problem ; kz:matchScore ?score ; kz:supportedBy ?sourceRecord .
+} ORDER BY DESC(?score)

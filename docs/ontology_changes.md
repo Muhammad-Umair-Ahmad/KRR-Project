@@ -33,3 +33,7 @@ criterion states. They are distinct from the canonical explicit graph and the na
 delta. SHACL validates both provenance records and contextual decision structure. OWL-compatible
 `xsd:dateTime` replaces unsupported `xsd:date` ranges; day-precision check dates are encoded at midnight.
 Source-checked describes provenance review, not independent agronomic truth or current legal validity.
+
+## v1.3 crop-investigation extension
+
+`diagnostics_v1_3.ttl` adds DiagnosticCase, Observation, DiagnosticHypothesis, ImagePrediction, FollowUpQuestion and AbioticDisorder, with disjointness to prevent a hypothesis or prediction becoming a biological problem entity. Case crop, observation concept/state/time and proposed problem links are exported in decision RDF. The corpus now has 80 claims across 16 sources, with original provenance preserved. Symptom retrieval uses a bound SPARQL query. SHACL validates observations, hypotheses and image predictions separately. Protégé exports are rebuilt from the same ontology. The custom reasoner remains a documented subset of OWL/RDFS, and validation reports state their scope. See [crop_doctor.md](crop_doctor.md).
