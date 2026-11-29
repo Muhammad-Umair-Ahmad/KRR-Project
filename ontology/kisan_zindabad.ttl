@@ -7,6 +7,8 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dct:modified a owl:AnnotationProperty .
+
 dct:title a owl:AnnotationProperty .
 
 skos:altLabel a owl:AnnotationProperty .
@@ -278,9 +280,9 @@ kz:evidencePage a owl:ObjectProperty ;
     rdfs:domain kz:ProtectionEvidence ;
     rdfs:range kz:DocumentPage .
 
-kz:evidenceProperty a owl:ObjectProperty ;
+kz:evidenceProperty a owl:AnnotationProperty ;
     rdfs:label "evidence property"@en ;
-    rdfs:domain kz:ProtectionEvidence .
+    rdfs:comment "Provenance metadata identifying the predicate of a supported statement. Annotation values may refer to vocabulary IRIs such as owl:sameAs without asserting that they are domain individuals."@en .
 
 kz:evidenceStatus a owl:DatatypeProperty ;
     rdfs:label "evidence status"@en ;
@@ -893,6 +895,11 @@ kz:DocumentPage a owl:Class ;
     rdfs:comment "The extracted text of one physical PDF page."@en ;
     rdfs:subClassOf kz:SourceRecord .
 
+kz:ProtectionEvidence a owl:Class ;
+    rdfs:label "Crop protection evidence record"@en ;
+    rdfs:comment "Record that states which source supports one crop-protection fact (subject, property, object, source locator, excerpt)."@en ;
+    rdfs:subClassOf kz:SourceRecord .
+
 kz:mentionsEntity a owl:ObjectProperty ;
     rdfs:label "mentions entity"@en ;
     rdfs:comment "A record's text mentions an agricultural entity (lexical match, not a diagnosis)."@en ;
@@ -908,11 +915,6 @@ kz:ControlMeasure a owl:Class ;
     rdfs:label "Control measure"@en ;
     rdfs:comment "A way of managing a plant health problem. No instance is asserted yet: the supplied sources contain no Pakistan pesticide registration list."@en ;
     rdfs:subClassOf kz:AgriculturalEntity .
-
-kz:ProtectionEvidence a owl:Class ;
-    rdfs:label "Crop protection evidence record"@en ;
-    rdfs:comment "Record that states which source supports one crop-protection fact (subject, property, object, source locator, excerpt)."@en ;
-    rdfs:subClassOf kz:SourceRecord .
 
 kz:SourceDocument a owl:Class ;
     rdfs:label "Source document"@en ;

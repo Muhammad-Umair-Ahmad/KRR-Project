@@ -1,7 +1,7 @@
 # Current conceptual TBox and ABox
 
 This describes v1.3. `docs/iteration1/ontology_model.md` is historical. The machine-readable current
-schema is `ontology/kisan_zindabad.ttl` (55 classes, 62 object properties, 100 datatype properties).
+schema is `ontology/kisan_zindabad.ttl` (55 classes, 61 object properties, 100 datatype properties).
 `results/demo/preflight.json` inventories all declarations from the actual current file.
 
 ## TBox — vocabulary and axioms
@@ -55,14 +55,14 @@ w3id.org/kisan-zindabad namespace; public IRI resolution is not claimed.
 
 | Layer | Location | Meaning |
 |---|---|---|
-| Stored canonical assertions | `rdf/instances.ttl` + ontology | Source records and schema; 312,852 instance triples + 838 schema triples |
-| Structured projection | `rdf/structured.nt` + ontology | App/reasoner view without long text; 199,413 triples |
+| Stored canonical assertions | `rdf/instances.ttl` + ontology | Source records and schema; 312,852 instance triples + 839 schema triples |
+| Structured projection | `rdf/structured.nt` + ontology | App/reasoner view without long text; 199,414 triples |
 | OWL/RDFS entailment delta | `rdf/inferred.nq` | 62,104 locally derived triples, named by rule; not imported as explicit GraphDB data |
 | Session decisions/predictions | Downloaded trace Turtle, SQLite sessions | User observations, procedural criteria and unconfirmed hypotheses/model outputs |
 
 The structured inference delta overlaps some assertions in the full source graph; adding its count to
-the full graph size is not a valid union count. Current full explicit union is 313,690 triples and the
-full union with the saved delta is 374,425. `python -m kisan queries` computes the latter directly.
+the full graph size is not a valid union count. Current full explicit union is 313,691 triples and the
+full union with the saved delta is 374,426. `python -m kisan queries` computes the latter directly.
 
 ## Reasoning and validation boundaries to explain in viva
 
@@ -81,3 +81,10 @@ Current checks: SHACL conforms; entity-level HermiT consistent with no unsatisfi
 reported local disjointness/functional multiplicity violations. The structural OWL profile check is
 partial, not a complete OWL2-DL profile certification. The HermiT export excludes long text records;
 these checks do not establish completeness, source freshness or agronomic accuracy.
+
+
+## Full OWL2-DL profile verification
+
+A stricter OWL API check found and corrected two issues on 29 November: the missing declaration of `dct:modified` as an annotation property, and a provenance predicate that was an object property with `owl:sameAs` as its value. `evidenceProperty` is now annotation metadata, preserving identical RDF source triples and SPARQL matching while avoiding reserved vocabulary being interpreted as a domain individual. Its former object-property domain axiom is removed; protection-evidence records retain their explicit types.
+
+Run `python scripts/check_owl_profile.py` with installed Protégé and a JDK to independently check the complete entity export with OWL API's OWL2DLProfile. The result is stored separately in `results/validation/owlapi_profile.json` with the exact checked file hash. The fast structural check in `python -m kisan validate` remains a partial check. Full OWL2-DL conformance, HermiT consistency and SHACL conformance are distinct checks.

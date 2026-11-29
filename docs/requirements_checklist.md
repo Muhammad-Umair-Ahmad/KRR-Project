@@ -19,7 +19,7 @@ This checklist describes verifiable repository evidence; it is not a claim of fi
 | Ten original CQs, same model/settings A/B | `eval/questions.yaml`; `results/eval/<model>/questions` | Actual execution recorded; final human verdicts pending |
 | Additional pitch-facing experiment | `eval/extended_questions.yaml` | Separate from original CQ experiment; historical runs labelled |
 | At least 3 current explainability examples | `python -m kisan explain`; outputs contain facts, rules and model text | Four current examples generated with actual rule premises; team review pending |
-| Protégé/HermiT consistency | `ontology/kisan_zindabad_with_data.owl`, current validation summary | Local HermiT consistent; user should also inspect in Protégé |
+| Protégé/HermiT consistency | `ontology/kisan_zindabad_with_data.owl`, current validation summary | Full OWL2-DL profile + HermiT pass; initial native Protégé classification verified; rerun current file after reload |
 | GraphDB independent execution | `scripts/graphdb.py`, `config/graphdb.ttl` | GraphDB 11.5.1 starts; creation blocked by low disk space; current import/viva still required |
 | Consolidated final PDF with captioned actual screenshots | Historical Iteration 1 reports retained | Final two-iteration report and screenshots still to prepare |
 | GitHub access, member usernames and representative commits | Origin URL found; historical team split retained | Member verification and instructor access pending; no fabricated history |

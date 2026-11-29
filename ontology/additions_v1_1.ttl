@@ -14,6 +14,8 @@ kz: owl:versionInfo "1.1.0" ;
     owl:priorVersion <https://w3id.org/kisan-zindabad/ontology/1.0.0> ;
     dct:modified "2026-11-24" .
 
+dct:modified a owl:AnnotationProperty .
+
 # ---------------- crop categories (fix 4) ----------------
 kz:PulseCrop a owl:Class ; rdfs:label "Pulse crop"@en ; rdfs:subClassOf kz:Crop ;
     rdfs:comment "Grain legume crop, e.g. chickpea, lentil, mung bean (workbook sheet PULSES)."@en .
@@ -75,7 +77,8 @@ kz:hasActiveIngredient a owl:ObjectProperty ; rdfs:label "has active ingredient"
 kz:applicableAtStage a owl:ObjectProperty ; rdfs:label "applicable at stage"@en ;
     rdfs:domain kz:ControlMeasure ; rdfs:range kz:GrowthStage .
 kz:evidenceSubject a owl:ObjectProperty ; rdfs:label "evidence subject"@en ; rdfs:domain kz:ProtectionEvidence .
-kz:evidenceProperty a owl:ObjectProperty ; rdfs:label "evidence property"@en ; rdfs:domain kz:ProtectionEvidence .
+kz:evidenceProperty a owl:AnnotationProperty ; rdfs:label "evidence property"@en ;
+    rdfs:comment "Provenance metadata identifying the predicate of a supported statement. Annotation values may refer to vocabulary IRIs such as owl:sameAs without asserting that they are domain individuals."@en .
 kz:evidenceObject a owl:ObjectProperty ; rdfs:label "evidence object"@en ; rdfs:domain kz:ProtectionEvidence .
 kz:evidencePage a owl:ObjectProperty ; rdfs:label "evidence page"@en ;
     rdfs:domain kz:ProtectionEvidence ; rdfs:range kz:DocumentPage .

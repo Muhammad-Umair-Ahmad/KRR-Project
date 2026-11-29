@@ -9,6 +9,7 @@ model and original competency questions open. Allow time for the instructor's qu
 ```bash
 source .venv/bin/activate
 python -m kisan validate
+python scripts/check_owl_profile.py  # full OWL2-DL profile; installed Protégé + JDK
 python -m kisan reason
 python -m kisan queries
 python scripts/demo_preflight.py
@@ -57,7 +58,7 @@ See `results/demo/graphdb_status.json`. No current GraphDB import has passed yet
    `Crop Calendar Data`, row 3. Show Wheat, bread / Upland Balochistan / start 15 September /
    end 30 November / 110 kg/ha. Compare `results/demo/source_trace.ttl`: the planting-window IRI,
    its crop, zone, typed date literals, `rawRow`, `sourceRow` and `recordOf` source. The full
-   instance graph has 312,852 triples; the ontology adds 838. The small trace is an excerpt.
+   instance graph has 312,852 triples; the ontology adds 839. The small trace is an excerpt.
 4. **Live SPARQL.** Run the examples below in GraphDB, changing a label or date when asked.
    Keep all 29 files in `sparql/queries` available. Show the actual bindings, not only a screenshot.
 5. **Fresh reasoning and three inferred facts.** Run `python scripts/demo_preflight.py` live.

@@ -1,11 +1,11 @@
 {
-  "explicit_triples": 199413,
+  "explicit_triples": 199414,
   "inferred_triples": 62104,
   "rounds": 3,
   "by_rule": {
     "rdfs9-subclass": 30733,
-    "owl-inverse": 4216,
     "rdfs7-subproperty": 23012,
+    "owl-inverse": 4216,
     "rdfs3-range": 1369,
     "owl-sameas": 15,
     "owl-transitive": 16,
@@ -42,5 +42,5 @@
   "disjointness_violation_count": 0,
   "functional_violations": [],
   "functional_violation_count": 0,
-  "seconds": 7.1
+  "seconds": 6.4
 }

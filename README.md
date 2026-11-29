@@ -112,7 +112,7 @@ python scripts/audit_app.py      # declared farmer-question sample; retrieval co
 
 The recovered ingestion runs in a temporary directory, retaining the v1.0 graph and source audit. Its
 rebuild was checked against the previous snapshot: 308,064 triples, with no added or missing triples.
-The current graph contains 312,852 explicit instance triples; the app loads 199,413 structured/schema
+The current graph contains 312,852 explicit instance triples; the app loads 199,414 structured/schema
 triples and 62,104 inferred triples. It includes 99 crops, 1,346 varieties, 1,267 variety records, 102 calendar
 windows, 17 zones, 429 PDF passages and 25,410 unvalidated Q&A records.
 

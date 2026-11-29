@@ -1,0 +1,8 @@
+{
+  "checked_at_utc": "2026-11-29T11:47:19.072150+00:00",
+  "ontology": "ontology/kisan_zindabad.owl",
+  "ontology_sha256": "3a625ca87a27dbf16cf467acd21fd5dd795e2e3bfc81cc286e6592a2a20404dc",
+  "checker": "Prot\u00e9g\u00e9 bundled OWL API OWL2DLProfile",
+  "in_profile": true,
+  "violations": 0
+}

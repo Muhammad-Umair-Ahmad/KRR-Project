@@ -1,0 +1,45 @@
+{
+  "checked_date": "2026-11-29",
+  "instance_triples": 312852,
+  "schema_triples": 839,
+  "entity_export_triples": 38223,
+  "schema_owl_matches_turtle": true,
+  "entity_export_matches_expected_projection": true,
+  "recordOf_targets_resolve_to_SourceDocument": true,
+  "wasDerivedFrom_targets": "All resolve to source documents or actual DocumentPage nodes; page-level provenance is intentional.",
+  "owl_imports": [],
+  "validation": {
+    "shacl_conforms": true,
+    "hermit_consistent": true,
+    "unsatisfiable_classes": 0,
+    "full_owl2_dl_profile": true,
+    "owl2_dl_profile_violations": 0,
+    "backend_tests_passed": 112,
+    "sparql_files_executed": 29,
+    "query_result_sets_unchanged": true,
+    "inferred_delta_unchanged": true,
+    "schema_only_full_owl2_dl_profile": true,
+    "object_properties": 61
+  },
+  "fixes": [
+    "Declare dct:modified as owl:AnnotationProperty.",
+    "Model evidenceProperty as annotation metadata; remove its object-property domain axiom."
+  ],
+  "protege": {
+    "version": "5.6.9",
+    "hermit_version": "1.4.3.456",
+    "initial_export_opened": true,
+    "initial_native_classification_completed_ms": 3116,
+    "corrected_export_reload_attempted": true,
+    "corrected_native_reclassification": "Unverified: native UI inspection timed out after reload. Corrected export independently passes HermiT and OWL API.",
+    "optional_startup_plugin_warnings": [
+      "SWRLTab",
+      "Factplusplus"
+    ],
+    "installation_settings_changed": false
+  },
+  "remaining_blockers": [
+    "GraphDB current import still blocked by critical low disk space.",
+    "Reopen corrected entity export and rerun desktop HermiT before live demo."
+  ]
+}

@@ -1,0 +1,5 @@
+file=/Users/muhammadumairahmad/Desktop/Masala/Codes/WEB/Sem 5/Projects/KRR Project/Kisan_Zindabad/ontology/kisan_zindabad_with_data.owl
+classes=55
+individuals=4788
+owl2_dl_profile=true
+violations=0

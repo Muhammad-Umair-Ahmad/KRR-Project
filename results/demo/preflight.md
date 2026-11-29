@@ -1,7 +1,7 @@
 # Current runnable KRR evidence
 
-Full explicit instance graph: **312,852 triples**; ontology: **838 triples**.
-Structured reasoner input: **199,413**; freshly derived delta: **62,104**.
+Full explicit instance graph: **312,852 triples**; ontology: **839 triples**.
+Structured reasoner input: **199,414**; freshly derived delta: **62,104**.
 Counts use different graph projections. A stored source assertion is not automatically agricultural truth.
 
 ## Source to RDF
@@ -25,11 +25,11 @@ Inspect `<https://w3id.org/kisan-zindabad/resource/calendar/row-0003>`, its `raw
     - STORED: `<https://w3id.org/kisan-zindabad/resource/variety-record/wheat-180-79d0d86477> <https://w3id.org/kisan-zindabad/ontology/describesVariety> <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-16c038-de87809c0b>`
     - STORED: `<https://w3id.org/kisan-zindabad/ontology/describedBy> <http://www.w3.org/2002/07/owl#inverseOf> <https://w3id.org/kisan-zindabad/ontology/describesVariety>`
   - STORED: `<https://w3id.org/kisan-zindabad/resource/variety-record/wheat-180-79d0d86477> <https://w3id.org/kisan-zindabad/ontology/bredBy> <https://w3id.org/kisan-zindabad/resource/organization/bari-chakwal-05958fd12d>`
-  - STORED: `<https://w3id.org/kisan-zindabad/ontology/varietyBredBy> <http://www.w3.org/2002/07/owl#propertyChainAxiom> _:n878c0835be344dad871e36eeb9f77c12b5`
-  - STORED: `_:n878c0835be344dad871e36eeb9f77c12b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/kisan-zindabad/ontology/describedBy>`
-  - STORED: `_:n878c0835be344dad871e36eeb9f77c12b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n878c0835be344dad871e36eeb9f77c12b6`
-  - STORED: `_:n878c0835be344dad871e36eeb9f77c12b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/kisan-zindabad/ontology/bredBy>`
-  - STORED: `_:n878c0835be344dad871e36eeb9f77c12b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil>`
+  - STORED: `<https://w3id.org/kisan-zindabad/ontology/varietyBredBy> <http://www.w3.org/2002/07/owl#propertyChainAxiom> _:naf58c09ebf274d669edc268db78f3e40b5`
+  - STORED: `_:naf58c09ebf274d669edc268db78f3e40b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/kisan-zindabad/ontology/describedBy>`
+  - STORED: `_:naf58c09ebf274d669edc268db78f3e40b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:naf58c09ebf274d669edc268db78f3e40b6`
+  - STORED: `_:naf58c09ebf274d669edc268db78f3e40b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/kisan-zindabad/ontology/bredBy>`
+  - STORED: `_:naf58c09ebf274d669edc268db78f3e40b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil>`
 
 Every derived conclusion above is absent from the full explicit graph and has recursively checked premises.
 This is the project rule subset, not a complete OWL 2 RL reasoner. HermiT validation scope is recorded in preflight.json.

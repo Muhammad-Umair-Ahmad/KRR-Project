@@ -37,8 +37,8 @@ This conservative mechanism is not a general semantic-entailment checker.
 ## Executed verification
 
 - Raw ingestion previously reproduced the original 308,064 triples exactly; six raw sources are retained.
-- Current full build: 312,852 explicit instance triples, 199,413 application structured/schema triples,
-  62,104 inferred triples, 55 classes, 62 object properties and 100 datatype properties.
+- Current full build: 312,852 explicit instance triples, 199,414 application structured/schema triples,
+  62,104 inferred triples, 55 classes, 61 object properties and 100 datatype properties.
 - SHACL conforms; HermiT reports consistency and no unsatisfiable classes; zero disjointness/functional
   violations. Dates use OWL-compatible dateTime, with source-check day precision encoded at midnight.
 - All 27 SPARQL queries ran with inference off/on; TransE ran across three seeds with baselines.
@@ -129,3 +129,10 @@ Current checks pass 108 backend tests, 50 frontend tests and the production Type
 Fresh SHACL and entity-level HermiT checks pass; the reasoner regenerates 62,104 inferred triples. All 29 SPARQL files execute, with explicit/inferred results refreshed (the runtime trace query intentionally needs a separate decision graph). `scripts/demo_preflight.py` validates a raw workbook hash and date/rate cell mapping, inventories the current TBox, and recursively checks three derivations down to explicit premises. The current model and live demo sequence are in `docs/krr_model.md` and `docs/demo_script.md`.
 
 GraphDB Desktop 11.5.1 now starts, but repository creation is blocked by its critical low-disk-space guard (3.7%, about 16 GB free). No current import or GraphDB query pass is claimed. Existing unrelated repositories were not replaced and disk protection remains enabled. The comparison review in `results/demo/comparison_review.md` discusses all ten saved answers and specific errors, while preserving the original results and pending team verdicts. That historical comparison lacks revision fingerprints and should not be presented as a newly executed run of today's code.
+
+
+## Protégé and full OWL profile check — 29 November 2026
+
+The actual Protégé 5.6.9 desktop opened the entity export and completed HermiT 1.4.3.456 classification (native log: 3,116 ms, reasoner active). The stricter OWL API OWL2DLProfile checker then detected a missing `dct:modified` annotation declaration and reserved `owl:sameAs` being used as an object-property value in predicate-provenance metadata. Both are corrected: `evidenceProperty` is now an annotation property, and the missing declaration is present. Source instance triples and all 29 query result sets remain unchanged. The rebuilt entity export passes full OWL2-DL profile checking with zero violations, HermiT consistency with no unsatisfiable classes, and SHACL. All 112 backend tests pass.
+
+The corrected model has 55 classes, 61 object properties and 100 datatype properties; annotation metadata is counted separately. The desktop reload was attempted, but subsequent UI automation timed out; corrected-revision desktop reclassification is not claimed. Reopen the current entity OWL file and run HermiT in Protégé before the live viva. Optional local SWRLTab and Fact++ plugins reported startup failures; neither is required by this project's HermiT/RDFLib workflow. No global plugin settings were changed.

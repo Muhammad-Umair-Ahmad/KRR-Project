@@ -44863,9 +44863,9 @@
     <rdfs:label>ORISUN-741</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/ontology/evidenceProperty">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
     <rdfs:label xml:lang="en">evidence property</rdfs:label>
-    <rdfs:domain rdf:resource="https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence"/>
+    <rdfs:comment xml:lang="en">Provenance metadata identifying the predicate of a supported statement. Annotation values may refer to vocabulary IRIs such as owl:sameAs without asserting that they are domain individuals.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-rapeseed-and-mustard-2758b86-2ec03a0397">
     <rdf:type rdf:resource="https://w3id.org/kisan-zindabad/ontology/SeedVariety"/>
@@ -45612,6 +45612,9 @@
     <rdfs:label xml:lang="en">Crop investigation case</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#altLabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/modified">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
 </rdf:RDF>

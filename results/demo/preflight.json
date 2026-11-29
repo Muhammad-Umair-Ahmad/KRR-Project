@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-11-29T11:35:59.533363+00:00",
-  "audited_commit": "92e7a57e55456c4d5920eafde160e26f8fa11a83",
+  "checked_at_utc": "2026-11-29T11:45:06.304689+00:00",
+  "audited_commit": "d448b2126821c1d07a58e35c2fece1ef68d6586f",
   "full_instance_triples": 312852,
-  "ontology_triples": 838,
-  "full_explicit_union_triples": 313690,
-  "reasoner_structured_explicit_triples": 199413,
+  "ontology_triples": 839,
+  "full_explicit_union_triples": 313691,
+  "reasoner_structured_explicit_triples": 199414,
   "reasoner_inferred_delta_triples": 62104,
   "count_note": "Full instances include long text. The app/reasoner uses a structured projection; counts have different scopes.",
   "schema": {
@@ -88,7 +88,6 @@
       "https://w3id.org/kisan-zindabad/ontology/describesVariety",
       "https://w3id.org/kisan-zindabad/ontology/evidenceObject",
       "https://w3id.org/kisan-zindabad/ontology/evidencePage",
-      "https://w3id.org/kisan-zindabad/ontology/evidenceProperty",
       "https://w3id.org/kisan-zindabad/ontology/evidenceSubject",
       "https://w3id.org/kisan-zindabad/ontology/forContext",
       "https://w3id.org/kisan-zindabad/ontology/forCrop",
@@ -389,13 +388,13 @@
           "triple": [
             "<https://w3id.org/kisan-zindabad/ontology/varietyBredBy>",
             "<http://www.w3.org/2002/07/owl#propertyChainAxiom>",
-            "_:n878c0835be344dad871e36eeb9f77c12b5"
+            "_:naf58c09ebf274d669edc268db78f3e40b5"
           ],
           "explicit": true
         },
         {
           "triple": [
-            "_:n878c0835be344dad871e36eeb9f77c12b5",
+            "_:naf58c09ebf274d669edc268db78f3e40b5",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#first>",
             "<https://w3id.org/kisan-zindabad/ontology/describedBy>"
           ],
@@ -403,15 +402,15 @@
         },
         {
           "triple": [
-            "_:n878c0835be344dad871e36eeb9f77c12b5",
+            "_:naf58c09ebf274d669edc268db78f3e40b5",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#rest>",
-            "_:n878c0835be344dad871e36eeb9f77c12b6"
+            "_:naf58c09ebf274d669edc268db78f3e40b6"
           ],
           "explicit": true
         },
         {
           "triple": [
-            "_:n878c0835be344dad871e36eeb9f77c12b6",
+            "_:naf58c09ebf274d669edc268db78f3e40b6",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#first>",
             "<https://w3id.org/kisan-zindabad/ontology/bredBy>"
           ],
@@ -419,7 +418,7 @@
         },
         {
           "triple": [
-            "_:n878c0835be344dad871e36eeb9f77c12b6",
+            "_:naf58c09ebf274d669edc268db78f3e40b6",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#rest>",
             "<http://www.w3.org/1999/02/22-rdf-syntax-ns#nil>"
           ],
@@ -434,14 +433,14 @@
     "functional_check_scope": "Multiple distinct RDF values flagged for review; object-property multiplicity alone is not an OWL inconsistency under no unique-name assumption.",
     "functional_properties_are_simple": true,
     "non_simple_functional": [],
-    "with_data_triples": 38222,
+    "with_data_triples": 38223,
     "hermit_consistent": true,
     "hermit_unsatisfiable_classes": [],
-    "hermit_seconds": 2.0,
+    "hermit_seconds": 1.9,
     "individuals": 3419,
     "classes": 55,
     "shacl_conforms": true,
-    "shacl_seconds": 28.3,
+    "shacl_seconds": 30.3,
     "disjointness_violations": 0,
     "functional_violations": 0
   }

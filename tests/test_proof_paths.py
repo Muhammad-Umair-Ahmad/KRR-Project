@@ -6,6 +6,16 @@ from rdflib.namespace import RDF, RDFS, OWL
 from kisan.reasoning.symbolic import Reasoner
 
 
+def test_predicate_provenance_is_annotation_metadata_not_an_owl_individual():
+    from kisan.common import KZ, ONTOLOGY_TTL, load_graph
+    from rdflib import URIRef
+    onto = load_graph(ONTOLOGY_TTL)
+    assert (KZ.evidenceProperty, RDF.type, OWL.AnnotationProperty) in onto
+    assert (KZ.evidenceProperty, RDF.type, OWL.ObjectProperty) not in onto
+    assert not list(onto.objects(KZ.evidenceProperty, RDFS.domain))
+    assert (URIRef('http://purl.org/dc/terms/modified'), RDF.type, OWL.AnnotationProperty) in onto
+
+
 def test_proofs_use_real_subclass_inverse_and_chain_axioms():
     n = Namespace("urn:proof-test:")
     onto, data = Graph(), Graph()
