@@ -228,6 +228,7 @@ async def inspect_image(sid: str, file: UploadFile = File(...)):
         return prediction
     except KeyError:raise HTTPException(404,'Session not found; start a new farm session.')
     except ValueError as exc:raise HTTPException(422,str(exc))
+    except RuntimeError:raise HTTPException(503,'The photo model could not run. Reinstall the pinned weights or continue with text investigation.')
     except (ImportError,FileNotFoundError):raise HTTPException(503,'Photo model unavailable. Run python scripts/fetch_crop_model.py and install the image extra. Text investigations remain available.')
     finally:await file.close()
 

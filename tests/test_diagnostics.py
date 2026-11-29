@@ -84,6 +84,7 @@ def test_observations_hypotheses_and_predictions_remain_distinct_rdf(engine):
  r=engine.evaluate('Investigate symptoms',FarmContext(crop='Tomato',symptoms=['brown leaf spots'],absent_symptoms=['white growth underneath']),image=image)
  g=Graph().parse(data=r['trace_ttl'],format='turtle')
  assert len(set(g.subjects(RDF.type,KZ.Observation)))==2
+ assert all('.' not in str(value).split('T')[-1] for value in g.objects(None,KZ.recordedAt))
  assert list(g.subjects(RDF.type,KZ.DiagnosticHypothesis)) and list(g.subjects(RDF.type,KZ.ImagePrediction))
  conforms,_,report=validate(g,shacl_graph=load_graph(SHAPES_TTL),ont_graph=load_graph(ONTOLOGY_TTL),inference='rdfs')
  assert conforms,report

@@ -1,0 +1,151 @@
+{
+  "pages_http": {
+    "/": 200,
+    "/chat": 200,
+    "/explorer": 200,
+    "/static/farm.js": 200,
+    "/static/lab.js": 200,
+    "/static/lab.css": 200,
+    "/api/options": 200,
+    "/api/graph": 200
+  },
+  "classes": {
+    "Crop": 99,
+    "SeedVariety": 1346,
+    "VarietyRecord": 1267,
+    "PlantingWindow": 102,
+    "AgroEcologicalZone": 17,
+    "Province": 7,
+    "Organization": 321,
+    "Disease": 40,
+    "Pest": 9,
+    "Pathogen": 4,
+    "QAPair": 25410,
+    "DocumentChunk": 429,
+    "SourceDocument": 26,
+    "AbioticDisorder": 1,
+    "ProtectionEvidence": 61,
+    "AdvisoryClaim": 80,
+    "TreatmentAuthorization": 0
+  },
+  "stats": {
+    "explicit_triples": 199413,
+    "inferred_triples": 62104,
+    "text_passages": 25839,
+    "load_seconds": 3.7
+  },
+  "validation": {
+    "validation_scope": "SHACL on full explicit instances; HermiT on entity-level export excluding text records.",
+    "owl_profile_check_scope": "Partial structural check for non-simple functional properties; not a complete OWL 2 DL profile checker.",
+    "functional_check_scope": "Multiple distinct RDF values flagged for review; object-property multiplicity alone is not an OWL inconsistency under no unique-name assumption.",
+    "functional_properties_are_simple": true,
+    "non_simple_functional": [],
+    "with_data_triples": 38222,
+    "hermit_consistent": true,
+    "hermit_unsatisfiable_classes": [],
+    "hermit_seconds": 2.0,
+    "individuals": 3419,
+    "classes": 55,
+    "shacl_conforms": true,
+    "shacl_seconds": 33.6,
+    "disjointness_violations": 0,
+    "functional_violations": 0
+  },
+  "diagnostic_evaluation": {
+    "cases": 46,
+    "fixture_agreement": 1.0,
+    "by_category": {
+      "clarification": {
+        "cases": 2,
+        "fixture_agreement": 1.0
+      },
+      "combined": {
+        "cases": 2,
+        "fixture_agreement": 1.0
+      },
+      "image_only": {
+        "cases": 3,
+        "fixture_agreement": 1.0
+      },
+      "negative": {
+        "cases": 4,
+        "fixture_agreement": 1.0
+      },
+      "part": {
+        "cases": 1,
+        "fixture_agreement": 1.0
+      },
+      "referral": {
+        "cases": 1,
+        "fixture_agreement": 1.0
+      },
+      "roman": {
+        "cases": 5,
+        "fixture_agreement": 1.0
+      },
+      "text": {
+        "cases": 21,
+        "fixture_agreement": 1.0
+      },
+      "unknown": {
+        "cases": 1,
+        "fixture_agreement": 1.0
+      },
+      "unsupported": {
+        "cases": 5,
+        "fixture_agreement": 1.0
+      },
+      "urdu": {
+        "cases": 1,
+        "fixture_agreement": 1.0
+      }
+    },
+    "failed": [],
+    "limitations": "Authored regression fixtures. Image-only and combined categories inject model-output fixtures to test reasoning integration, not image-model accuracy. No independent agronomic review or field-image evaluation has been completed."
+  },
+  "farmer_journeys": {
+    "question_set": "farmer_journeys",
+    "cases": 30,
+    "fixture_agreement": 1.0,
+    "retrieval": {
+      "cases_with_candidates": 15,
+      "cases_with_follow_up": 17
+    },
+    "citation_integrity": 1.0,
+    "candidate_evidence_coverage": 1.0,
+    "provenance_locator_coverage": 1.0,
+    "completeness_by_status": {
+      "complete": 5,
+      "insufficient": 6,
+      "needs_clarification": 9,
+      "partial": 10
+    },
+    "refusal_fixture_agreement": 1.0,
+    "agronomic_correctness": "Independent agronomist review pending; fixture agreement is not a clinical or field accuracy estimate.",
+    "llm_semantic_entailment": "Not measured by this deterministic benchmark. Use the original comparative LLM experiment and manual review.",
+    "limitations": "Authored regression scenarios, not a random or held-out sample. Unknown data is not a negative agronomic fact."
+  },
+  "runtime_trace_hermit_consistent": true,
+  "runtime_trace_sparql_rows": 4,
+  "frontend_tests_passed": 48,
+  "backend_tests_passed": 105,
+  "production_build": "passed; existing lazy 3D chunk-size warning",
+  "roman_urdu_negative_followup": true,
+  "photo_runtime_smoke": {
+    "input": "synthetic solid-color JPEG; not accuracy evaluation",
+    "status": "uncertain",
+    "revision": "039a76b89e7caa1cf315b9637aaaa64bf238fbe5",
+    "score": 0.8196277618408203
+  },
+  "browser_checks": {
+    "method": "native Chrome accessibility API because browser connector unavailable",
+    "verified": [
+      "chat desktop layout initial inspection",
+      "Roman Urdu language selection",
+      "Tomato brown-spots question",
+      "multiple possible causes and citations",
+      "Nahi recorded; next question changed"
+    ],
+    "limits": "Full research-page visual inspection, mobile/device ergonomics and field-image accuracy remain unverified."
+  }
+}

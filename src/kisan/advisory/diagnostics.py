@@ -125,7 +125,7 @@ def trace_case(g,r,decision):
  for i,obs in enumerate(r.get('diagnostic_case',{}).get('observations',[])):
   n=URIRef(str(decision)+f':observation:{i}');g.add((n,RDF.type,KZ.Observation));g.add((case,KZ.hasObservation,n));g.add((n,KZ.observationText,Literal(obs['symptom'])));g.add((n,KZ.observationState,Literal(obs['state'])));g.add((n,KZ.evidenceStatus,Literal('user-provided')))
   if obs.get('symptom_uri'):g.add((n,KZ.observedSymptom,URIRef(obs['symptom_uri'])))
-  g.add((n,KZ.recordedAt,Literal(datetime.now(timezone.utc),datatype=XSD.dateTime)))
+  g.add((n,KZ.recordedAt,Literal(datetime.now(timezone.utc).replace(microsecond=0).isoformat(),datatype=XSD.dateTime)))
  for i,c in enumerate(r['candidates']):
   n=URIRef(str(decision)+f':hypothesis:{i}');g.add((n,RDF.type,KZ.DiagnosticHypothesis));g.add((decision,KZ.hasHypothesis,n));g.add((n,KZ.hypothesisLabel,Literal(c['name'])));g.add((n,KZ.matchScore,Literal(c['match_score'],datatype=XSD.decimal)));g.add((n,KZ.evidenceStatus,Literal('suspected')))
   if c.get('problem_uri'):g.add((n,KZ.proposedProblem,URIRef(c['problem_uri'])))

@@ -50,6 +50,7 @@ export function useAdvisor() {
       if(patch.crop!==undefined&&patch.crop!==context.crop)value={...value,variety:'',stage:'',plant_part:'',symptoms:[],absent_symptoms:[],uncertain_symptoms:[],onset:'',crop_age:'',spread:'unknown',severity:'unknown',problem:'',resistance_target:'',...patch};
       const id=await persist(value);
       const result=await api<Decision>('/api/ask',{question:question.trim(),session_id:id,mode:'grounded',generate_explanation:generate});
+      if(result.context.case_id!==context.case_id)setImage(null);
       setContext(result.context);setCases(previous=>[result.context,...previous.filter(c=>c.case_id!==result.context.case_id&&(c.crop||c.field_name||c.symptoms.length))]);setTurns(previous=>[...previous,{turn_id:result.turn_id,question:question.trim(),result,created_at:new Date().toISOString()}]);
       return true;
     }catch(err){setError(err instanceof Error?err.message:'Your question could not be answered. Try again.');return false;}

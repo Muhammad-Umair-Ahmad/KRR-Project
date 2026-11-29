@@ -37,12 +37,12 @@ This conservative mechanism is not a general semantic-entailment checker.
 ## Executed verification
 
 - Raw ingestion previously reproduced the original 308,064 triples exactly; six raw sources are retained.
-- Current full build: 312,831 explicit instance triples, 199,392 application structured/schema triples,
-  62,102 inferred triples, 55 classes, 62 object properties and 100 datatype properties.
+- Current full build: 312,852 explicit instance triples, 199,413 application structured/schema triples,
+  62,104 inferred triples, 55 classes, 62 object properties and 100 datatype properties.
 - SHACL conforms; HermiT reports consistency and no unsatisfiable classes; zero disjointness/functional
   violations. Dates use OWL-compatible dateTime, with source-check day precision encoded at midnight.
 - All 27 SPARQL queries ran with inference off/on; TransE ran across three seeds with baselines.
-- 104 backend tests pass, including connected sessions, source-backed decisions, conflicts, maturity/conversion,
+- 105 backend tests pass, including connected sessions, source-backed decisions, conflicts, maturity/conversion,
   incomplete authorizations, negated symptoms, conservative model rendering and RDF export ownership.
 - Actual localhost HTTP journey and Streamlit AppTest passed; audit JSONs are in `results/audit/`.
   Browser visual QA remains unavailable because the computer-use browser host is unavailable.
@@ -82,7 +82,7 @@ manual chapter controls. A WebGL failure displays accessible text with access to
 
 The complete model contains 13,184 triangles including every particle instance. Headless tests mount the
 actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Forty-eight
-frontend regression tests and 104 backend tests pass. Production TypeScript/Vite build and HTTP checks
+frontend regression tests and 105 backend tests pass. Production TypeScript/Vite build and HTTP checks
 pass. Visual browser inspection, shader appearance and Android FPS remain unverified because the
 browser host is unavailable. The research workspace stays at `/explorer`. No sample answers are faked.
 See `web/frontend/README.md` for component boundaries, setup and verification limits.
@@ -110,7 +110,7 @@ The research lab now shares the full-screen sidebar/navigation pattern with the 
 remain functional, while the overview distinguishes live inventory from saved validation, inference,
 farmer-journey fixtures, TransE rankings and LLM comparison scores. Supporting report text is enlarged,
 mobile navigation uses a native dialog, and vertical keyboard tabs are supported. The current checks
-pass 48 frontend tests, 104 backend tests and the production build. API/asset verification is recorded
+pass 48 frontend tests, 105 backend tests and the production build. API/asset verification is recorded
 in `results/audit/research_lab.json`; browser/device visual verification remains unavailable.
 
 
