@@ -26,7 +26,7 @@ def export(output: Path, repository: str):
     loaded = Graph().parse(target, format='turtle')
     if len(loaded) != len(graph) or not isomorphic(graph, loaded):
         raise AssertionError('Export did not round-trip as the complete source graph.')
-    config = (ROOT / 'config/graphdb.ttl').read_text().replace('kisan-zindabad-iteration2', repository)
+    config = (ROOT / 'config/graphdb.ttl').read_text().replace('rep:repositoryID "kisan-zindabad"', f'rep:repositoryID "{repository}"')
     (output / 'repository-config.ttl').write_text(config)
     manifest = {
         'rdf_file': target.name, 'format': 'text/turtle', 'repository': repository,

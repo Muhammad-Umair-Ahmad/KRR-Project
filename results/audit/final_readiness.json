@@ -1,0 +1,1265 @@
+{
+  "health": {
+    "ok": true,
+    "llm": "ollama:qwen2.5-coder:3b",
+    "llm_status": {
+      "ready": true,
+      "detail": "Model available."
+    },
+    "explicit_triples": 199414,
+    "inferred_triples": 62104,
+    "text_passages": 25839,
+    "load_seconds": 4.0
+  },
+  "potato_question": {
+    "decision_id": "66aefbf105164313ae1ea9e66d8f843b",
+    "question": "why does my my potato leaves turing yellow with holes",
+    "context": {
+      "province": "Punjab",
+      "zone": "Central Punjab",
+      "district": "",
+      "date": "",
+      "planning_month": "",
+      "crop": "Potato",
+      "variety": "",
+      "irrigation": "unknown",
+      "stage": "",
+      "plant_part": "leaf",
+      "case_id": "ab72f5e364a54d478a8fdbe13bd8bd8b",
+      "field_name": "",
+      "language": "en",
+      "onset": "",
+      "crop_age": "",
+      "spread": "unknown",
+      "severity": "unknown",
+      "absent_symptoms": [],
+      "uncertain_symptoms": [],
+      "symptoms": [
+        "yellow leaves",
+        "holes in leaves"
+      ],
+      "problem": "",
+      "resistance_target": "",
+      "soil_test": false,
+      "units": "source"
+    },
+    "intent": "diagnose",
+    "status": "partial",
+    "candidates": [
+      {
+        "name": "blackleg",
+        "state": "possible",
+        "rule": "DX-02",
+        "reason": "1 supporting observation(s); 0 contradicting or absent association(s). Evidence-match score 1; not a probability.",
+        "evidence_ids": [
+          "E2"
+        ],
+        "criteria": [
+          {
+            "name": "yellow leaves",
+            "state": "observed_match"
+          }
+        ],
+        "limitations": [
+          "This is a differential possibility, not a confirmed diagnosis or a calibrated probability.",
+          "An absent associated symptom weakens a match; it does not prove that the disease is impossible."
+        ],
+        "problem_uri": "https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7",
+        "match_score": 1.0,
+        "supporting": [
+          "yellow leaves"
+        ],
+        "contradicting": [],
+        "missing": [
+          "black stem base",
+          "leaf curling",
+          "stunted growth"
+        ],
+        "image_support": false
+      },
+      {
+        "name": "early blight",
+        "state": "possible",
+        "rule": "DX-02",
+        "reason": "1 supporting observation(s); 0 contradicting or absent association(s). Evidence-match score 1; not a probability.",
+        "evidence_ids": [
+          "E1"
+        ],
+        "criteria": [
+          {
+            "name": "yellow leaves",
+            "state": "observed_match"
+          }
+        ],
+        "limitations": [
+          "This is a differential possibility, not a confirmed diagnosis or a calibrated probability.",
+          "An absent associated symptom weakens a match; it does not prove that the disease is impossible."
+        ],
+        "problem_uri": "https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6",
+        "match_score": 1.0,
+        "supporting": [
+          "yellow leaves"
+        ],
+        "contradicting": [],
+        "missing": [
+          "brown leaf spots",
+          "concentric rings",
+          "older leaves affected"
+        ],
+        "image_support": false
+      }
+    ],
+    "excluded": [],
+    "unknown": [],
+    "conflicts": [],
+    "evidence": [
+      {
+        "id": "E1",
+        "statement": "Leaves affected by early blight may yellow as disease progresses.",
+        "kind": "inferred",
+        "source": "UC IPM: Potato Early Blight",
+        "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/early-blight/",
+        "locator": "Symptoms and Signs",
+        "edition": "undated web edition",
+        "checked_on": "2026-11-29T00:00:00",
+        "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+        "rule": "rdfs9-subclass",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/claimKey",
+            "potato/symptom/early blight/yellow leaves",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "http://www.w3.org/ns/prov#wasDerivedFrom",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/plantPart",
+            "leaf",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/excerpt",
+            "Paraphrase: Leaves affected by early blight may yellow as disease progresses.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/claimScope",
+            "general",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+            "Symptoms and Signs",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/claimText",
+            "Leaves affected by early blight may yellow as disease progresses.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+            "1",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/claimType",
+            "symptom",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+            "source-checked",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/claimSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+            "supports",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+            "inferred",
+            "rdfs9-subclass"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+            "2026-11-29T00:00:00",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/recordOf",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048",
+            "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+            "https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E2",
+        "statement": "Potato foliage affected by blackleg can become yellow.",
+        "kind": "inferred",
+        "source": "UC IPM: Potato Bacterial Soft Rot and Blackleg",
+        "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/bacterial-soft-rot-and-blackleg/",
+        "locator": "Symptoms and Signs",
+        "edition": "web edition checked 2026-11-29",
+        "checked_on": "2026-11-29T00:00:00",
+        "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+        "rule": "rdfs9-subclass",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/plantPart",
+            "leaf",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+            "supports",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/excerpt",
+            "Paraphrase: Potato foliage affected by blackleg can become yellow.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+            "2026-11-29T00:00:00",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/claimScope",
+            "general",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+            "1",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/recordOf",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/claimText",
+            "Potato foliage affected by blackleg can become yellow.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/claimSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/claimKey",
+            "Potato/symptom/blackleg/yellow leaves",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+            "inferred",
+            "rdfs9-subclass"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "http://www.w3.org/ns/prov#wasDerivedFrom",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+            "Symptoms and Signs",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+            "https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/claimType",
+            "symptom",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070",
+            "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+            "source-checked",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E3",
+        "statement": "Use pathogen-free seed tubers, provide drainage, avoid over-irrigation and eliminate potato volunteers and cull piles.",
+        "kind": "inferred",
+        "source": "UC IPM: Potato Bacterial Soft Rot and Blackleg",
+        "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/bacterial-soft-rot-and-blackleg/",
+        "locator": "Management / Cultural Control",
+        "edition": "web edition checked 2026-11-29",
+        "checked_on": "2026-11-29T00:00:00",
+        "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+        "rule": "rdfs9-subclass",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+            "https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/claimText",
+            "Use pathogen-free seed tubers, provide drainage, avoid over-irrigation and eliminate potato volunteers and cull piles.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+            "source-checked",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+            "Management / Cultural Control",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+            "supports",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+            "inferred",
+            "rdfs9-subclass"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/plantPart",
+            "leaf",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/claimScope",
+            "general",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/claimKey",
+            "Potato/nonchemical/blackleg/management",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/claimType",
+            "nonchemical",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+            "2026-11-29T00:00:00",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "http://www.w3.org/ns/prov#wasDerivedFrom",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/excerpt",
+            "Paraphrase: Use pathogen-free seed tubers, provide drainage, avoid over-irrigation and eliminate potato volunteers and cull piles.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/recordOf",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071",
+            "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+            "1",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E4",
+        "statement": "Maintain suitable growing conditions and record observations during routine crop monitoring.",
+        "kind": "inferred",
+        "source": "UC IPM: Potato Early Blight",
+        "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/early-blight/",
+        "locator": "Management",
+        "edition": "undated web edition",
+        "checked_on": "2026-11-29T00:00:00",
+        "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+        "rule": "rdfs9-subclass",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+            "inferred",
+            "rdfs9-subclass"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/recordOf",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/claimScope",
+            "general",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/claimType",
+            "nonchemical",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+            "2026-11-29T00:00:00",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+            "https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+            "1",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/claimText",
+            "Maintain suitable growing conditions and record observations during routine crop monitoring.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "http://www.w3.org/ns/prov#wasDerivedFrom",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+            "Management",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/claimKey",
+            "potato/nonchemical/early blight/AC060",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/plantPart",
+            "leaf",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+            "source-checked",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+            "supports",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060",
+            "https://w3id.org/kisan-zindabad/ontology/excerpt",
+            "Paraphrase: Maintain suitable growing conditions and record observations during routine crop monitoring.",
+            "explicit",
+            ""
+          ]
+        ]
+      }
+    ],
+    "follow_up": [
+      "Do you see concentric rings?"
+    ],
+    "gaps": [
+      "The loaded crop-specific symptom profiles do not explain these observations: holes in leaves. Do not infer a cause for them from other symptom matches.",
+      "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.",
+      "Some supporting sources are general non-Pakistan references; local applicability has not been established."
+    ],
+    "rules": [
+      {
+        "id": "DX-01",
+        "description": "The crop and observed symptom match a scoped source association; this is a differential possibility, not a diagnosis.",
+        "kind": "application-policy"
+      },
+      {
+        "id": "DX-02",
+        "description": "Rank crop-specific source associations by supporting minus absent/opposing observations; image support adds at most one point. Scores are not probabilities.",
+        "kind": "application-policy"
+      },
+      {
+        "id": "DX-03",
+        "description": "Ask one unanswered symptom question that separates remaining source profiles; do not repeatedly ask an unknown observation.",
+        "kind": "application-policy"
+      }
+    ],
+    "knowledge_state": "inferred",
+    "scope": {
+      "crops": [
+        "Wheat",
+        "Rice",
+        "Cotton"
+      ],
+      "health_crops": [
+        "Wheat",
+        "Rice",
+        "Cotton",
+        "Tomato",
+        "Potato"
+      ],
+      "provinces": [
+        "Punjab",
+        "Sindh"
+      ]
+    },
+    "explanation": {
+      "status": "not_requested",
+      "text": "",
+      "model": "none"
+    },
+    "diagnostic_case": {
+      "id": "ab72f5e364a54d478a8fdbe13bd8bd8b",
+      "field": "",
+      "crop": "Potato",
+      "onset": "",
+      "spread": "unknown",
+      "severity": "unknown",
+      "observations": [
+        {
+          "symptom": "yellow leaves",
+          "state": "present",
+          "origin": "user-provided",
+          "symptom_uri": "https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f"
+        },
+        {
+          "symptom": "holes in leaves",
+          "state": "present",
+          "origin": "user-provided",
+          "symptom_uri": ""
+        }
+      ],
+      "crop_uri": "https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4"
+    },
+    "sparql_queries": [
+      "PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>\nSELECT DISTINCT ?claim WHERE {\n ?claim a kz:AdvisoryClaim ; kz:claimCrop ?crop ; kz:claimType \"symptom\" ;\n        kz:claimDisease ?problem ; kz:claimSymptom ?symptom .\n} ORDER BY ?claim"
+    ],
+    "follow_up_action": {
+      "kind": "symptom",
+      "target": "concentric rings",
+      "question": "Do you see concentric rings?",
+      "options": [
+        "present",
+        "absent",
+        "unknown"
+      ]
+    },
+    "next_steps": [
+      {
+        "for_problem": "blackleg",
+        "text": "Use pathogen-free seed tubers, provide drainage, avoid over-irrigation and eliminate potato volunteers and cull piles.",
+        "evidence_ids": [
+          "E3"
+        ],
+        "scope": "general",
+        "conditional": true
+      },
+      {
+        "for_problem": "early blight",
+        "text": "Maintain suitable growing conditions and record observations during routine crop monitoring.",
+        "evidence_ids": [
+          "E4"
+        ],
+        "scope": "general",
+        "conditional": true
+      }
+    ],
+    "unmatched_observations": [
+      "holes in leaves"
+    ],
+    "answer": "The available graph evidence does not establish a cause for: holes in leaves.\n\nFor the other recorded symptoms, the graph returns these possibilities: blackleg [E2], early blight [E1]. These are not confirmed diagnoses and do not explain every symptom.\n\nPlease provide a clear leaf photo and describe whether the holes have chewed edges or appear where brown patches have dried out.",
+    "language": "en",
+    "trace_ttl": "@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b> a kz:DifferentialAssessment ;\n    kz:appliedRule <urn:kisan:rule:DX-01>,\n        <urn:kisan:rule:DX-02>,\n        <urn:kisan:rule:DX-03> ;\n    kz:decisionStatus \"partial\" ;\n    kz:forContext <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:context> ;\n    kz:hasCase <urn:kisan:case:ab72f5e364a54d478a8fdbe13bd8bd8b> ;\n    kz:hasCriterion <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:criterion:0>,\n        <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:criterion:1> ;\n    kz:hasFollowUp <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:followup> ;\n    kz:hasHypothesis <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:hypothesis:0>,\n        <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:hypothesis:1> .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:E3> a kz:SourceRecord ;\n    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-claim/AC071> ;\n    kz:claimText \"Use pathogen-free seed tubers, provide drainage, avoid over-irrigation and eliminate potato volunteers and cull piles.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;\n    kz:sourceLocator \"Management / Cultural Control\" .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:E4> a kz:SourceRecord ;\n    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-claim/AC060> ;\n    kz:claimText \"Maintain suitable growing conditions and record observations during routine crop monitoring.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;\n    kz:sourceLocator \"Management\" .\n\n<https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> rdfs:label \"Potato\" .\n\n<urn:kisan:case:ab72f5e364a54d478a8fdbe13bd8bd8b> a kz:DiagnosticCase ;\n    kz:caseCrop <https://w3id.org/kisan-zindabad/resource/crop/potato-6d61374da4> ;\n    kz:caseIdentifier \"ab72f5e364a54d478a8fdbe13bd8bd8b\" ;\n    kz:hasObservation <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:observation:0>,\n        <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:observation:1> .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:context> a kz:FarmContext ;\n    kz:contextJSON \"{\\\"absent_symptoms\\\": [], \\\"case_id\\\": \\\"ab72f5e364a54d478a8fdbe13bd8bd8b\\\", \\\"crop\\\": \\\"Potato\\\", \\\"crop_age\\\": \\\"\\\", \\\"date\\\": \\\"\\\", \\\"district\\\": \\\"\\\", \\\"field_name\\\": \\\"\\\", \\\"irrigation\\\": \\\"unknown\\\", \\\"language\\\": \\\"en\\\", \\\"onset\\\": \\\"\\\", \\\"planning_month\\\": \\\"\\\", \\\"plant_part\\\": \\\"leaf\\\", \\\"problem\\\": \\\"\\\", \\\"province\\\": \\\"Punjab\\\", \\\"resistance_target\\\": \\\"\\\", \\\"severity\\\": \\\"unknown\\\", \\\"soil_test\\\": false, \\\"spread\\\": \\\"unknown\\\", \\\"stage\\\": \\\"\\\", \\\"symptoms\\\": [\\\"yellow leaves\\\", \\\"holes in leaves\\\"], \\\"uncertain_symptoms\\\": [], \\\"units\\\": \\\"source\\\", \\\"variety\\\": \\\"\\\", \\\"zone\\\": \\\"Central Punjab\\\"}\" ;\n    kz:evidenceStatus \"user-provided\" .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:criterion:0> a kz:CriterionEvaluation ;\n    kz:criterionName \"blackleg\" ;\n    kz:criterionStatus \"possible\" ;\n    kz:supportedBy <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:E2> .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:criterion:1> a kz:CriterionEvaluation ;\n    kz:criterionName \"early blight\" ;\n    kz:criterionStatus \"possible\" ;\n    kz:supportedBy <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:E1> .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:followup> a kz:FollowUpQuestion ;\n    kz:followUpText \"Do you see concentric rings?\"@en ;\n    kz:observationText \"concentric rings\" .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:hypothesis:0> a kz:DiagnosticHypothesis ;\n    kz:evidenceStatus \"suspected\" ;\n    kz:hypothesisLabel \"blackleg\" ;\n    kz:matchScore 1.0 ;\n    kz:proposedProblem <https://w3id.org/kisan-zindabad/resource/disease/blackleg-57e467b0d7> ;\n    kz:supportedBy <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:E2> .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:hypothesis:1> a kz:DiagnosticHypothesis ;\n    kz:evidenceStatus \"suspected\" ;\n    kz:hypothesisLabel \"early blight\" ;\n    kz:matchScore 1.0 ;\n    kz:proposedProblem <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;\n    kz:supportedBy <urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:E1> .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:observation:0> a kz:Observation ;\n    kz:evidenceStatus \"user-provided\" ;\n    kz:observationState \"present\" ;\n    kz:observationText \"yellow leaves\" ;\n    kz:observedSymptom <https://w3id.org/kisan-zindabad/resource/symptom/yellow-leaves-af9981242f> ;\n    kz:recordedAt \"2026-11-29T16:23:31+00:00\"^^xsd:dateTime .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:observation:1> a kz:Observation ;\n    kz:evidenceStatus \"user-provided\" ;\n    kz:observationState \"present\" ;\n    kz:observationText \"holes in leaves\" ;\n    kz:recordedAt \"2026-11-29T16:23:31+00:00\"^^xsd:dateTime .\n\n<urn:kisan:rule:DX-01> a kz:DecisionRule ;\n    kz:ruleDescription \"The crop and observed symptom match a scoped source association; this is a differential possibility, not a diagnosis.\" .\n\n<urn:kisan:rule:DX-02> a kz:DecisionRule ;\n    kz:ruleDescription \"Rank crop-specific source associations by supporting minus absent/opposing observations; image support adds at most one point. Scores are not probabilities.\" .\n\n<urn:kisan:rule:DX-03> a kz:DecisionRule ;\n    kz:ruleDescription \"Ask one unanswered symptom question that separates remaining source profiles; do not repeatedly ask an unknown observation.\" .\n\n<https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> a kz:SourceDocument .\n\n<https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> a kz:SourceDocument .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:E1> a kz:SourceRecord ;\n    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-claim/AC048> ;\n    kz:claimText \"Leaves affected by early blight may yellow as disease progresses.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early> ;\n    kz:sourceLocator \"Symptoms and Signs\" .\n\n<urn:kisan:decision:66aefbf105164313ae1ea9e66d8f843b:E2> a kz:SourceRecord ;\n    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-claim/AC070> ;\n    kz:claimText \"Potato foliage affected by blackleg can become yellow.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg> ;\n    kz:sourceLocator \"Symptoms and Signs\" .\n\n",
+    "conversation": {
+      "status": "evidence_fallback",
+      "text": "The available graph evidence does not establish a cause for: holes in leaves.\n\nFor the other recorded symptoms, the graph returns these possibilities: blackleg [E2], early blight [E1]. These are not confirmed diagnoses and do not explain every symptom.\n\nPlease provide a clear leaf photo and describe whether the holes have chewed edges or appear where brown patches have dried out.",
+      "model": "graph evidence renderer",
+      "attempted_model": "ollama:qwen2.5-coder:3b",
+      "mode": "graph_clarification",
+      "raw_model_output": "The yellowing of potato leaves with holes could be due to early blight. Early blight is a fungal disease that causes leaves to yellow and develop holes as the disease progresses. To confirm this diagnosis, look for concentric rings on the leaves, which are characteristic of early blight.",
+      "notice": "Some observations have no matching graph profile. The model attempt is retained in the audit; this response uses graph evidence and clarification."
+    },
+    "rule_answer": "Possible recorded causes:\n- blackleg: 1 supporting observation(s); 0 contradicting or absent association(s). Evidence-match score 1; not a probability. [E2]\n- early blight: 1 supporting observation(s); 0 contradicting or absent association(s). Evidence-match score 1; not a probability. [E1]\nMissing or limited evidence: The loaded crop-specific symptom profiles do not explain these observations: holes in leaves. Do not infer a cause for them from other symptom matches.\nMissing or limited evidence: Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.\nMissing or limited evidence: Some supporting sources are general non-Pakistan references; local applicability has not been established.\nFollow-up: Do you see concentric rings?",
+    "session_id": "YNmTdVQoTJWKwt9yMDxCXbArJEmcgwl8",
+    "turn_id": 49
+  },
+  "photo_assessment": {
+    "decision_id": "0483abf68e2f407db0aab58fe174ace9",
+    "question": "Check my tomato leaf photo",
+    "context": {
+      "province": "",
+      "zone": "",
+      "district": "",
+      "date": "",
+      "planning_month": "",
+      "crop": "Tomato",
+      "variety": "",
+      "irrigation": "unknown",
+      "stage": "",
+      "plant_part": "leaf",
+      "case_id": "c7f1517c0cee4652810fc2a074ed40a1",
+      "field_name": "",
+      "language": "en",
+      "onset": "",
+      "crop_age": "",
+      "spread": "unknown",
+      "severity": "unknown",
+      "absent_symptoms": [],
+      "uncertain_symptoms": [],
+      "symptoms": [],
+      "problem": "",
+      "resistance_target": "",
+      "soil_test": false,
+      "units": "source"
+    },
+    "intent": "diagnose",
+    "status": "partial",
+    "candidates": [
+      {
+        "name": "early blight",
+        "state": "possible",
+        "rule": "DX-02",
+        "reason": "0 supporting observation(s); 0 contradicting or absent association(s). Evidence-match score 1; not a probability.",
+        "evidence_ids": [
+          "E1"
+        ],
+        "criteria": [
+          {
+            "name": "Photo model suggestion",
+            "state": "predicted_unverified"
+          }
+        ],
+        "limitations": [
+          "This is a differential possibility, not a confirmed diagnosis or a calibrated probability.",
+          "An absent associated symptom weakens a match; it does not prove that the disease is impossible."
+        ],
+        "problem_uri": "https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6",
+        "match_score": 1,
+        "supporting": [],
+        "contradicting": [],
+        "missing": [
+          "brown leaf spots",
+          "concentric rings",
+          "older leaves affected",
+          "yellow leaves"
+        ],
+        "image_support": true
+      }
+    ],
+    "excluded": [],
+    "unknown": [],
+    "conflicts": [],
+    "evidence": [
+      {
+        "id": "E1",
+        "statement": "Early blight lesions may develop concentric target-like rings.",
+        "kind": "inferred",
+        "source": "CSU Extension: Tomato Early Blight",
+        "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early",
+        "url": "https://extension.colostate.edu/resource/tomato-early-blight/",
+        "locator": "Symptoms and Signs",
+        "edition": "Reviewed July 2024",
+        "checked_on": "2026-11-29T00:00:00",
+        "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+        "rule": "rdfs9-subclass",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/claimScope",
+            "general",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+            "Symptoms and Signs",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/claimType",
+            "symptom",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/claimText",
+            "Early blight lesions may develop concentric target-like rings.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+            "source-checked",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/claimKey",
+            "tomato/symptom/early blight/concentric rings",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+            "supports",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/recordOf",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+            "inferred",
+            "rdfs9-subclass"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+            "2026-11-29T00:00:00",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/claimSymptom",
+            "https://w3id.org/kisan-zindabad/resource/symptom/concentric-rings-1781e44bbc",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+            "https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "http://www.w3.org/ns/prov#wasDerivedFrom",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/excerpt",
+            "Paraphrase: Early blight lesions may develop concentric target-like rings.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+            "3",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041",
+            "https://w3id.org/kisan-zindabad/ontology/plantPart",
+            "leaf",
+            "explicit",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "E2",
+        "statement": "Encourage leaf drying through air circulation and avoid overhead watering where practical.",
+        "kind": "inferred",
+        "source": "CSU Extension: Tomato Early Blight",
+        "source_uri": "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early",
+        "url": "https://extension.colostate.edu/resource/tomato-early-blight/",
+        "locator": "Spacing and Trellising Plants; Irrigation",
+        "edition": "Reviewed July 2024",
+        "checked_on": "2026-11-29T00:00:00",
+        "claim_uri": "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+        "rule": "rdfs9-subclass",
+        "score": null,
+        "triples": [
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+            "Spacing and Trellising Plants; Irrigation",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+            "supports",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/recordOf",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+            "inferred",
+            "rdfs9-subclass"
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+            "https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "http://www.w3.org/ns/prov#wasDerivedFrom",
+            "https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/claimType",
+            "nonchemical",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+            "2026-11-29T00:00:00",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+            "https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/excerpt",
+            "Paraphrase: Encourage leaf drying through air circulation and avoid overhead watering where practical.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/plantPart",
+            "leaf",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/claimScope",
+            "general",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+            "1",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/claimText",
+            "Encourage leaf drying through air circulation and avoid overhead watering where practical.",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/claimKey",
+            "tomato/nonchemical/early blight/AC059",
+            "explicit",
+            ""
+          ],
+          [
+            "https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059",
+            "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+            "source-checked",
+            "explicit",
+            ""
+          ]
+        ]
+      }
+    ],
+    "follow_up": [
+      "Do you see concentric rings?"
+    ],
+    "gaps": [
+      "Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.",
+      "Some supporting sources are general non-Pakistan references; local applicability has not been established."
+    ],
+    "rules": [
+      {
+        "id": "DX-01",
+        "description": "The crop and observed symptom match a scoped source association; this is a differential possibility, not a diagnosis.",
+        "kind": "application-policy"
+      },
+      {
+        "id": "DX-02",
+        "description": "Rank crop-specific source associations by supporting minus absent/opposing observations; image support adds at most one point. Scores are not probabilities.",
+        "kind": "application-policy"
+      },
+      {
+        "id": "DX-03",
+        "description": "Ask one unanswered symptom question that separates remaining source profiles; do not repeatedly ask an unknown observation.",
+        "kind": "application-policy"
+      }
+    ],
+    "knowledge_state": "inferred",
+    "scope": {
+      "crops": [
+        "Wheat",
+        "Rice",
+        "Cotton"
+      ],
+      "health_crops": [
+        "Wheat",
+        "Rice",
+        "Cotton",
+        "Tomato",
+        "Potato"
+      ],
+      "provinces": [
+        "Punjab",
+        "Sindh"
+      ]
+    },
+    "explanation": {
+      "status": "not_requested",
+      "text": "",
+      "model": "none"
+    },
+    "diagnostic_case": {
+      "id": "c7f1517c0cee4652810fc2a074ed40a1",
+      "field": "",
+      "crop": "Tomato",
+      "onset": "",
+      "spread": "unknown",
+      "severity": "unknown",
+      "observations": [],
+      "crop_uri": "https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f"
+    },
+    "sparql_queries": [
+      "PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>\nSELECT DISTINCT ?claim WHERE {\n ?claim a kz:AdvisoryClaim ; kz:claimCrop ?crop ; kz:claimType \"symptom\" ;\n        kz:claimDisease ?problem ; kz:claimSymptom ?symptom .\n} ORDER BY ?claim"
+    ],
+    "follow_up_action": {
+      "kind": "symptom",
+      "target": "concentric rings",
+      "question": "Do you see concentric rings?",
+      "options": [
+        "present",
+        "absent",
+        "unknown"
+      ]
+    },
+    "next_steps": [
+      {
+        "for_problem": "early blight",
+        "text": "Encourage leaf drying through air circulation and avoid overhead watering where practical.",
+        "evidence_ids": [
+          "E2"
+        ],
+        "scope": "general",
+        "conditional": true
+      }
+    ],
+    "image_assessment": {
+      "status": "candidate",
+      "crop": "Tomato",
+      "selected_crop": "Tomato",
+      "problem": "early blight",
+      "label": "Tomato — Early blight",
+      "score": 0.9999326467514038,
+      "threshold": 0.99,
+      "revision": "039a76b89e7caa1cf315b9637aaaa64bf238fbe5",
+      "model": "Jamee Crop Disease Classifier",
+      "image_sha256": "29b79036b67724f6a76895d17ef1b863ad7a7134e03141b1feb601a591336123",
+      "top_predictions": [
+        {
+          "label": "Tomato — Early blight",
+          "score": 0.9999326467514038
+        },
+        {
+          "label": "Tomato — Late blight",
+          "score": 4.3487001676112413e-05
+        },
+        {
+          "label": "Tomato — Septoria leaf spot",
+          "score": 1.269318727281643e-05
+        }
+      ],
+      "message": "Experimental image suggestion. Healthy-looking and high-scoring images do not establish crop health. Continue with reported observations; field validation is pending."
+    },
+    "answer": "Possible recorded causes:\n- early blight: 0 supporting observation(s); 0 contradicting or absent association(s). Evidence-match score 1; not a probability. [E1]\nMissing or limited evidence: Symptoms may have other causes; confirmation requires field assessment. Source associations are not an exhaustive differential.\nMissing or limited evidence: Some supporting sources are general non-Pakistan references; local applicability has not been established.\nFollow-up: Do you see concentric rings?",
+    "language": "en",
+    "trace_ttl": "@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9> a kz:DifferentialAssessment ;\n    kz:appliedRule <urn:kisan:rule:DX-01>,\n        <urn:kisan:rule:DX-02>,\n        <urn:kisan:rule:DX-03> ;\n    kz:decisionStatus \"partial\" ;\n    kz:forContext <urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:context> ;\n    kz:hasCase <urn:kisan:case:c7f1517c0cee4652810fc2a074ed40a1> ;\n    kz:hasCriterion <urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:criterion:0> ;\n    kz:hasFollowUp <urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:followup> ;\n    kz:hasHypothesis <urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:hypothesis:0> ;\n    kz:hasImagePrediction <urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:image> .\n\n<urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:E2> a kz:SourceRecord ;\n    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-claim/AC059> ;\n    kz:claimText \"Encourage leaf drying through air circulation and avoid overhead watering where practical.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;\n    kz:sourceLocator \"Spacing and Trellising Plants; Irrigation\" .\n\n<https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> rdfs:label \"Tomato\" .\n\n<urn:kisan:case:c7f1517c0cee4652810fc2a074ed40a1> a kz:DiagnosticCase ;\n    kz:caseCrop <https://w3id.org/kisan-zindabad/resource/crop/tomato-8289a9844f> ;\n    kz:caseIdentifier \"c7f1517c0cee4652810fc2a074ed40a1\" .\n\n<urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:context> a kz:FarmContext ;\n    kz:contextJSON \"{\\\"absent_symptoms\\\": [], \\\"case_id\\\": \\\"c7f1517c0cee4652810fc2a074ed40a1\\\", \\\"crop\\\": \\\"Tomato\\\", \\\"crop_age\\\": \\\"\\\", \\\"date\\\": \\\"\\\", \\\"district\\\": \\\"\\\", \\\"field_name\\\": \\\"\\\", \\\"irrigation\\\": \\\"unknown\\\", \\\"language\\\": \\\"en\\\", \\\"onset\\\": \\\"\\\", \\\"planning_month\\\": \\\"\\\", \\\"plant_part\\\": \\\"leaf\\\", \\\"problem\\\": \\\"\\\", \\\"province\\\": \\\"\\\", \\\"resistance_target\\\": \\\"\\\", \\\"severity\\\": \\\"unknown\\\", \\\"soil_test\\\": false, \\\"spread\\\": \\\"unknown\\\", \\\"stage\\\": \\\"\\\", \\\"symptoms\\\": [], \\\"uncertain_symptoms\\\": [], \\\"units\\\": \\\"source\\\", \\\"variety\\\": \\\"\\\", \\\"zone\\\": \\\"\\\"}\" ;\n    kz:evidenceStatus \"user-provided\" .\n\n<urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:criterion:0> a kz:CriterionEvaluation ;\n    kz:criterionName \"early blight\" ;\n    kz:criterionStatus \"possible\" ;\n    kz:supportedBy <urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:E1> .\n\n<urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:followup> a kz:FollowUpQuestion ;\n    kz:followUpText \"Do you see concentric rings?\"@en ;\n    kz:observationText \"concentric rings\" .\n\n<urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:hypothesis:0> a kz:DiagnosticHypothesis ;\n    kz:evidenceStatus \"suspected\" ;\n    kz:hypothesisLabel \"early blight\" ;\n    kz:matchScore 1.0 ;\n    kz:proposedProblem <https://w3id.org/kisan-zindabad/resource/disease/early-blight-57c68d7af6> ;\n    kz:supportedBy <urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:E1> .\n\n<urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:image> a kz:ImagePrediction ;\n    kz:evidenceStatus \"predicted-unverified\" ;\n    kz:imageDigest \"29b79036b67724f6a76895d17ef1b863ad7a7134e03141b1feb601a591336123\" ;\n    kz:modelRevision \"039a76b89e7caa1cf315b9637aaaa64bf238fbe5\" ;\n    kz:modelScore 0.9999326467514038 ;\n    kz:predictionLabel \"Tomato — Early blight\" .\n\n<urn:kisan:rule:DX-01> a kz:DecisionRule ;\n    kz:ruleDescription \"The crop and observed symptom match a scoped source association; this is a differential possibility, not a diagnosis.\" .\n\n<urn:kisan:rule:DX-02> a kz:DecisionRule ;\n    kz:ruleDescription \"Rank crop-specific source associations by supporting minus absent/opposing observations; image support adds at most one point. Scores are not probabilities.\" .\n\n<urn:kisan:rule:DX-03> a kz:DecisionRule ;\n    kz:ruleDescription \"Ask one unanswered symptom question that separates remaining source profiles; do not repeatedly ask an unknown observation.\" .\n\n<https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> a kz:SourceDocument .\n\n<urn:kisan:decision:0483abf68e2f407db0aab58fe174ace9:E1> a kz:SourceRecord ;\n    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/advisory-claim/AC041> ;\n    kz:claimText \"Early blight lesions may develop concentric target-like rings.\" ;\n    kz:recordOf <https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early> ;\n    kz:sourceLocator \"Symptoms and Signs\" .\n\n",
+    "session_id": "PnNVJDOK6PcpSMd2PXEkgLPpWTTJkuPZ",
+    "turn_id": 47
+  },
+  "image_ready": true,
+  "turtle_hash_verified": true,
+  "checks": {
+    "new_crop_question_routes_to_diagnose": true,
+    "previous_wheat_variety_records_not_reused": true,
+    "unsupported_holes_observation_reported": true,
+    "real_photo_assessment": true,
+    "unsupported_generated_diagnosis_not_displayed": true
+  },
+  "checked_at": "2026-11-29T21:23:35+05:00"
+}

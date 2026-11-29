@@ -4,7 +4,7 @@
 @prefix graphdb: <http://www.ontotext.com/config/graphdb#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 [] a rep:Repository ;
- rep:repositoryID "kisan-zindabad-iteration2" ;
+ rep:repositoryID "kisan-zindabad" ;
  rdfs:label "Kisan Zindabad Knowledge Graph" ;
  rep:repositoryImpl [
   rep:repositoryType "graphdb:SailRepository" ;

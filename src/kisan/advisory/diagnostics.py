@@ -28,6 +28,10 @@ def diagnose(engine,ctx,r,pool,image=None):
   c=claims_by_node.get(row.claim)
   if c and engine.applicable(c,ctx):groups[c['disease']].append(c)
  present=set(ctx.symptoms);absent=set(ctx.absent_symptoms);answered=present|absent|set(ctx.uncertain_symptoms)
+ covered={canonical(engine.kg.label(c['symptom'])) for claims in groups.values() for c in claims}
+ unmatched=sorted(present-covered)
+ r['unmatched_observations']=unmatched
+ if unmatched:r['gaps'].append('The loaded crop-specific symptom profiles do not explain these observations: '+', '.join(unmatched)+'. Do not infer a cause for them from other symptom matches.')
  image_target=None
  if image:
   r['image_assessment']=image

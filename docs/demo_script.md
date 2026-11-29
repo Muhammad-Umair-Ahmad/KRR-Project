@@ -9,18 +9,14 @@ model and original competency questions open. Allow time for the instructor's qu
 ### GraphDB: exactly what to open
 
 1. Start **GraphDB Desktop**, then open **http://localhost:7200** in Chrome.
-2. Once the low-disk-space error is resolved, run the following from this repository root:
+2. Read `exports/graphdb/load-status.json` for the current loaded repository ID, then choose it in Workbench. The full import (313,691 explicit triples) and all 29 queries have passed. The desired project ID is `kisan-zindabad`.
+3. On a fresh GraphDB installation, create and load it with:
 
    ```bash
-   .venv/bin/python scripts/graphdb.py --repo kisan-zindabad-demo-20261129-live
+   .venv/bin/python scripts/graphdb.py --repo kisan-zindabad --rdf exports/graphdb/kisan_zindabad_full.ttl
    ```
 
-   This creates the project repository with OWL2-RL reasoning, imports the ontology and full
-   source instance graph, and executes all 29 main queries with inference off/on. Wait for
-   successful completion and inspect `results/graphdb/summary.json`. If that repository is
-   already nonempty, select it for the demonstration; use a fresh repository ID for a new import.
-3. In Workbench, click **Choose repository** and select **kisan-zindabad-demo-20261129-live**.
-   The existing HealthKG and HPFanfic repositories belong to other projects.
+   This loads the complete ontology/source graph and runs all 29 queries with inference off/on. Select an already loaded repository rather than importing it twice. Other repositories belong to unrelated projects.
 4. Open **SPARQL**, paste a query from the files below and execute it. Explain the bindings
    while they are visible. Keep this checkout open in your editor for runtime query changes.
 
@@ -41,9 +37,7 @@ links. Avoid displaying every triple at once. Keep **Include inferred** off when
 assertions and toggle it deliberately for the inference examples. The importer never uploads the
 local inferred delta as explicit facts.
 
-**Setup is currently blocked:** the latest repository-creation attempt returned HTTP 400 with
-3.5% free disk space (16 GB). Free disk space before retrying. Workbench being open does not mean
-the project repository exists. The current project has not yet been loaded into GraphDB.
+The import succeeded after the initial disk-space blocker. Check `exports/graphdb/load-status.json` for the final repository name and any remaining rename limitation. The exported Turtle file is complete and does not include locally precomputed inferences.
 
 ```bash
 source .venv/bin/activate
@@ -72,24 +66,21 @@ is evidence of a consistency check, not proof that you have performed the UI dem
 GraphDB: start GraphDB Desktop, open `http://localhost:7200`, and import into a new dedicated repository:
 
 ```bash
-python scripts/graphdb.py --repo kisan-zindabad-demo-20261129
+python scripts/graphdb.py --repo kisan-zindabad --rdf exports/graphdb/kisan_zindabad_full.ttl
 ```
 
-The importer sends `ontology/kisan_zindabad.ttl` plus `rdf/instances.ttl`, never `rdf/inferred.nq`.
+The self-contained Turtle export combines `ontology/kisan_zindabad.ttl` plus `rdf/instances.ttl`, never `rdf/inferred.nq`.
 It creates an OWL2-RL repository, runs the query suite with infer=false/true, and records actual
 GraphDB results in `results/graphdb`. Existing nonempty repositories are protected. Choose a new ID
 for a rerun instead of replacing somebody else's work.
 
-**Current local blocker:** GraphDB 11.5.1 starts, but refuses repository creation because the disk
-has only about 3.7% free space (16 GB). Free enough disk space to clear GraphDB's own threshold,
-then rerun the importer. Do not disable the protection or claim the legacy GraphDB outputs are current.
-See `results/demo/graphdb_status.json`. No current GraphDB import has passed yet.
+The successful independent GraphDB run is recorded in `results/graphdb/summary.json`. Earlier low-disk failures remain historical evidence; they do not describe the completed import.
 
 ## Demonstration order
 
-### Latest laptop rehearsal
+### Earlier laptop rehearsal (before the successful GraphDB import)
 
-The latest local rehearsal regenerated 62,104 inferred triples and executed all 29 query files
+That earlier local rehearsal regenerated 62,104 inferred triples and executed all 29 query files
 with inference off/on. The multi-hop calendar/variety/breeder query returned 23 rows. The application
 at `http://localhost:8000` reported the configured Ollama model available. Two live session requests
 returned a source-cited stripe-rust possibility and an explicit missing-authorization response for a

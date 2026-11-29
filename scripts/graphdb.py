@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from kisan.common import INSTANCES, ONTOLOGY_TTL, RESULTS, SPARQL_DIR
 
 
-def run(base="http://localhost:7200", repo="kisan-zindabad-iteration2", replace=False, rdf_file=None):
+def run(base="http://localhost:7200", repo="kisan-zindabad", replace=False, rdf_file=None):
     session = requests.Session()
 
     def call(method, path, **kwargs):
@@ -35,7 +35,7 @@ def run(base="http://localhost:7200", repo="kisan-zindabad-iteration2", replace=
 
     repos = call("GET", "/rest/repositories").json()
     if repo not in {r["id"] for r in repos}:
-        config = (ROOT / "config/graphdb.ttl").read_text().replace("kisan-zindabad-iteration2", repo)
+        config = (ROOT / "config/graphdb.ttl").read_text().replace('rep:repositoryID "kisan-zindabad"', f'rep:repositoryID "{repo}"')
         call("POST", "/rest/repositories", files={"config": ("config.ttl", config, "text/turtle")})
     else:
         title = call("GET", f"/rest/repositories/{repo}").json().get("title", "")
@@ -76,7 +76,7 @@ def run(base="http://localhost:7200", repo="kisan-zindabad-iteration2", replace=
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--base", default="http://localhost:7200")
-    ap.add_argument("--repo", default="kisan-zindabad-iteration2")
+    ap.add_argument("--repo", default="kisan-zindabad")
     ap.add_argument("--replace", action="store_true")
     ap.add_argument("--rdf", type=Path, help="Import a self-contained explicit Turtle export instead of the two source files")
     a = ap.parse_args()

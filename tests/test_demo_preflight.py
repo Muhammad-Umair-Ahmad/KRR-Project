@@ -35,3 +35,20 @@ def test_graphdb_failure_reports_actionable_server_reason(monkeypatch):
     monkeypatch.setattr(importer.requests.Session, 'request', lambda *args, **kwargs: response)
     with pytest.raises(RuntimeError, match='Critically low disk space'):
         importer.run()
+
+
+def test_turtle_export_keeps_full_graph_and_custom_repository_namespace(tmp_path, monkeypatch):
+    from rdflib import Graph
+    exporter = module('export_graphdb')
+    (tmp_path/'ontology').mkdir(); (tmp_path/'rdf').mkdir(); (tmp_path/'config').mkdir()
+    (tmp_path/'ontology/kisan_zindabad.ttl').write_text('<urn:Crop> a <http://www.w3.org/2002/07/owl#Class> .')
+    (tmp_path/'rdf/instances.ttl').write_text('<urn:Wheat> a <urn:Crop> .')
+    (tmp_path/'config/graphdb.ttl').write_text(Path('config/graphdb.ttl').read_text())
+    monkeypatch.setattr(exporter, 'ROOT', tmp_path)
+    output=tmp_path/'export'
+    result=exporter.export(output,'kisan-review')
+    assert result['explicit_triples']==2 and result['round_trip_verified']
+    assert len(Graph().parse(output/'kisan_zindabad_full.ttl'))==2
+    config=(output/'repository-config.ttl').read_text()
+    assert 'rep:repositoryID "kisan-review"' in config
+    assert 'https://w3id.org/kisan-zindabad/' in config

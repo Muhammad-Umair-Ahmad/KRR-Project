@@ -35,7 +35,7 @@ For a photo check, open `/chat`, select **Check a leaf photo**, choose Tomato or
 
 See [the crop-doctor workflow and verification limits](docs/crop_doctor.md) for the new diagnosis, language, image and ontology modules.
 
-For the live viva, use the [demo guide](docs/demo_script.md), [current TBox/ABox design](docs/krr_model.md), and [fresh KRR evidence](results/demo/preflight.md). Run `python scripts/demo_preflight.py` to regenerate the source trace and three checked inference proofs. GraphDB currently starts but blocks import due to low disk space; see [demo status](results/demo/graphdb_status.json).
+For the live viva, use the [demo guide](docs/demo_script.md), [current TBox/ABox design](docs/krr_model.md), and [fresh KRR evidence](results/demo/preflight.md). Run `python scripts/demo_preflight.py` to regenerate the source trace and three checked inference proofs. The full 313,691-triple import and all 29 queries have passed in GraphDB; see [the current load status](exports/graphdb/load-status.json) and [server results](results/graphdb/summary.json).
 
 ## Setup
 
@@ -48,6 +48,15 @@ python -m pip install -r requirements.txt
 python -m pip install -e .
 cp config/config.example.yaml config/config.yaml
 ```
+
+For tomato/potato photo checks, download the pinned local classifier once:
+
+```bash
+python scripts/fetch_crop_model.py
+```
+
+The ONNX weights are ignored by Git. The downloader verifies their checksum; install the
+image dependencies from `requirements.txt` (or the `image` extra) before running photo checks.
 
 The requirements include the CLI, FastAPI website, Streamlit, raw-data ingestion, tests and optional OWL
 validation. For a minimal installation, use `pip install -e .` and select extras `web`, `app`, `ingest`, `owl`, `dev`, `image`.
@@ -98,7 +107,7 @@ and planner can run without an LLM. Chat enables **Use AI answers** by default: 
 answers conversationally, uses retrieved graph evidence where available, and can add labelled general
 guidance when graph coverage is missing. Generated answers are not semantically verified; computed
 graph candidates, criteria, sources and RDF traces remain separate. Turn the checkbox off for
-deterministic graph results. Missing live weather/prices and treatment authorizations remain explicit.
+deterministic graph results. Missing live weather/prices and treatment authorizations remain explicit. If a diagnostic observation has no matching graph profile, the app retains the model attempt for review and displays evidence with clarification instead of accepting a generated cause for that observation.
 Month requests such as September 2027 retain their year and match any overlapping calendar window;
 they do not silently use the saved day or claim future weather suitability. `KZ_LLM_BACKEND=offline` enables an explicitly labelled evidence template for tests; it must
 not be reported as an LLM experiment. Ollama grounding uses structured claim/citation output; citation
@@ -152,10 +161,15 @@ Open `ontology/kisan_zindabad_with_data.owl` in Protégé and run HermiT. Import
 `ontology/kisan_zindabad.ttl` and `rdf/instances.ttl` into GraphDB with OWL2-RL. Never import
 `rdf/inferred.nq` as explicit facts: GraphDB should derive its own conclusions.
 
-With a running GraphDB server, `python scripts/graphdb.py` creates/imports the dedicated Iteration 2
-repository and runs all queries with inference off/on. Replacing nonempty project repositories requires
-`--replace`; unrelated repositories are refused. GraphDB was not running during consolidation; historical
-Iteration 1 server results are kept separately and are not presented as fresh Iteration 2 execution.
+The complete self-contained import file is [exports/graphdb/kisan_zindabad_full.ttl](exports/graphdb/kisan_zindabad_full.ttl), containing 313,691 explicit triples (ontology plus source data). Its SHA-256 and round-trip validation are in the adjacent manifest. Recreate it with `python scripts/export_graphdb.py`.
+
+For a fresh GraphDB installation:
+
+```bash
+python scripts/graphdb.py --repo kisan-zindabad --rdf exports/graphdb/kisan_zindabad_full.ttl
+```
+
+For an already loaded repository, select the ID recorded in `exports/graphdb/load-status.json` in Workbench and open **SPARQL**. The importer protects nonempty repositories; `--replace` is an explicit replacement operation for a project repository. The latest server query results are in `results/graphdb/`; older Iteration 1 results remain under `results/iteration1/`. GraphDB's full OWL2-RL closure can differ from the application's documented rule subset.
 
 ## Repository map
 

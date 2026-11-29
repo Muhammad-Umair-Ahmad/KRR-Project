@@ -18,3 +18,7 @@ LLM or GraphDB dependency.
 
 The original 15 competency questions and mapping are retained in
 `docs/iteration1/competency_questions.md`.
+
+Historical report, document, visualization and archive generators have been removed.
+Their finished reports and visualizations remain in `docs/iteration1/`. Raw-data
+ingestion and the current application, query and reasoning implementation are retained.

@@ -1,5 +1,24 @@
 # Current application coverage (v1.3, 29 November 2026)
 
+## Current repository readiness
+
+The full Turtle export is `exports/graphdb/kisan_zindabad_full.ttl` (313,691 explicit triples).
+GraphDB import and all 29 queries passed; the requested repository rename remains blocked by
+low disk space. Read `exports/graphdb/load-status.json` for the actual loaded ID. The older
+low-disk failures below are historical checkpoints, superseded for import status by that record.
+
+Chat renders Markdown and source citations. Photo uploads automatically create a conversation
+assessment using the local tomato/potato classifier. Domain questions beginning with “why” now
+retrieve new crop evidence instead of explaining an unrelated previous answer; unmatched symptoms
+remain explicit gaps. When diagnostic observations lack a graph profile, the model attempt is retained
+in the audit and the visible answer falls back to graph possibilities and focused questions. Checks pass 120 backend tests, 57 frontend tests and the production build.
+The patched test runner's dependency audit reports zero vulnerabilities.
+
+Unused historical report/document/visualization/ZIP generators are removed. Required data/RDF,
+reasoning, evaluation, LLM and image-model setup code remains. No submission ZIP is needed.
+This prepares the source checkout for review and a user-created commit; it does not establish a
+final submitted hash, team review, instructor access or completion of the consolidated PDF report.
+
 ## Conversational chat repair
 
 Chat now enables **Use AI answers** by default. It calls the configured LLM even when no graph

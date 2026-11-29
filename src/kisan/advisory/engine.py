@@ -147,7 +147,9 @@ class AdvisoryEngine:
         return ctx.update(patch), links.date_error
 
     def intent(self, question, pending=''):
-        if contains(question,['why','why excluded','why not','explain the decision']):return 'explain'
+        # Only references to a previous answer request its explanation. Domain
+        # questions such as "why are my potato leaves yellow?" need fresh retrieval.
+        if re.fullmatch(r'\s*(?:why(?: not| excluded)?|explain(?: (?:the |this |previous )?(?:decision|answer|result|recommendation))?)\s*[?.!]*\s*',question,re.I):return 'explain'
         if contains(question,['weather','forecast','market price','mandi price']):return 'unavailable'
         if contains(question,['spray','fungicide','pesticide','insecticide','active ingredient','dose']):return 'treatment'
         if contains(question,['bred','breeder','release year','registration year','who developed']):return 'variety_details'

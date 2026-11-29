@@ -1,12 +1,25 @@
 {
   "checked_date": "2026-11-29",
   "version": "11.5.1",
-  "application_started": true,
   "endpoint": "http://localhost:7200",
-  "repository_attempted": "kisan-zindabad-demo-20261129-live",
-  "repository_created": false,
-  "import_completed": false,
-  "server_http_status": 400,
-  "server_response": "Critically low disk space! Operation cannot continue! The repository 'i242545-HealthKG' is critically low on free disk space with 3.6% (16 GB) free left",
-  "resolution": "Free sufficient disk space, then rerun scripts/graphdb.py with a new isolated project repository. Disk protection was not disabled. Existing repositories were not replaced."
+  "repository_loaded": "kisan-zindabad-demo",
+  "import_completed": true,
+  "explicit_triples": 313691,
+  "all_29_queries_executed": true,
+  "requested_repository": "kisan-zindabad",
+  "rename_completed": false,
+  "rename_blocker": "GraphDB HTTP 400: critically low disk space, 4.9% (22 GB) free.",
+  "source_record": "exports/graphdb/load-status.json",
+  "earlier_failed_attempt": {
+    "checked_date": "2026-11-29",
+    "version": "11.5.1",
+    "application_started": true,
+    "endpoint": "http://localhost:7200",
+    "repository_attempted": "kisan-zindabad-demo-20261129-live",
+    "repository_created": false,
+    "import_completed": false,
+    "server_http_status": 400,
+    "server_response": "Critically low disk space! Operation cannot continue! The repository 'i242545-HealthKG' is critically low on free disk space with 3.6% (16 GB) free left",
+    "resolution": "Free sufficient disk space, then rerun scripts/graphdb.py with a new isolated project repository. Disk protection was not disabled. Existing repositories were not replaced."
+  }
 }

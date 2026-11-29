@@ -1,8 +1,10 @@
-"""Session orchestration and optional, conservatively checked LLM explanation."""
+"""Session decisions, evidence-linked explanations and labelled general LLM guidance."""
 from __future__ import annotations
 
 import re
 import json
+from copy import deepcopy
+from uuid import uuid4
 from kisan.advisory.engine import AdvisoryEngine
 from kisan.advisory.store import SessionStore
 from kisan.qa import prompts
@@ -46,10 +48,14 @@ class AdvisoryService:
                 elif field=='onset' and (unsure or re.search(r'\d|yesterday|today|kal|aaj',question,re.I)):
                     ctx=ctx.update({'onset':'unknown' if unsure else question.strip()})
 
-        if intent=='explain' and history and history[-1]['result'].get('context',{}).get('case_id')==ctx.case_id:
-            result=history[-1]['result'].copy()
+        if intent=='explain' and history and history[-1]['result'].get('context',{})==ctx.to_dict():
+            result=deepcopy(history[-1]['result'])
+            for key in ('conversation','rule_answer','turn_id','session_id'):result.pop(key,None)
+            result['decision_id']=uuid4().hex
+            result['explanation']={'status':'not_requested','text':'','model':'none'}
             result['question']=question
             result['answer']='The previous decision used the following source-backed criteria.\n'+self.engine.render(result)
+            result['trace_ttl']=self.engine.trace(result)
         else:
             # A short reply to a follow-up (e.g. "Punjab" or "flowering") resumes
             # the pending workflow. Arbitrary long questions do not inherit an intent.
@@ -60,7 +66,7 @@ class AdvisoryService:
             if self.qa.llm.backend != 'offline':
                 result['conversation']=self.converse(result,self.store.history(sid,4))
                 result['rule_answer']=result['answer']
-                if result['conversation']['status']=='generated':
+                if result['conversation']['status'] in {'generated','evidence_fallback'}:
                     result['answer']=result['conversation']['text']
             elif result['evidence']:
                 result['explanation']=self.explain(result)
@@ -97,10 +103,25 @@ only to its supplied crop and geographic scope; do not claim that no other crops
         if result.get('image_assessment'):
             data['photo_prediction']={k:result['image_assessment'].get(k) for k in ('label','status','score','problem','selected_crop','crop','message')}
             system+=' Explain the photo prediction as unverified. Respect uncertain, crop-mismatch and healthy-label outcomes. A model score is not a diagnosis probability. Ask for visible symptoms to compare with the graph; do not say the LLM saw the original photo.'
+        if result['intent']=='diagnose':
+            system+=' Address all reported symptoms, including observations without matching graph profiles. Do not claim an unrelated crop record supports the answer. Do not recommend fungicides or insecticides from symptoms alone; explain what observations are needed first.'
         data['graph_evidence']=[{k:e.get(k) for k in ('id','statement','kind','source','locator')} for e in result['evidence'][:16]]
         try:
             text=self.qa.llm.chat(system,json.dumps(data,ensure_ascii=False))
             if not isinstance(text,str) or not text.strip():raise ValueError('Empty model response')
+            # Do not let generated prose assign a cause to an observation for
+            # which the graph has no profile. Retain the real model attempt for
+            # review, while giving the farmer concrete evidence and next questions.
+            if result['intent']=='diagnose' and result.get('unmatched_observations'):
+                unknown=', '.join(result['unmatched_observations'])
+                lines=[f'The available graph evidence does not establish a cause for: {unknown}.']
+                if result['candidates']:
+                    names=[c['name']+' '+''.join(f'[{i}]' for i in c.get('evidence_ids',[])) for c in result['candidates'][:4]]
+                    lines.append('For the other recorded symptoms, the graph returns these possibilities: '+', '.join(names)+'. These are not confirmed diagnoses and do not explain every symptom.')
+                lines.append('Please provide a clear leaf photo and describe whether the holes have chewed edges or appear where brown patches have dried out.')
+                return {'status':'evidence_fallback','text':'\n\n'.join(lines),'model':'graph evidence renderer',
+                        'attempted_model':self.qa.llm.name,'mode':'graph_clarification','raw_model_output':text,
+                        'notice':'Some observations have no matching graph profile. The model attempt is retained in the audit; this response uses graph evidence and clarification.'}
             # A model may paraphrase, but it cannot manufacture a source ID.
             allowed={e['id'] for e in data['graph_evidence']}
             text=re.sub(r'\[(E\d+)\]',lambda m:m.group() if m.group(1) in allowed else '',text).strip()

@@ -1,6 +1,6 @@
 # Project requirement evidence and remaining work
 
-Source requirements: `briefs/project_brief.docx` and `briefs/iteration2_brief.docx`.
+Source requirements: `docs/briefs/project_brief.docx` and `docs/briefs/iteration2_brief.docx`.
 The instructor’s 29 November 2026 Classroom demo announcement supersedes the earlier recording requirement: video is optional and cannot replace the live configured-laptop demo. Keep all eight or more SPARQL queries available, show three inferred facts, answer an unseen question with evidence, and have each member explain their contribution.
 
 This checklist describes verifiable repository evidence; it is not a claim of final submission.
@@ -20,7 +20,7 @@ This checklist describes verifiable repository evidence; it is not a claim of fi
 | Additional pitch-facing experiment | `eval/extended_questions.yaml` | Separate from original CQ experiment; historical runs labelled |
 | At least 3 current explainability examples | `python -m kisan explain`; outputs contain facts, rules and model text | Four current examples generated with actual rule premises; team review pending |
 | Protégé/HermiT consistency | `ontology/kisan_zindabad_with_data.owl`, current validation summary | Full OWL2-DL profile + HermiT pass; initial native Protégé classification verified; rerun current file after reload |
-| GraphDB independent execution | `scripts/graphdb.py`, `config/graphdb.ttl` | GraphDB 11.5.1 starts; creation blocked by low disk space; current import/viva still required |
+| GraphDB independent execution | `scripts/graphdb.py`, `exports/graphdb/load-status.json`, `results/graphdb/summary.json` | Full 313,691-triple import and 29 queries passed; rename to final repository ID remains blocked by disk space |
 | Consolidated final PDF with captioned actual screenshots | Historical Iteration 1 reports retained | Final two-iteration report and screenshots still to prepare |
 | GitHub access, member usernames and representative commits | Origin URL found; historical team split retained | Member verification and instructor access pending; no fabricated history |
 | Final submitted commit hash in report | Must identify the actual committed submission | Use the final pushed hash once all report work is complete |

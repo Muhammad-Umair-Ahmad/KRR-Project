@@ -68,6 +68,41 @@ def test_pending_question_continues_with_short_answer(service):
     assert {c['name'] for c in r['candidates']}=={'Cotton','Rice'}
 
 
+def test_why_potato_symptoms_do_not_reuse_previous_wheat_varieties(service):
+    sid=service.create({'crop':'Wheat','province':'Punjab','zone':'Central Punjab'})['session_id']
+    previous=service.ask(sid,'Which varieties match my farm?',generate=False)
+    assert previous['candidates']
+    result=service.ask(sid,'why does my my potato leaves turing yellow with holes',generate=False)
+    assert result['intent']=='diagnose' and result['context']['crop']=='Potato'
+    assert result['context']['case_id']!=previous['context']['case_id']
+    assert set(result['context']['symptoms'])=={'yellow leaves','holes in leaves'}
+    assert not any(c['name'] in {'AS-2002','Auqab 2000','Bhakar 2001'} for c in result['candidates'])
+    assert not any('Wheat variety' in e['statement'] for e in result['evidence'])
+    assert any('holes in leaves' in gap for gap in result['gaps'])
+
+
+def test_unmatched_symptom_does_not_display_an_invented_model_cause(service,monkeypatch):
+    sid=service.create({'crop':'Potato'})['session_id']
+    monkeypatch.setattr(service.qa.llm,'backend','ollama')
+    invented='Holes confirm a fungal infection. Apply an invented treatment.'
+    monkeypatch.setattr(service.qa.llm,'chat',lambda *args:invented)
+    result=service.ask(sid,'Why are my potato leaves turning yellow with holes?')
+    assert result['conversation']['status']=='evidence_fallback'
+    assert result['conversation']['raw_model_output']==invented
+    assert invented not in result['answer']
+    assert 'does not establish a cause for: holes in leaves' in result['answer']
+    assert 'clear leaf photo' in result['answer']
+
+
+def test_explanation_has_fresh_trace_and_does_not_reuse_old_model_text(service):
+    sid=service.create({'crop':'Wheat','province':'Punjab','date':'2026-06-07'})['session_id']
+    previous=service.ask(sid,'What can I grow?',generate=False)
+    result=service.ask(sid,'Why?',generate=False)
+    assert result['decision_id']!=previous['decision_id']
+    assert result['decision_id'] in result['trace_ttl']
+    assert result['question']=='Why?' and result['candidates']==previous['candidates']
+
+
 def test_month_question_retains_year_and_does_not_use_saved_day(service):
     sid=service.create({'date':'2026-11-29'})['session_id']
     r=service.ask(sid,'what to grow in september 2027',generate=False)

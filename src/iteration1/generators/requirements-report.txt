@@ -1,2 +1,0 @@
-# Optional Word report regeneration. The core KG build uses requirements.txt.
-python-docx==1.2.0
