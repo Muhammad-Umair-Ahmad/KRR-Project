@@ -1,0 +1,47 @@
+raw_label,provinces,sector,resolution,note
+Punjab,punjab,,exact,
+Khyber Pakhtunkhwa,khyber-pakhtunkhwa,,exact,
+Sindh,sindh,,exact,
+Balochistan,balochistan,,exact,
+Islamabad,islamabad,,exact,
+K. Pakhtunkhwa,khyber-pakhtunkhwa,,spelling-variant,abbreviated Khyber Pakhtunkhwa
+K.Pakhtunkhwa,khyber-pakhtunkhwa,,spelling-variant,abbreviated Khyber Pakhtunkhwa
+K Pakhtunkhwa,khyber-pakhtunkhwa,,spelling-variant,abbreviated Khyber Pakhtunkhwa
+K. pakhtunkhwa,khyber-pakhtunkhwa,,spelling-variant,abbreviated Khyber Pakhtunkhwa
+Pakhtunkhwa,khyber-pakhtunkhwa,,spelling-variant,abbreviated Khyber Pakhtunkhwa
+K.Pakhtunkhw,khyber-pakhtunkhwa,,spelling-variant,truncated spelling in source
+K Pakhtunkhw,khyber-pakhtunkhwa,,spelling-variant,truncated spelling in source
+K pakhtunkhw,khyber-pakhtunkhwa,,spelling-variant,truncated spelling in source
+PVT (Punjab),punjab,private,region-with-sector,
+PVT (Sindh),sindh,private,region-with-sector,
+Punjab (Pvt),punjab,private,region-with-sector,
+Punjab(Pvt),punjab,private,region-with-sector,
+Punjab (PVT),punjab,private,region-with-sector,
+Punjab(Private),punjab,private,region-with-sector,
+KPK (Pvt),khyber-pakhtunkhwa,private,region-with-sector,
+PVT (Punjab/Sindh),punjab;sindh,private,multi-region-with-sector,
+PVT(Punjab/Sindh),punjab;sindh,private,multi-region-with-sector,
+Punjab/Sindh (PVT),punjab;sindh,private,multi-region-with-sector,
+Punjab/Sindh,punjab;sindh,,multi-region,
+Punjab/sindh,punjab;sindh,,multi-region,
+Sindh/Punjab,punjab;sindh,,multi-region,
+"Punjab, Sindh",punjab;sindh,,multi-region,
+Punjab & Sindh,punjab;sindh,,multi-region,
+Punjab (Sindh),punjab;sindh,,multi-region,bracket form kept as two regions
+Punjab/K. Pakhtunkhwa,punjab;khyber-pakhtunkhwa,,multi-region,
+NWFP/PB,punjab;khyber-pakhtunkhwa,,multi-region,NWFP is the former name of Khyber Pakhtunkhwa; PB = Punjab
+Pb/NWFP,punjab;khyber-pakhtunkhwa,,multi-region,NWFP is the former name of Khyber Pakhtunkhwa; Pb = Punjab
+Punjab/IBD,punjab,,partially-resolved,IBD code not resolved; only Punjab mapped
+PVT,,private,sector-only,no region stated
+(Pvt),,private,sector-only,no region stated
+(Pvt) sector,,private,sector-only,no region stated
+"VRI, AARI, Faisalabad",,,organization-in-region-column,region column holds an organization name; region left unresolved
+"PRI, AARI, Faisalabad",,,organization-in-region-column,region column holds an organization name; region left unresolved
+"PRS, AARI, Sialkot",,,organization-in-region-column,region column holds an organization name; region left unresolved
+"Potato Resea. Inst., Sahiwal",,,organization-in-region-column,region column holds an organization name; region left unresolved
+"Potato Research Institute, Sahiwal",,,organization-in-region-column,region column holds an organization name; region left unresolved
+"Hunza Seed Corporation, Lahore",,private,organization-in-region-column,region column holds an organization name; region left unresolved
+"Pepsicola Int. (Pvt) Ltd, Lahore",,private,organization-in-region-column,region column holds an organization name; region left unresolved
+"Univ. Agri. Faisalabad",,,organization-in-region-column,region column holds an organization name; region left unresolved
+"Hazara Agri. Research Station, Abbotabad.",,,organization-in-region-column,region column holds an organization name; region left unresolved
+"Agriculture Research, Gilgit Baltistan",,,organization-in-region-column,region column holds an organization name; region left unresolved

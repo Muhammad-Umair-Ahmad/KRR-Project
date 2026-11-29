@@ -1,0 +1,10 @@
+{
+  "functional_properties_are_simple": true,
+  "non_simple_functional": [],
+  "with_data_triples": 36239,
+  "hermit": "skipped (java not found)",
+  "shacl_conforms": true,
+  "shacl_seconds": 136.2,
+  "disjointness_violations": 0,
+  "functional_violations": 0
+}

@@ -1,0 +1,62 @@
+fact_id,subject,subject_type,predicate,object,object_type,source,locator,evidence_status,excerpt
+PV01,apple scab,Disease,affectsCrop,Apple,Crop,plantvillage,Apple___Apple_scab,dataset-label,Apple___Apple_scab
+PV02,black rot,Disease,affectsCrop,Apple,Crop,plantvillage,Apple___Black_rot,dataset-label,Apple___Black_rot
+PV03,cedar apple rust,Disease,affectsCrop,Apple,Crop,plantvillage,Apple___Cedar_apple_rust,dataset-label,Apple___Cedar_apple_rust
+PV04,powdery mildew,Disease,affectsCrop,Cherry,Crop,plantvillage,Cherry_(including_sour)___Powdery_mildew,dataset-label,Cherry_(including_sour)___Powdery_mildew
+PV05,gray leaf spot,Disease,affectsCrop,Maize,Crop,plantvillage,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,dataset-label,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+PV06,common rust,Disease,affectsCrop,Maize,Crop,plantvillage,Corn_(maize)___Common_rust_,dataset-label,Corn_(maize)___Common_rust_
+PV07,northern leaf blight,Disease,affectsCrop,Maize,Crop,plantvillage,Corn_(maize)___Northern_Leaf_Blight,dataset-label,Corn_(maize)___Northern_Leaf_Blight
+PV08,black rot,Disease,affectsCrop,Grape,Crop,plantvillage,Grape___Black_rot,dataset-label,Grape___Black_rot
+PV09,esca,Disease,affectsCrop,Grape,Crop,plantvillage,Grape___Esca_(Black_Measles),dataset-label,Grape___Esca_(Black_Measles)
+PV10,isariopsis leaf spot,Disease,affectsCrop,Grape,Crop,plantvillage,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),dataset-label,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+PV11,huanglongbing,Disease,affectsCrop,Sweet orange,Crop,plantvillage,Orange___Haunglongbing_(Citrus_greening),dataset-label,Orange___Haunglongbing_(Citrus_greening)
+PV12,bacterial spot,Disease,affectsCrop,Peach,Crop,plantvillage,Peach___Bacterial_spot,dataset-label,Peach___Bacterial_spot
+PV13,early blight,Disease,affectsCrop,Potato,Crop,plantvillage,Potato___Early_blight,dataset-label,Potato___Early_blight
+PV14,late blight,Disease,affectsCrop,Potato,Crop,plantvillage,Potato___Late_blight,dataset-label,Potato___Late_blight
+PV15,leaf scorch,Disease,affectsCrop,Strawberry,Crop,plantvillage,Strawberry___Leaf_scorch,dataset-label,Strawberry___Leaf_scorch
+PV16,bacterial spot,Disease,affectsCrop,Tomato,Crop,plantvillage,Tomato___Bacterial_spot,dataset-label,Tomato___Bacterial_spot
+PV17,early blight,Disease,affectsCrop,Tomato,Crop,plantvillage,Tomato___Early_blight,dataset-label,Tomato___Early_blight
+PV18,late blight,Disease,affectsCrop,Tomato,Crop,plantvillage,Tomato___Late_blight,dataset-label,Tomato___Late_blight
+PV19,leaf mold,Disease,affectsCrop,Tomato,Crop,plantvillage,Tomato___Leaf_Mold,dataset-label,Tomato___Leaf_Mold
+PV20,septoria leaf spot,Disease,affectsCrop,Tomato,Crop,plantvillage,Tomato___Septoria_leaf_spot,dataset-label,Tomato___Septoria_leaf_spot
+PV21,two-spotted spider mite,Pest,affectsCrop,Tomato,Crop,plantvillage,Tomato___Spider_mites Two-spotted_spider_mite,dataset-label,Tomato___Spider_mites Two-spotted_spider_mite
+PV22,target spot,Disease,affectsCrop,Tomato,Crop,plantvillage,Tomato___Target_Spot,dataset-label,Tomato___Target_Spot
+PV23,tomato yellow leaf curl virus,Disease,affectsCrop,Tomato,Crop,plantvillage,Tomato___Tomato_Yellow_Leaf_Curl_Virus,dataset-label,Tomato___Tomato_Yellow_Leaf_Curl_Virus
+PV24,tomato mosaic virus,Disease,affectsCrop,Tomato,Crop,plantvillage,Tomato___Tomato_mosaic_virus,dataset-label,Tomato___Tomato_mosaic_virus
+PD01,apple scab,Disease,affectsCrop,Apple,Crop,plantdoc,train/Apple Scab Leaf,dataset-label,Apple Scab Leaf
+PD02,gray leaf spot,Disease,affectsCrop,Maize,Crop,plantdoc,train/Corn Gray leaf spot,dataset-label,Corn Gray leaf spot
+PD03,common rust,Disease,affectsCrop,Maize,Crop,plantdoc,train/Corn rust leaf,dataset-label,Corn rust leaf
+PD04,early blight,Disease,affectsCrop,Potato,Crop,plantdoc,train/Potato leaf early blight,dataset-label,Potato leaf early blight
+PD05,late blight,Disease,affectsCrop,Potato,Crop,plantdoc,train/Potato leaf late blight,dataset-label,Potato leaf late blight
+PD06,early blight,Disease,affectsCrop,Tomato,Crop,plantdoc,train/Tomato Early blight leaf,dataset-label,Tomato Early blight leaf
+PD07,septoria leaf spot,Disease,affectsCrop,Tomato,Crop,plantdoc,train/Tomato Septoria leaf spot,dataset-label,Tomato Septoria leaf spot
+PD08,bacterial spot,Disease,affectsCrop,Tomato,Crop,plantdoc,train/Tomato leaf bacterial spot,dataset-label,Tomato leaf bacterial spot
+PD09,late blight,Disease,affectsCrop,Tomato,Crop,plantdoc,train/Tomato leaf late blight,dataset-label,Tomato leaf late blight
+PD10,tomato mosaic virus,Disease,affectsCrop,Tomato,Crop,plantdoc,train/Tomato leaf mosaic virus,dataset-label,Tomato leaf mosaic virus
+PD11,leaf mold,Disease,affectsCrop,Tomato,Crop,plantdoc,train/Tomato mold leaf,dataset-label,Tomato mold leaf
+PD12,two-spotted spider mite,Pest,affectsCrop,Tomato,Crop,plantdoc,train/Tomato two spotted spider mites leaf,dataset-label,Tomato two spotted spider mites leaf
+PD13,black rot,Disease,affectsCrop,Grape,Crop,plantdoc,train/grape leaf black rot,dataset-label,grape leaf black rot
+YB01,stem rust,Disease,affectsCrop,Wheat,Crop,yearbook,78,source-text-curated,Results against Stem Rust of Wheat
+YB02,leaf rust,Disease,affectsCrop,Wheat,Crop,yearbook,78,source-text-curated,Results against Leaf Rust of Wheat
+YB03,yellow rust,Disease,affectsCrop,Wheat,Crop,yearbook,90,source-text-curated,twenty wheat lines (yellow rust resistant)
+YB04,charcoal rot,Disease,affectsCrop,Mung bean,Crop,yearbook,90,source-text-curated,eight mung bean (charcoal rot resistant)
+YB05,charcoal rot,Disease,affectsCrop,Soybean,Crop,yearbook,90,source-text-curated,eleven soybean (charcoal rot resistant)
+YB06,ascochyta blight,Disease,affectsCrop,Chickpea,Crop,yearbook,90,source-text-curated,forty-six chickpea (ascochyta blight resistant)
+YB07,tikka disease,Disease,affectsCrop,Groundnut,Crop,yearbook,90,source-text-curated,groundnut (three accessions highly resistant to Tikka disease
+YB08,alfalfa mosaic virus,Disease,affectsCrop,Alfalfa,Crop,yearbook,90,source-text-curated,five alfalfa (alfalfa mosaic virus resistant)
+YB09,whip smut,Disease,affectsCrop,Sugarcane,Crop,yearbook,79,source-text-curated,Screening of sugarcane cultivars against whip smut
+YB10,whip smut,Disease,causedBy,Sporisorium scitamineum,Pathogen,yearbook,79,source-text-curated,whip smut (Sporisorium scitamineum syn. Ustilago scitaminea
+YB11,thrips,Pest,affectsCrop,Onion,Crop,yearbook,83,source-text-curated,Onion crop is mostly attacked by thrips and downy mildew
+YB12,downy mildew,Disease,affectsCrop,Onion,Crop,yearbook,83,source-text-curated,Onion crop is mostly attacked by thrips and downy mildew
+YB13,aphid,Pest,affectsCrop,Wheat,Crop,yearbook,68,source-text-curated,entries of wheat against aphids were screened
+YB14,whitefly,Pest,affectsCrop,Sunflower,Crop,yearbook,68,source-text-curated,"sunflower ... screened against 3 insect pests (whitefly, jassids, aphids)"
+YB15,jassid,Pest,affectsCrop,Sunflower,Crop,yearbook,68,source-text-curated,"sunflower ... screened against 3 insect pests (whitefly, jassids, aphids)"
+YB16,aphid,Pest,affectsCrop,Sunflower,Crop,yearbook,68,source-text-curated,"sunflower ... screened against 3 insect pests (whitefly, jassids, aphids)"
+YB17,cotton leaf curl virus,Disease,affectsCrop,Cotton,Crop,yearbook,137,source-text-curated,pioneered in developing cotton leaf curl virus (CLCuV) resistant varieties
+YB18,CRIS 467,SeedVariety:Cotton,resistantTo,cotton leaf curl virus,Disease,yearbook,143,source-text-curated,CCRI Sakrand has developed CLCuV resistant varieties viz CRIS-467
+EX01,yellow rust,Disease,sameAs,stripe rust,Disease,usda-stripe-rust,COMMON NAME,external-reference-curated,"Stripe rust, yellow rust"
+EX02,stripe rust,Disease,causedBy,Puccinia striiformis f. sp. tritici,Pathogen,fao-wheat-rusts,Table 13.1,external-reference-curated,Stripe rust | Puccinia striiformis f. sp. tritici
+EX03,leaf rust,Disease,causedBy,Puccinia triticina,Pathogen,fao-wheat-rusts,Leaf rust section,external-reference-curated,P. triticina will be used for the leaf rust on wheat
+EX04,stem rust,Disease,causedBy,Puccinia graminis,Pathogen,fao-wheat-rusts,Stem rust section,external-reference-curated,causal organism of wheat stem rust was named P. graminis
+EX05,stripe rust,Disease,hasSymptom,yellow stripes,Symptom,usda-stripe-rust,Symptoms,external-reference-curated,yellowish uredinia appear in linear rows ... a stripe the length of the leaf
+EX06,stripe rust,Disease,affectsCrop,Wheat,Crop,fao-wheat-rusts,Table 13.1,external-reference-curated,Stripe rust ... Bread and durum wheats
