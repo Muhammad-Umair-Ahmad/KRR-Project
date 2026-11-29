@@ -160,7 +160,7 @@ Iteration 1 server results are kept separately and are not presented as fresh It
 | `web/frontend/`, `web/server.py`, `web/static/`, `app/` | React frontend, FastAPI API, preserved research UI and Streamlit |
 | `data/raw/`, `data/curated/` | Six unchanged sources and traceable correction/extension tables |
 | `ontology/`, `rdf/` | Current schema, SHACL, explicit data, separate inferred delta and text index |
-| `sparql/queries/` | 27 executable queries |
+| `sparql/queries/` | 29 executable query files |
 | `results/` | Actual build, reasoning, validation, prediction and evaluation outputs |
 | `docs/iteration1/` | Original CQs/mapping, reports, URI/model documentation and visualizations |
 | `docs/briefs/` | User-supplied project and Iteration 2 briefs |
