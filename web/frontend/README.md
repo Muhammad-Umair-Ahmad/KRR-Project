@@ -80,7 +80,7 @@ npm --prefix web/frontend run build
 .venv/bin/python -m pytest -q
 ```
 
-36 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
+44 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
 reversal, full-scene triangle budget, droplets, repeatable particles and the connected conversation.
 `@react-three/test-renderer` mounts the actual scene graph and advances frames headlessly. Its CJS Three
 instance is matched in `vitest.config.ts`; production uses Vite's normal ESM build. These tests do not
@@ -126,3 +126,33 @@ mobile (new line) and desktop (send); clearing requires an explicit final action
 keyboard-operable before data finishes loading. See `docs/usability.md` at the repository root for the
 behavior map and verification limits. Tests check critical palette tokens, not full accessibility
 conformance. Final browser/device and farmer testing remain necessary.
+
+
+## Full-screen chat workspace
+
+`ChatWorkspace.tsx` replaces the document-style chat header/footer with a 100dvh application shell.
+The desktop sidebar provides Home & introduction (`/`), Chat assistant (`/chat`, active) and Research lab.
+On mobile, Menu opens a native modal navigation drawer with Close, Escape dismissal and focus return.
+The conversation scrolls within its pane while the composer stays at the bottom. The page itself has
+no promotional footer or large introductory section. Short/keyboard-sized viewports prioritize the
+composer and conversation. The viewport includes progressive `interactive-widget=resizes-content`.
+
+Farm details open on demand: alongside chat on desktop, or as a dedicated panel on mobile with Back
+to chat. This hides rather than unmounts the conversation, preserving an unsent question while editing
+context. Existing history, sources and RDF downloads retain the same APIs. The small animated garden
+remains in the compact chat heading, with a 256px companion shadow map and pause/reduced-motion support.
+`workspace.css` scopes these layout changes to `/chat`; the full-screen intro remains unchanged.
+Tests cover sidebar destinations, active state, mobile menu focus/Escape and draft retention when
+switching to farm details. Browser layout and keyboard/device rendering still need visual verification.
+
+
+## Research lab workspace
+
+`/explorer` uses `web/static/index.html`, `lab.css`, and `lab.js` alongside the existing
+`app.js` and `farm.js` tools. The viewport shell has a desktop sidebar and native mobile
+navigation dialog. Knowledge overview, Evidence search, Model comparison, Sowing planner
+and Rule workbench remain directly addressable by hash. The overview separates live graph
+counts from saved validation, symbolic reasoning, regression, TransE and LLM experiment reports.
+Missing reports stay unrecorded; authored fixture agreement and automatic scores are explicitly
+distinguished from independent agronomic accuracy. Tests exercise real static scripts for report
+rendering, vertical tab navigation, mobile menu dismissal, focus restoration and tool selection.

@@ -118,7 +118,7 @@ export function World({state,compact}:{state:DioramaState;compact:boolean}){
   });
   return <>
     <ambientLight intensity={.38}/><hemisphereLight args={['#fff3df','#67543a',1.2]}/>
-    <directionalLight ref={light} position={[-4,7,4]} color="#ffe8bb" intensity={3.2} castShadow shadow-mapSize-width={compact?512:1024} shadow-mapSize-height={compact?512:1024} shadow-camera-left={-5} shadow-camera-right={5} shadow-camera-top={6} shadow-camera-bottom={-4} shadow-normalBias={.035} shadow-bias={-.0001} shadow-radius={4}/>
+    <directionalLight ref={light} position={[-4,7,4]} color="#ffe8bb" intensity={3.2} castShadow shadow-mapSize-width={compact?(state.companion?256:512):1024} shadow-mapSize-height={compact?(state.companion?256:512):1024} shadow-camera-left={-5} shadow-camera-right={5} shadow-camera-top={6} shadow-camera-bottom={-4} shadow-normalBias={.035} shadow-bias={-.0001} shadow-radius={4}/>
     <directionalLight position={[4,3,-4]} color="#dce8e1" intensity={1.35}/>
     <group position={[0,.1,0]}><Soil state={state}/><Plant state={state}/><FallingSeed state={state}/><Particles state={state} compact={compact}/></group>
     <group ref={beams} position={[-.7,1.9,-.2]} rotation={[0,0,-.42]}>

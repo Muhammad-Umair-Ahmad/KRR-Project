@@ -22,6 +22,7 @@ function showError(el, err) {
 
 // ---------------------------------------------------------------- tabs
 function show(view) {
+  window.researchLab?.viewChanged(view);
   document.querySelectorAll(".tabs button").forEach(b => {
     const selected = b.dataset.view === view;
     b.setAttribute("aria-selected", String(selected)); b.tabIndex = selected ? 0 : -1;
@@ -36,9 +37,9 @@ document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click
 document.querySelector('.tabs').addEventListener('keydown', event => {
   const tabs = [...document.querySelectorAll('.tabs button')];
   const index = tabs.indexOf(document.activeElement);
-  if (index < 0 || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+  if (index < 0 || !['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(event.key)) return;
   event.preventDefault();
-  const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+  const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (['ArrowRight','ArrowDown'].includes(event.key) ? 1 : -1) + tabs.length) % tabs.length;
   tabs[next].focus(); show(tabs[next].dataset.view);
 });
 window.addEventListener('hashchange', () => {const view = location.hash.slice(1); if (['farm','ask','compare','planner','graph'].includes(view)) show(view);});
@@ -126,9 +127,11 @@ $("#cmp-form").addEventListener("submit", async e => {
   e.preventDefault();
   const q = $("#cq").value.trim();
   if (!q) return;
+  const button = $("#cmp-btn");
+  if(button.disabled)return;button.disabled=true;
   const out = $("#cmp-result");
   out.innerHTML = `<div class="compare-grid"><div class="cmp-col cmp-plain"><h3>Language model alone</h3><p class="sub">No graph, no sources</p><div id="cmp-a"></div></div>
-    <div class="cmp-col cmp-grounded"><h3>Language model with the knowledge graph</h3><p class="sub">Answers only from retrieved facts, cites them</p><div id="cmp-b"></div></div></div>`;
+    <div class="cmp-col cmp-grounded"><h3>Language model with the knowledge graph</h3><p class="sub">Retrieved evidence and checked citation IDs</p><div id="cmp-b"></div></div></div>`;
   loading($("#cmp-a"), "Asking the model…");
   loading($("#cmp-b"), "Waiting for the first answer…");
   try {
@@ -140,6 +143,7 @@ $("#cmp-form").addEventListener("submit", async e => {
     const b = await api("/api/ask", { question: q, mode: "grounded" });
     $("#cmp-b").innerHTML = groundedHTML(b, { tech: false }).replace('class="answer-grid"', 'class="answer-grid" style="grid-template-columns:1fr;gap:20px"');
   } catch (err) { showError($("#cmp-b"), err); }
+  button.disabled=false;
 });
 
 // ---------------------------------------------------------------- planner
@@ -197,30 +201,8 @@ async function loadGraph() {
   try {
     const g = await api("/api/graph");
     graphLoaded = true;
-    const c = g.classes, s = g.stats, fmt = n => Number(n).toLocaleString("en-US");
-    const facts = [[s.explicit_triples, "stored triples"], [s.inferred_triples, "inferred triples"], [c.Crop, "crops"], [c.SeedVariety, "seed varieties"],
-      [c.VarietyRecord, "variety listings"], [c.PlantingWindow, "sowing windows"], [c.AgroEcologicalZone, "agro-ecological zones"], [c.Organization, "breeding institutes"],
-      [c.Disease + c.Pest, "diseases and pests"], [c.ProtectionEvidence, "sourced crop-protection facts"], [c.DocumentChunk, "PDF passages"], [c.QAPair, "unvalidated Q&A records"]];
-    let html = `<div class="ledger"><section><h3>The graph today</h3><p class="sub">Loaded in ${s.load_seconds}s. Answers use the stored and inferred triples; Q&amp;A records are shown only as unvalidated context.</p>
-      <div class="facts">${facts.map(([n, l]) => `<div><b>${fmt(n)}</b><span>${l}</span></div>`).join("")}</div></section>`;
-    if (g.inference) {
-      const rules = Object.entries(g.inference.by_rule).sort((a, b) => b[1] - a[1]);
-      const max = rules[0][1];
-      const names = { "rdfs9-subclass": "Subclass", "rdfs7-subproperty": "Sub-property", "owl-inverse": "Inverse property", "owl-property-chain": "Property chain", "rdfs3-range": "Range", "owl-transitive": "Transitive property", "owl-sameas": "Same as (synonyms)" };
-      html += `<section><h3>How facts are inferred</h3><p class="sub">Seven OWL 2 RL rules derive ${fmt(g.inference.inferred_triples)} facts that are never stored, such as a variety's breeder through the property chain, or a zone being in Pakistan through transitivity. Every inferred fact remembers its rule, so answers can show the reasoning path.</p>
-        <div class="bars">${rules.map(([r, n]) => `<span>${names[r] || r}</span><div class="track"><div class="fill${r === "owl-property-chain" ? " hi" : ""}" style="width:${Math.max(n / max * 100, 0.6)}%"></div></div><span class="num">${fmt(n)}</span>`).join("")}</div></section>`;
-    }
-    if (g.linkpred) {
-      const m = g.linkpred.test_metrics_mean_std;
-      const row = (rel, label) => ["transe", "frequency", "random"].map(k => `<span>${label}: ${k === "transe" ? "TransE" : k === "frequency" ? "most frequent" : "random"}</span><div class="track"><div class="fill${k === "transe" ? " hi" : ""}" style="width:${m[rel][k].MRR.mean * 100}%"></div></div><span class="num">MRR ${m[rel][k].MRR.mean.toFixed(3)}</span>`).join("");
-      html += `<section><h3>Predicting missing links</h3><p class="sub">TransE embeddings were trained with 20% of the links hidden. They rank the hidden province or breeder of a variety higher than both baselines. Predictions are always labelled and never stored as facts.</p>
-        <div class="bars">${row("varietyListedInRegion", "Province")}${row("varietyBredBy", "Breeder")}</div></section>`;
-    }
-    if (g.eval) {
-      html += `<section><h3>Does the graph help?</h3><p class="sub">On ${g.eval.n} competency questions, with the same model (${esc(g.eval.model)}), the saved automatic first-pass check scored ${g.eval.correct_A_auto}/${g.eval.n} for the model alone and ${g.eval.correct_B_auto}/${g.eval.n} with the graph. These are saved experimental results, not a guarantee for new questions. Review the actual answers and manual-review file before reporting final correctness.</p></section>`;
-    }
-    out.innerHTML = html + "</div>";
-  } catch (err) { showError(out, err); }
+    out.innerHTML = window.researchLab.renderOverview(g);
+  } catch (err) { graphLoaded = false; showError(out, err); }
 }
 
 // ---------------------------------------------------------------- start
@@ -244,11 +226,10 @@ show(['farm','ask','compare','planner','graph'].includes(initialResearchView) ? 
   } catch {}
   try {
     const o = await api("/api/options");
+    if(o.today)$("#p-date").value=o.today;
     $("#p-prov").insertAdjacentHTML("beforeend", o.provinces.map(p => `<option>${esc(p)}</option>`).join(""));
     $("#p-crop").insertAdjacentHTML("beforeend", o.crops.map(p => `<option>${esc(p)}</option>`).join(""));
   } catch {}
-  const d = new Date();
-  $("#p-date").value = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   // shareable links: ?q=... asks a question, ?compare=... compares, #planner?date=2026-06-07 runs the planner
   const params = new URLSearchParams(location.search);
   if (params.get("q")) { show("ask"); $("#q").value = params.get("q"); ask(params.get("q")); }

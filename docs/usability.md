@@ -4,12 +4,13 @@
 |---|---|---|---|
 | Welcome | Explain the product through five 3D growth chapters | Warm soil, harvest light, studio diorama, side instruction card | `/` (always); Welcome from the chat navigation |
 | Chat assistant | Ask questions and read source-backed guidance | Cream conversation surface, sage farm panel, small animated garden | `/chat`; final intro button or Chat assistant |
-| Research lab | Inspect graph coverage, compare models and test rules | Dark green workspace header, labelled tool tabs, technical evidence | `/explorer#graph`; Research lab |
+| Research lab | Inspect graph coverage, compare models and test rules | Sage sidebar, cream report cards, labelled tools and scoped evidence | `/explorer#graph`; Research lab |
 
 The intro is a self-contained full-screen story, with no shared navigation or footer. Its chat button
-appears only in the final chapter. Chat and research retain shared navigation names and active-page markers. The research
+appears only in the final chapter. Chat uses a persistent desktop sidebar or a mobile menu; research uses the same sidebar destinations
+and active-page markers. The research
 workspace has its own title/badge and a link back to the farmer-facing conversation. Its tabs support
-Left/Right, Home/End, roving focus and labelled panels. Research data loading does not delay tab access.
+Up/Down, Left/Right, Home/End, roving focus and labelled panels. Research data loading does not delay tab access.
 
 The chat page has one primary heading, a conversation heading and an optional farm-details panel.
 User questions, assistant results, follow-up questions, sources and technical reasoning use different
@@ -37,3 +38,14 @@ entry, source disclosure, evidence wording, reading-palette contrast and existin
 Browser visual inspection, text zoom/reflow, screen-reader testing and real-device ergonomics remain
 unverified because the computer-use browser host is unavailable. User testing with farmers is still
 needed to establish that labels and flows are understandable in practice.
+
+
+The chat occupies the viewport with an independently scrolling transcript and a bottom composer.
+Its sidebar clearly links to Home & introduction. On mobile, the native modal menu traps focus while
+open; Close and Escape return focus to Menu. Farm details are optional and do not take permanent
+conversation width. Switching between farm details and chat preserves a question draft.
+
+The research overview separates live knowledge counts from saved validation and experiment reports.
+Its mobile menu supports Close, Escape and focus restoration; selecting a tool focuses its heading.
+Missing reports are labelled, prediction scores stay separate from verified advisory facts, and
+automatic model scores retain their human-review limitations. Tables scroll within their own region.

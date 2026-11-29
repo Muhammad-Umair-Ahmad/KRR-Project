@@ -81,7 +81,7 @@ context. Sources, why/why-not criteria and downloadable decision RDF are include
 is stored in `.runtime/advisory.sqlite3`; the browser retains only its opaque session ID. Reset removes
 that session and its history. This is a local demo, without multi-user authentication.
 
-Explore graph, Compare, Sowing Planner and Inside the Graph remain available at `/explorer`.
+The full-screen Research lab at `/explorer` includes Knowledge overview, Evidence search, Model comparison, Sowing planner and Rule workbench, with sidebar and mobile navigation. Its overview separates live graph coverage from saved validation and experiment results.
 The complete React/Tailwind/Three.js/GSAP implementation and development instructions are in
 [web/frontend/README.md](web/frontend/README.md). Without a frontend build, the server serves the earlier UI. The connected advisor
 and planner need no LLM. Optional AI explanation can display only sentences matching cited source text;

@@ -3,10 +3,10 @@ import { MapPin, ChevronDown, Check, RotateCcw, SlidersHorizontal } from 'lucide
 import type { FarmContext, Options } from '../lib/types';
 import { CropIcon } from './CropIcon';
 import { useMedia } from '../hooks/useMedia';
-export default function FarmProfile({context,options,update,save,reset,disabled,notice}: {context:FarmContext;options:Options|null;update:(p:Partial<FarmContext>)=>void;save:()=>Promise<boolean>;reset:()=>Promise<void>;disabled:boolean;notice:string}) {
+export default function FarmProfile({context,options,update,save,reset,disabled,notice,expanded=false}: {expanded?:boolean;context:FarmContext;options:Options|null;update:(p:Partial<FarmContext>)=>void;save:()=>Promise<boolean>;reset:()=>Promise<void>;disabled:boolean;notice:string}) {
   const [confirmClear,setConfirmClear]=useState(false);
   const compact=useMedia('(max-width: 767px)');
-  return <aside className="farm-panel" aria-label="Farm details"><details className="farm-details" open={!compact}><summary><span className="farm-panel-heading"><span className="icon-tile"><MapPin size={19}/></span><span>Your farm details<small>Help us match guidance to your field.</small></span></span><ChevronDown size={17}/></summary>
+  return <aside className="farm-panel" aria-label="Farm details"><details className="farm-details" open={expanded||!compact}><summary><span className="farm-panel-heading"><span className="icon-tile"><MapPin size={19}/></span><span>Your farm details<small>Help us match guidance to your field.</small></span></span><ChevronDown size={17}/></summary>
     <form onSubmit={e=>{e.preventDefault();void save();}}><fieldset disabled={disabled}>
       <label>Province<select value={context.province} onChange={e=>update({province:e.target.value})}><option value="">Choose your province</option>{(options?.core_provinces||['Punjab','Sindh']).map(p=><option key={p}>{p}</option>)}</select></label>
       <label>Planning date<input aria-label="Planning date" type="date" value={context.date} onChange={e=>update({date:e.target.value})}/></label>

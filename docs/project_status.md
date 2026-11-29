@@ -81,10 +81,10 @@ The scene uses actual 3D geometry; no flat image or SVG replaces it. Reduced mot
 manual chapter controls. A WebGL failure displays accessible text with access to the assistant.
 
 The complete model contains 13,184 triangles including every particle instance. Headless tests mount the
-actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Thirty-six
+actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Forty-four
 frontend regression tests and 78 backend tests pass. Production TypeScript/Vite build and HTTP checks
 pass. Visual browser inspection, shader appearance and Android FPS remain unverified because the
-browser host is unavailable. The earlier research UI stays at `/explorer`. No sample answers are faked.
+browser host is unavailable. The research workspace stays at `/explorer`. No sample answers are faked.
 See `web/frontend/README.md` for component boundaries, setup and verification limits.
 
 
@@ -98,3 +98,17 @@ The seed reveal now uses a sculpted shell/seam/hilum, a gravity-shaped descent, 
 closer camera framing during planting, smoother crop geometry and softer earth/lighting treatment.
 Intro tests verify the absence of shared site chrome and early chat links, including with the old
 completion preference set. Geometry and reversal tests pass; final visual GPU quality remains unverified.
+
+
+The chat is now a full-screen application shell with a desktop navigation sidebar and a mobile modal
+menu. Home & introduction returns to the root story. The composer stays visible while the conversation
+scrolls; farm details open as an optional side panel or a mobile form view. Sidebar keyboard focus,
+Escape dismissal and unsent-draft retention when toggling farm details have regression tests.
+
+
+The research lab now shares the full-screen sidebar/navigation pattern with the chat. Its five tools
+remain functional, while the overview distinguishes live inventory from saved validation, inference,
+farmer-journey fixtures, TransE rankings and LLM comparison scores. Supporting report text is enlarged,
+mobile navigation uses a native dialog, and vertical keyboard tabs are supported. The current checks
+pass 44 frontend tests, 78 backend tests and the production build. API/asset verification is recorded
+in `results/audit/research_lab.json`; browser/device visual verification remains unavailable.

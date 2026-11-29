@@ -1,0 +1,30 @@
+{
+  "surface": "Full-screen chat workspace and responsive navigation sidebar",
+  "pages_http": {
+    "/": 200,
+    "/chat": 200,
+    "/chat/": 200,
+    "/explorer": 200
+  },
+  "assets_served": [
+    "growthTimeline-DIZBR_nw.js",
+    "index-B176lSM0.js",
+    "HarvestScene-ClwWOQHm.js",
+    "play-Bm_EIZVd.js",
+    "Assistant-C38eE7Av.js",
+    "HarvestWelcome-NLWTdd3v.js",
+    "index-dJyHp08h.css"
+  ],
+  "frontend_tests_passed": 40,
+  "real_advisor_connected": true,
+  "saved_context_restored": true,
+  "component_checks": [
+    "home introduction destination",
+    "active chat navigation",
+    "no shared header/footer on chat",
+    "mobile menu Escape and focus restoration",
+    "mobile draft retained through farm details",
+    "desktop conversation stays visible with context panel"
+  ],
+  "visual_qa": "Browser host unavailable; exact layout, native focus trapping and device keyboard rendering still require browser verification."
+}

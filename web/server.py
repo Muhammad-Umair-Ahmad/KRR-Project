@@ -242,10 +242,12 @@ def graph_stats():
         "llm": q.llm.name,
         "classes": {c: count(c) for c in ("Crop", "SeedVariety", "VarietyRecord", "PlantingWindow", "AgroEcologicalZone",
                                           "Province", "Organization", "Disease", "Pest", "Pathogen", "QAPair",
-                                          "DocumentChunk", "ProtectionEvidence", "AdvisoryClaim", "TreatmentAuthorization")},
+                                          "DocumentChunk", "SourceDocument", "ProtectionEvidence", "AdvisoryClaim", "TreatmentAuthorization")},
         "inference": _json(RESULTS / "reasoning" / "inference_summary.json"),
         "linkpred": _json(RESULTS / "linkpred" / "metrics.json"),
         "eval": _json(max((RESULTS / "eval").rglob("summary.json"), key=lambda p: p.stat().st_mtime, default=Path("-"))),
+        "validation": _json(RESULTS / "validation" / "validation_summary.json"),
+        "journey_evaluation": (_json(RESULTS / "farmer_journeys" / "results.json") or {}).get("summary"),
     }
 
 

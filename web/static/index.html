@@ -2,37 +2,39 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <title>Research lab — Kisan Zindabad</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;650;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/lab.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%233D4528'/%3E%3Cpath d='M16 26V8M16 12l-4-3M16 12l4-3M16 17l-4-3M16 17l4-3M16 22l-4-3M16 22l4-3' stroke='%23FFCF1A' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
 <body>
 <a class="lab-skip" href="#research-workspace">Skip to research tools</a>
-<header class="topbar">
-  <a class="wordmark" href="/" aria-label="Kisan Zindabad home">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V6M16 11l-5-4M16 11l5-4M16 17l-5-4M16 17l5-4M16 23l-5-4M16 23l5-4" /></svg>
-    <span>Kisan Zindabad <small class="lab-badge">Research lab</small></span>
-  </a>
-  <nav class="app-nav" aria-label="Main navigation"><a href="/?welcome=1">Welcome</a><a href="/chat">Chat assistant</a><a href="/explorer#graph" aria-current="page">Research lab</a></nav>
-  <nav class="tabs" role="tablist" aria-label="Sections">
-    <button role="tab" data-view="farm" aria-selected="false">Rule workflow</button>
-    <button role="tab" data-view="ask" aria-selected="false">Graph search</button>
-    <button role="tab" data-view="compare" aria-selected="false">Model comparison</button>
-    <button role="tab" data-view="planner" aria-selected="false">Sowing planner</button>
-    <button role="tab" data-view="graph" aria-selected="true">Knowledge graph</button>
+<div class="lab-shell">
+<aside class="lab-sidebar" aria-label="Application sidebar">
+  <a class="wordmark" href="/" aria-label="Kisan Zindabad home"><span class="lab-brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 24C4 13 15 6 25 5c1 13-5 22-16 19Z"/><path d="m9 25 12-14M14 19v-6m0 6 7 1"/></svg></span><span>Kisan<span class="lab-brand-second">Zindabad<span>.</span></span></span></a>
+  <nav class="app-nav" aria-label="Main navigation"><a href="/">⌂ <span>Home & introduction</span></a><a href="/chat">↗ <span>Chat assistant</span></a><a href="/explorer#graph" aria-current="page">◈ <span>Research lab</span></a></nav>
+  <p class="lab-nav-label">RESEARCH TOOLS</p>
+  <nav class="tabs" role="tablist" aria-label="Research tools" aria-orientation="vertical">
+    <button role="tab" data-view="graph" aria-selected="true"><span class="tool-number" aria-hidden="true">01</span><span>Knowledge overview<small>Coverage, reasoning & checks</small></span></button>
+    <button role="tab" data-view="ask" aria-selected="false"><span class="tool-number" aria-hidden="true">02</span><span>Evidence search<small>Inspect answers & source paths</small></span></button>
+    <button role="tab" data-view="compare" aria-selected="false"><span class="tool-number" aria-hidden="true">03</span><span>Model comparison<small>LLM-only and grounded runs</small></span></button>
+    <button role="tab" data-view="planner" aria-selected="false"><span class="tool-number" aria-hidden="true">04</span><span>Sowing planner<small>Query calendar windows</small></span></button>
+    <button role="tab" data-view="farm" aria-selected="false"><span class="tool-number" aria-hidden="true">05</span><span>Rule workbench<small>Test contextual decisions</small></span></button>
   </nav>
-  <p class="status" id="status" aria-live="polite">Connecting to the graph…</p>
-</header>
+  <div class="lab-sidebar-foot"><strong>Knowledge Representation<br/>& Reasoning</strong><span>AI-3001 · Fall 2026 · krr-06</span><a href="/api/docs" target="_blank" rel="noopener">API documentation ↗</a></div>
+</aside>
+<div class="lab-main">
+<header class="topbar lab-toolbar"><div class="lab-toolbar-identity"><button class="lab-menu-trigger" id="lab-menu-trigger" aria-label="Open navigation menu" aria-controls="lab-menu" aria-expanded="false">☰ <span>Menu</span></button><div><span class="lab-eyebrow">KISAN ZINDABAD / RESEARCH</span><p id="lab-location">Knowledge overview</p></div></div><p class="status" id="status" role="status">Connecting to the graph…</p></header>
+<main id="research-workspace" tabindex="-1">
 
-<main id="research-workspace">
   <section class="view" id="view-farm" role="tabpanel" hidden>
-    <div class="page-head"><h1>Test the connected advisory rules</h1>
+    <div class="page-head"><p class="lab-section-kicker">05 / CONTEXTUAL REASONING</p><h1>Rule workbench</h1>
       <p>Inspect the rule workflow using structured inputs. For the farmer-facing conversation, <a href="/chat">open the Chat assistant</a>. Each result here shows its evidence and why alternatives were excluded.</p>
-      <p class="scope-note">Decision scope: wheat, rice and cotton in Punjab and Sindh. Other crops remain available in Explore the graph. Images are not used.</p></div>
+      <p class="scope-note">Decision scope: wheat, rice and cotton in Punjab and Sindh. Other crops remain available through Evidence search. Images are not used.</p></div>
     <div class="farm-layout">
       <aside class="farm-profile">
         <h2>Your farm context</h2>
@@ -80,8 +82,8 @@
   <section class="view" id="view-ask" role="tabpanel" hidden>
     <div class="field">
       <div class="field-inner">
-        <h1>Ask what to sow, which seed to choose, and what is wrong with your crop.</h1>
-        <p class="lede">Answers come from a knowledge graph built on Pakistan's crop calendar, the registered variety list and the Agriculture Year Book. Every claim points to the record it came from. When the graph has no evidence, it says so.</p>
+        <p class="lab-section-kicker">02 / SOURCE INSPECTION</p><h1>Follow an answer to its evidence.</h1>
+        <p class="lede">Run a question against the graph, inspect linked entities and review the retrieved records, queries and model prompt. Citation IDs identify evidence; they do not prove that generated wording follows from it.</p>
         <form class="askbox" id="ask-form">
           <label for="q" class="sr">Your question</label>
           <textarea id="q" rows="2" placeholder="e.g. Which wheat varieties are recommended for the Pothowar region, and who bred them?"></textarea>
@@ -96,12 +98,12 @@
   <!-- COMPARE ---------------------------------------------------------- -->
   <section class="view" id="view-compare" role="tabpanel" hidden>
     <div class="page-head">
-      <h1>Same question, same model, with and without the graph</h1>
-      <p>The plain answer comes from the language model alone. The grounded answer may only use facts retrieved from the knowledge graph, and has to cite them.</p>
+      <p class="lab-section-kicker">03 / COMPARATIVE EXPERIMENT</p><h1>What changes when the graph helps?</h1>
+      <p>Send the same question to the configured model with and without retrieved evidence. Review the actual wording, source citations and gaps side by side. Grounding is not a guarantee of correctness.</p>
       <form class="askbox compact" id="cmp-form">
         <label for="cq" class="sr">Question to compare</label>
         <textarea id="cq" rows="2" placeholder="e.g. Which registered fungicide should I spray on wheat for yellow rust, and at what dose?"></textarea>
-        <button type="submit" class="go">Compare answers</button>
+        <button type="submit" class="go" id="cmp-btn">Compare answers</button>
       </form>
     </div>
     <div class="compare" id="cmp-result"></div>
@@ -110,8 +112,8 @@
   <!-- PLANNER ---------------------------------------------------------- -->
   <section class="view" id="view-planner" role="tabpanel" hidden>
     <div class="page-head">
-      <h1>What can be sown on a given day?</h1>
-      <p>Pick a date and, if you like, a province or crop. The planner reads the crop-calendar windows straight from the graph. No language model is involved, so results appear at once.</p>
+      <p class="lab-section-kicker">04 / CALENDAR RETRIEVAL</p><h1>Explore a season’s sowing windows.</h1>
+      <p>Filter the source calendar by date, province and crop. This is graph retrieval without a language model; calendar coverage is not a farm-specific suitability assessment.</p>
       <form class="planner-form" id="plan-form">
         <label>Date<input type="date" id="p-date" required></label>
         <label>Province<select id="p-prov"><option value="">All of Pakistan</option></select></label>
@@ -125,20 +127,29 @@
   <!-- GRAPH ------------------------------------------------------------ -->
   <section class="view" id="view-graph" role="tabpanel">
     <div class="page-head">
-      <h1>What the advisor knows, and how it reasons</h1>
-      <p>Counts are read live from the loaded graph; the reasoning and evaluation figures come from the project's result files.</p>
+      <p class="lab-section-kicker">01 / KNOWLEDGE & REASONING</p><h1>A closer look at the knowledge.</h1>
+      <p>Inspect the loaded graph, saved consistency checks and evaluation evidence. Live counts and saved experiments are labelled separately so you can assess what each number means.</p>
     </div>
-    <div id="graph-out" class="graph-out"></div>
+    <div class="lab-overview-actions"><button type="button" data-lab-view="ask">Inspect evidence ↗</button><button type="button" data-lab-view="compare">Compare model answers ↗</button><a href="/api/graph" target="_blank" rel="noopener">View data JSON ↗</a></div><div id="graph-out" class="graph-out" aria-live="polite"></div>
   </section>
 </main>
 
-<footer class="foot">
-  <p>AI-3001 Knowledge Representation and Reasoning, team krr-06. Answers are advice from listed sources, not a substitute for your local agriculture extension office. Spray products and doses are never suggested.</p>
-</footer>
+</div></div>
+<dialog id="lab-menu" class="lab-mobile-menu" aria-label="Research navigation menu" aria-modal="true">
+  <div class="lab-dialog-head"><strong>Research lab</strong><button id="lab-menu-close" aria-label="Close navigation menu">×</button></div>
+  <nav aria-label="Main navigation"><a href="/">Home & introduction</a><a href="/chat">Chat assistant</a></nav>
+  <p class="lab-nav-label">RESEARCH TOOLS</p>
+  <nav class="lab-mobile-tools" aria-label="Research tools">
+    <a href="#graph" data-lab-view="graph">Knowledge overview</a><a href="#ask" data-lab-view="ask">Evidence search</a><a href="#compare" data-lab-view="compare">Model comparison</a><a href="#planner" data-lab-view="planner">Sowing planner</a><a href="#farm" data-lab-view="farm">Rule workbench</a>
+  </nav>
+  <p class="lab-dialog-note">Inspect evidence, follow the rules and review the limits behind each result.</p>
+</dialog>
+
 
 <template id="tpl-loading">
   <div class="loading" role="status"><span class="sprout" aria-hidden="true"></span><span class="loading-text">Searching the graph…</span></div>
 </template>
+<script src="/static/lab.js"></script>
 <script src="/static/app.js"></script>
 <script src="/static/farm.js"></script>
 </body>

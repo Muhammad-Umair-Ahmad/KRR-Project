@@ -1,0 +1,73 @@
+{
+  "surface": "Research lab full-screen workspace",
+  "verification": "FastAPI TestClient HTTP requests against real graph and saved reports",
+  "http": {
+    "/": 200,
+    "/chat": 200,
+    "/explorer": 200,
+    "/static/lab.js": 200,
+    "/static/lab.css": 200,
+    "/static/app.js": 200,
+    "/static/farm.js": 200,
+    "/api/options": 200,
+    "/api/graph": 200
+  },
+  "classes": {
+    "Crop": 99,
+    "SeedVariety": 1346,
+    "VarietyRecord": 1267,
+    "PlantingWindow": 102,
+    "AgroEcologicalZone": 17,
+    "Province": 7,
+    "Organization": 321,
+    "Disease": 37,
+    "Pest": 8,
+    "Pathogen": 4,
+    "QAPair": 25410,
+    "DocumentChunk": 429,
+    "SourceDocument": 17,
+    "ProtectionEvidence": 61,
+    "AdvisoryClaim": 40,
+    "TreatmentAuthorization": 0
+  },
+  "validation": {
+    "functional_properties_are_simple": true,
+    "non_simple_functional": [],
+    "with_data_triples": 37095,
+    "hermit_consistent": true,
+    "hermit_unsatisfiable_classes": [],
+    "hermit_seconds": 1.3,
+    "individuals": 3349,
+    "classes": 49,
+    "shacl_conforms": true,
+    "shacl_seconds": 29.5,
+    "disjointness_violations": 0,
+    "functional_violations": 0
+  },
+  "journey_evaluation": {
+    "question_set": "farmer_journeys",
+    "cases": 30,
+    "fixture_agreement": 1.0,
+    "retrieval": {
+      "cases_with_candidates": 15,
+      "cases_with_follow_up": 17
+    },
+    "citation_integrity": 1.0,
+    "candidate_evidence_coverage": 1.0,
+    "provenance_locator_coverage": 1.0,
+    "completeness_by_status": {
+      "complete": 5,
+      "insufficient": 6,
+      "needs_clarification": 9,
+      "partial": 10
+    },
+    "refusal_fixture_agreement": 1.0,
+    "agronomic_correctness": "Independent agronomist review pending; fixture agreement is not a clinical or field accuracy estimate.",
+    "llm_semantic_entailment": "Not measured by this deterministic benchmark. Use the original comparative LLM experiment and manual review.",
+    "limitations": "Authored regression scenarios, not a random or held-out sample. Unknown data is not a negative agronomic fact."
+  },
+  "frontend_tests_passed": 44,
+  "backend_tests_passed": 78,
+  "production_build": "passed; existing lazy 3D chunk size warning",
+  "visual_qa": "Browser host unavailable; pixel layout and real-device ergonomics remain unverified."
+}
