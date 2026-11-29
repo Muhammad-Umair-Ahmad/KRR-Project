@@ -51,3 +51,6 @@ Missing reports are labelled, prediction scores stay separate from verified advi
 automatic model scores retain their human-review limitations. Tables scroll within their own region.
 
 Crop check tools are collapsible. Farmers can inspect present/absent/unknown observations, start or resume an investigation, and select reply language. Symptom questions expose Yes/No/Not sure or their Roman Urdu/Urdu equivalents; only current applicable actions stay enabled. Tomato/potato photos require explicit submission after selection and support a preview and removal. Original source evidence stays English where untranslated. Native Chrome verified a Roman Urdu diagnostic question and a negative follow-up; mobile and field ergonomics remain unverified.
+
+
+On 29 November, native Chrome checks verified the repaired desktop and emulated 440×956 chat: long responses scroll within the transcript while the composer stays visible; mobile navigation opens/closes, follow-up questions submit, and source records expand. Regression checks protect the workspace sizing boundaries. Earlier browser-unavailable notes remain applicable to the untested research visual layout and physical-device/screen-reader work. Emulation does not establish Android performance or on-screen keyboard behavior.

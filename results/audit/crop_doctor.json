@@ -32,7 +32,7 @@
     "explicit_triples": 199413,
     "inferred_triples": 62104,
     "text_passages": 25839,
-    "load_seconds": 3.7
+    "load_seconds": 3.4
   },
   "validation": {
     "validation_scope": "SHACL on full explicit instances; HermiT on entity-level export excluding text records.",
@@ -127,8 +127,8 @@
   },
   "runtime_trace_hermit_consistent": true,
   "runtime_trace_sparql_rows": 4,
-  "frontend_tests_passed": 48,
-  "backend_tests_passed": 105,
+  "frontend_tests_passed": 50,
+  "backend_tests_passed": 108,
   "production_build": "passed; existing lazy 3D chunk-size warning",
   "roman_urdu_negative_followup": true,
   "photo_runtime_smoke": {
@@ -140,12 +140,16 @@
   "browser_checks": {
     "method": "native Chrome accessibility API because browser connector unavailable",
     "verified": [
-      "chat desktop layout initial inspection",
+      "chat desktop long-answer layout and pinned composer",
+      "mobile 440x956 emulated layout and pinned composer",
+      "mobile navigation open/close",
+      "wheat yellow-stripes question and 30-day follow-up",
+      "source disclosure",
       "Roman Urdu language selection",
       "Tomato brown-spots question",
       "multiple possible causes and citations",
       "Nahi recorded; next question changed"
     ],
-    "limits": "Full research-page visual inspection, mobile/device ergonomics and field-image accuracy remain unverified."
+    "limits": "Full research-page visual inspection, physical-device keyboard/ergonomics, Android FPS and field-image accuracy remain unverified."
   }
 }

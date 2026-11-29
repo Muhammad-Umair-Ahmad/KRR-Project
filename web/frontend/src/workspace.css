@@ -16,3 +16,8 @@ html:has(.page-chat){scroll-padding-top:0}.page-chat{height:100vh;height:100dvh;
 /* Preserve the composer when a software keyboard or short landscape viewport reduces height. */
 @media(max-height:450px){.page-chat .fullscreen-assistant .assistant-section-head{height:54px;min-height:54px}.page-chat .fullscreen-assistant .assistant-section-head>div:first-child>p,.fullscreen-assistant .chat-topbar,.fullscreen-assistant .chat-garden,.fullscreen-assistant .question-help,.fullscreen-assistant .composer-bottom,.fullscreen-assistant .assistant-scope{display:none}.fullscreen-assistant .chat-transcript{padding:10px 16px}.fullscreen-assistant .composer-area{padding-top:7px;padding-bottom:7px}.fullscreen-assistant .composer textarea{max-height:20dvh;min-height:34px}}
 .fullscreen-assistant .garden-motion-toggle{width:44px;min-width:44px}
+
+/* Bound the grid row and stretch flex panes: long replies must scroll inside the transcript. */
+.chat-workspace{min-height:0;grid-template-rows:minmax(0,1fr)}
+.page-chat .fullscreen-assistant .assistant-layout{align-items:stretch}
+.fullscreen-assistant .chat-panel{align-self:stretch;flex:1 1 0%;height:100%;max-height:100%}

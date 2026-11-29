@@ -2,18 +2,14 @@
 from functools import lru_cache
 from io import BytesIO
 import hashlib,json,warnings
-import numpy as np
-from PIL import Image,ImageOps,UnidentifiedImageError
+from importlib.util import find_spec
 from kisan.common import ROOT
 MODEL_DIR=ROOT/'models/crop-doctor'
 MAX_BYTES=6*1024*1024
 MAPPING={'Early blight':'early blight','Late blight':'late blight','Bacterial spot':'bacterial spot','Spider mites Two spotted spider mite':'spider mites','Tomato YellowLeaf Curl Virus':'tomato yellow leaf curl'}
 
 def availability():
- try:
-  import onnxruntime
-  ready=(MODEL_DIR/'model.onnx').exists()
- except ImportError:ready=False
+ ready=all(find_spec(module) is not None for module in ['onnxruntime','PIL','numpy']) and all((MODEL_DIR/name).is_file() for name in ['model.onnx','config.json','manifest.json'])
  return {'ready':ready,'crops':['Tomato','Potato'],'experimental':True,'message':'Optional single-leaf photo assistance. Field accuracy has not been validated. A model score is not a diagnosis probability.'}
 
 @lru_cache(maxsize=1)
@@ -26,6 +22,8 @@ def model():
  return ort.InferenceSession(str(MODEL_DIR/'model.onnx'),sess_options=options,providers=['CPUExecutionProvider']),config,manifest
 
 def predict(content,crop):
+ import numpy as np
+ from PIL import Image,ImageOps,UnidentifiedImageError
  if crop not in {'Tomato','Potato'}:raise ValueError('Photo assistance supports tomato and potato only. Select the crop first.')
  if not content or len(content)>MAX_BYTES:raise ValueError('Choose an image smaller than 6 MB.')
  try:

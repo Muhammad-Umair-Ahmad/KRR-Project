@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-29",
+  "base_commit": "c61a028a0e4b4230eb8c034c1f284b3c014f2c18",
+  "defect": "Legacy align-items:start let long conversation panels expand beyond the fullscreen workspace.",
+  "fixes": [
+    "Constrain grid row and stretch conversation pane; independently scroll transcript.",
+    "CLI source fingerprint rebuilds ignored frontend assets after checkout changes.",
+    "HTML no-store prevents stale entry-page reuse.",
+    "Photo metadata avoids importing optional inference dependencies."
+  ],
+  "checks": {
+    "backend_tests": 108,
+    "frontend_tests": 50,
+    "production_build": "passed",
+    "cli_auto_build_and_startup": "passed on port 8001",
+    "html_cache_header_regression": "passed",
+    "pages_and_built_assets_http": "passed; see crop_doctor.json",
+    "runtime_rdf_sparql_and_hermit": "passed; see crop_doctor.json",
+    "browser": "Native Chrome desktop and iPhone 16 Pro Max emulation 440x956",
+    "observed": [
+      "Long replies remain inside transcript; composer remains visible.",
+      "Mobile menu opens and closes.",
+      "Wheat yellow-stripes response and 30-day follow-up work.",
+      "Source E1 expands verified FAO source records."
+    ],
+    "browser_console": "0 visible console messages; 21 possible-improvement issues not fully reviewed"
+  },
+  "limits": [
+    "Physical mobile keyboard and Android FPS unmeasured.",
+    "Research lab HTTP/assets checked; full visual inspection outstanding.",
+    "Synthetic image smoke test is not diagnostic accuracy evaluation.",
+    "Existing 3D bundle-size and dependency deprecation warnings remain.",
+    "Final consolidated report, comparison review, GraphDB live demo and team/access verification remain pending."
+  ]
+}

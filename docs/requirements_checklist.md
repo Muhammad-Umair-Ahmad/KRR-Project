@@ -1,13 +1,15 @@
 # Project requirement evidence and remaining work
 
 Source requirements: `briefs/project_brief.docx` and `briefs/iteration2_brief.docx`.
+The instructor’s 29 November 2026 Classroom demo announcement supersedes the earlier recording requirement: video is optional and cannot replace the live configured-laptop demo. Keep all eight or more SPARQL queries available, show three inferred facts, answer an unseen question with evidence, and have each member explain their contribution.
+
 This checklist describes verifiable repository evidence; it is not a claim of final submission.
 
 | Requirement | Repository evidence | State |
 |---|---|---|
 | Problem and original 12-15 CQs, CQ-to-KG mapping | `iteration1/competency_questions.md`, `.json`; `project_status.md` | Present, original 15 preserved |
 | Raw source material and cleaning/URI design | `data/raw`, source manifest; `iteration1/ontology_model.md`; recovered ingestion | Present; raw rebuild verified |
-| RDF/RDFS/OWL, meaningful schema and >500 triples | `ontology/`; `rdf/instances.ttl`; build reports | Present; 311,877 explicit instance triples |
+| RDF/RDFS/OWL, meaningful schema and >500 triples | `ontology/`; `rdf/instances.ttl`; build reports | Present; 312,852 explicit instance triples |
 | Visualization | `iteration1/graph_explorer.html`, `knowledge_graph.pdf`, `visualization/` | Present; historical source-backed views |
 | 8+ SPARQL queries and outputs | `sparql/queries`, `results/sparql` | 27 queries executed |
 | 3+ explicit/schema/inferred examples | `results/iteration1/Inference`, symbolic reasoner; current explainability outputs | Present; regenerate current explanations with configured LLM |
@@ -21,8 +23,8 @@ This checklist describes verifiable repository evidence; it is not a claim of fi
 | GraphDB independent execution | `scripts/graphdb.py`, `config/graphdb.ttl` | Current server unavailable; run before final viva; legacy results are historical |
 | Consolidated final PDF with captioned actual screenshots | Historical Iteration 1 reports retained | Final two-iteration report and screenshots still to prepare |
 | GitHub access, member usernames and representative commits | Origin URL found; historical team split retained | Member verification and instructor access pending; no fabricated history |
-| Final submitted commit hash in report | Must identify the actual committed submission | Pending final work; current files remain uncommitted |
-| External 3-5 minute demo recording link | No recording supplied | Deferred by the user |
+| Final submitted commit hash in report | Must identify the actual committed submission | Use the final pushed hash once all report work is complete |
+| Live configured-laptop demo; optional backup recording | Later instructor announcement, 29 November 2026 | Video is optional; live demo remains required |
 | Individual understanding and contribution statement | Historical user-supplied split in `iteration1/team.json` | Team must review/confirm current work and defend it in viva |
 
 The existing ten extended questions were not ten verbatim originals. They are now retained separately;
@@ -39,4 +41,4 @@ The v1.2 connected workflow additionally supplies persistent farm context, expli
 why-not explanations, scoped symptom/management/resistance/maturity claims, and SHACL-checked RDF
 traces. `eval/farmer_journeys.yaml` has 30 authored cases with separate retrieval, citation, completeness
 and refusal metrics. Original CQs remain unchanged. This does not complete the deferred report,
-recording, independent agronomic review, GraphDB execution or contributor verification.
+live viva, independent agronomic review, GraphDB execution or contributor verification.

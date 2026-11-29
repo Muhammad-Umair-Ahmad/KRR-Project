@@ -113,7 +113,10 @@ def client(qa):
 
 
 def test_website_endpoints(client):
-    assert client.get("/").status_code == 200
+    home = client.get("/")
+    assert home.status_code == 200
+    assert home.headers["cache-control"] == "no-store"
+    assert client.get("/chat").headers["cache-control"] == "no-store"
     assert client.get("/static/app.js").status_code == 200
     assert client.get("/api/health").json()["llm_status"]["ready"]
     assert "Punjab" in client.get("/api/options").json()["provinces"]

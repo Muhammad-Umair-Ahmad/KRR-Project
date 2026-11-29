@@ -115,3 +115,10 @@ in `results/audit/research_lab.json`; browser/device visual verification remains
 
 
 The crop investigation extension is documented in [crop_doctor.md](crop_doctor.md), including RDF/OWL boundaries, source scope, optional image setup and evaluation limits. The 46 diagnostic fixtures and 30 existing farmer-journey fixtures pass their authored checks; neither establishes field accuracy. Native Chrome verified Roman Urdu input and a negative follow-up; complete mobile/device visual QA remains outstanding.
+
+
+## Master dashboard repair — 29 November 2026
+
+The full-screen chat inherited `align-items: start` from the older landing layout. Long replies could expand the pane and displace the composer. The workspace now constrains its grid row and stretches the conversation pane, leaving only the transcript scrollable. Native Chrome inspection verified desktop and 440×956 mobile emulation with long answers, a pinned composer, navigation, follow-up entry and source disclosure. Physical-device keyboards, Android FPS and farmer usability remain unmeasured. These checks supersede the earlier browser-unavailable notes for these chat flows only.
+
+Current checks pass 108 backend tests, 50 frontend tests and the production TypeScript/Vite build. Startup automatically rebuilds stale frontend assets after source changes; text-only metadata no longer eagerly imports optional photo dependencies. The remaining 3D chunk-size warning is a performance limitation. See `results/audit/dashboard_repair.json` and the refreshed crop-doctor audit. Submission still requires the consolidated report, reviewed comparison verdicts, GraphDB/live-viva preparation and team/access verification listed in the requirements checklist.

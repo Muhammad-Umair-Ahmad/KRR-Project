@@ -35,7 +35,7 @@ See [the crop-doctor workflow and verification limits](docs/crop_doctor.md) for 
 
 ## Setup
 
-Python 3.10+; Java is optional for HermiT. The redesigned React frontend also uses Node/npm. From this repository root:
+Python 3.10+; Java is optional for HermiT. The redesigned React frontend requires Node.js 22.12+ and npm. From this repository root:
 
 ```bash
 python3 -m venv .venv
@@ -67,7 +67,7 @@ comparison did not complete; its partial diagnostic output is not a completed ev
 
 ```bash
 npm --prefix web/frontend ci                  # first frontend setup
-npm --prefix web/frontend run build           # rebuild after frontend changes
+npm --prefix web/frontend run build           # optional manual production build
 python web/server.py                           # http://localhost:8000, API docs /api/docs
 streamlit run app/streamlit_app.py              # alternative teaching/demo UI
 python -m kisan ask "What seed rate does wheat need in Central Punjab?"
@@ -75,6 +75,8 @@ python -m kisan chat
 python -m kisan farm "What can I grow?" --province Punjab --date 2026-06-07
 python -m kisan ask "Which crops can be sown on June 7 in Punjab?" --mode both
 ```
+
+The CLI checks a source fingerprint and rebuilds the frontend when the checkout changes. After a pull or branch switch, restart `python web/server.py` and reload the browser. This prevents ignored `web/dist` assets from showing an older dashboard. Direct `uvicorn` startup bypasses this build check; build manually first.
 
 The React website opens with five native-scroll growth chapters and a real-time 3D soil-to-harvest diorama, and a separate chat.
 The intro has no shared header or footer; its final **Open Kisan Assistant** button opens the separate **Kisan Assistant** at `/chat`: save your location/date/water supply, choose a crop,

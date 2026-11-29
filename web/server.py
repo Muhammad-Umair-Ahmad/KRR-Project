@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import subprocess
 import threading
 from pathlib import Path
 
@@ -142,7 +143,7 @@ def _json(path: Path):
 
 @app.get("/")
 def index():
-    return FileResponse(FRONTEND / "index.html" if (FRONTEND / "index.html").exists() else STATIC / "index.html")
+    return FileResponse(FRONTEND / "index.html" if (FRONTEND / "index.html").exists() else STATIC / "index.html", headers={"Cache-Control":"no-store"})
 
 
 @app.get('/chat')
@@ -313,6 +314,10 @@ def main():
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--host", default="127.0.0.1")
     a = ap.parse_args()
+    from kisan.frontend_build import ensure_frontend
+    try:ensure_frontend()
+    except (RuntimeError, subprocess.CalledProcessError) as exc:
+        raise SystemExit(f'Website startup stopped: {exc}') from exc
     print("Loading the knowledge graph (about 10-20 s) ...")
     s = qa().kg.stats()
     print(f"Ready: {s['explicit_triples']:,} explicit + {s['inferred_triples']:,} inferred triples, LLM = {qa().llm.name}")
