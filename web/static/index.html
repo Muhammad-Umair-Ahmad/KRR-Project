@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kisan Zindabad – farming answers from a knowledge graph</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%233D4528'/%3E%3Cpath d='M16 26V8M16 12l-4-3M16 12l4-3M16 17l-4-3M16 17l4-3M16 22l-4-3M16 22l4-3' stroke='%23FFCF1A' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <a class="wordmark" href="#ask" aria-label="Kisan Zindabad home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V6M16 11l-5-4M16 11l5-4M16 17l-5-4M16 17l5-4M16 23l-5-4M16 23l5-4" /></svg>
+    <span>Kisan Zindabad</span>
+  </a>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" data-view="ask" aria-selected="true">Ask</button>
+    <button role="tab" data-view="compare" aria-selected="false">Compare with plain AI</button>
+    <button role="tab" data-view="planner" aria-selected="false">Sowing planner</button>
+    <button role="tab" data-view="graph" aria-selected="false">Inside the graph</button>
+  </nav>
+  <p class="status" id="status" aria-live="polite">Connecting to the graph…</p>
+</header>
+
+<main>
+  <!-- ASK -------------------------------------------------------------- -->
+  <section class="view" id="view-ask" role="tabpanel">
+    <div class="field">
+      <div class="field-inner">
+        <h1>Ask what to sow, which seed to choose, and what is wrong with your crop.</h1>
+        <p class="lede">Answers come from a knowledge graph built on Pakistan's crop calendar, the registered variety list and the Agriculture Year Book. Every claim points to the record it came from. When the graph has no evidence, it says so.</p>
+        <form class="askbox" id="ask-form">
+          <label for="q" class="sr">Your question</label>
+          <textarea id="q" rows="2" placeholder="e.g. Which wheat varieties are recommended for the Pothowar region, and who bred them?"></textarea>
+          <button type="submit" class="go" id="ask-btn">Ask the graph</button>
+        </form>
+        <div class="examples" id="examples" aria-label="Example questions"></div>
+      </div>
+    </div>
+    <div id="ask-result" class="result"></div>
+  </section>
+
+  <!-- COMPARE ---------------------------------------------------------- -->
+  <section class="view" id="view-compare" role="tabpanel" hidden>
+    <div class="page-head">
+      <h2>Same question, same model, with and without the graph</h2>
+      <p>The plain answer comes from the language model alone. The grounded answer may only use facts retrieved from the knowledge graph, and has to cite them.</p>
+      <form class="askbox compact" id="cmp-form">
+        <label for="cq" class="sr">Question to compare</label>
+        <textarea id="cq" rows="2" placeholder="e.g. Which registered fungicide should I spray on wheat for yellow rust, and at what dose?"></textarea>
+        <button type="submit" class="go">Compare answers</button>
+      </form>
+    </div>
+    <div class="compare" id="cmp-result"></div>
+  </section>
+
+  <!-- PLANNER ---------------------------------------------------------- -->
+  <section class="view" id="view-planner" role="tabpanel" hidden>
+    <div class="page-head">
+      <h2>What can be sown on a given day?</h2>
+      <p>Pick a date and, if you like, a province or crop. The planner reads the crop-calendar windows straight from the graph. No language model is involved, so results appear at once.</p>
+      <form class="planner-form" id="plan-form">
+        <label>Date<input type="date" id="p-date" required></label>
+        <label>Province<select id="p-prov"><option value="">All of Pakistan</option></select></label>
+        <label>Crop<select id="p-crop"><option value="">Any crop</option></select></label>
+        <button type="submit" class="go">Show sowing windows</button>
+      </form>
+    </div>
+    <div id="plan-result" class="planner-out"></div>
+  </section>
+
+  <!-- GRAPH ------------------------------------------------------------ -->
+  <section class="view" id="view-graph" role="tabpanel" hidden>
+    <div class="page-head">
+      <h2>What the advisor knows, and how it reasons</h2>
+      <p>Counts are read live from the loaded graph; the reasoning and evaluation figures come from the project's result files.</p>
+    </div>
+    <div id="graph-out" class="graph-out"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>AI-3001 Knowledge Representation and Reasoning, team krr-06. Answers are advice from listed sources, not a substitute for your local agriculture extension office. Spray products and doses are never suggested.</p>
+</footer>
+
+<template id="tpl-loading">
+  <div class="loading" role="status"><span class="sprout" aria-hidden="true"></span><span class="loading-text">Searching the graph…</span></div>
+</template>
+<script src="/static/app.js"></script>
+</body>
+</html>
