@@ -1,0 +1,11 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?name ?status ?release ?registration ?row
+WHERE {
+ ?record a kz:VarietyRecord ; kz:forCrop/rdfs:label "Wheat" ;
+  kz:describesVariety/rdfs:label ?name ; kz:statusCode ?status ; kz:sourceRow ?row .
+ OPTIONAL { ?record kz:releaseYear ?release }
+ OPTIONAL { ?record kz:registrationYear ?registration }
+} ORDER BY ?name ?row

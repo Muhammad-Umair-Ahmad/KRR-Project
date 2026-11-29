@@ -1,0 +1,107 @@
+[
+  {
+    "query": "01_planting_on_june_7.rq",
+    "result_rows": 11,
+    "explicit_only_rows": null,
+    "seconds": 0.075,
+    "status": "passed"
+  },
+  {
+    "query": "02_calendar_variety_breeder.rq",
+    "result_rows": 23,
+    "explicit_only_rows": null,
+    "seconds": 1.039,
+    "status": "passed"
+  },
+  {
+    "query": "03_wheat_variety_details.rq",
+    "result_rows": 197,
+    "explicit_only_rows": null,
+    "seconds": 0.023,
+    "status": "passed"
+  },
+  {
+    "query": "04_variety_counts.rq",
+    "result_rows": 105,
+    "explicit_only_rows": null,
+    "seconds": 0.04,
+    "status": "passed"
+  },
+  {
+    "query": "05_inferred_has_variety.rq",
+    "result_rows": 225,
+    "explicit_only_rows": 0,
+    "seconds": 0.011,
+    "status": "passed"
+  },
+  {
+    "query": "06_inferred_cereal_crops.rq",
+    "result_rows": 8,
+    "explicit_only_rows": 0,
+    "seconds": 0.004,
+    "status": "passed"
+  },
+  {
+    "query": "07_qa_disease_mentions.rq",
+    "result_rows": 2,
+    "explicit_only_rows": null,
+    "seconds": 0.013,
+    "status": "passed"
+  },
+  {
+    "query": "08_inferred_mentions.rq",
+    "result_rows": 25,
+    "explicit_only_rows": 0,
+    "seconds": 0.013,
+    "status": "passed"
+  },
+  {
+    "query": "09_qa_to_variety_sources.rq",
+    "result_rows": 1,
+    "explicit_only_rows": null,
+    "seconds": 0.27,
+    "status": "passed"
+  },
+  {
+    "query": "10_qa_quality_flags.rq",
+    "result_rows": 50,
+    "explicit_only_rows": null,
+    "seconds": 0.252,
+    "status": "passed"
+  },
+  {
+    "query": "11_pdf_provenance.rq",
+    "result_rows": 30,
+    "explicit_only_rows": null,
+    "seconds": 0.009,
+    "status": "passed"
+  },
+  {
+    "query": "12_report_observations.rq",
+    "result_rows": 3,
+    "explicit_only_rows": null,
+    "seconds": 0.005,
+    "status": "passed"
+  },
+  {
+    "query": "13_unmatched_calendar_varieties.rq",
+    "result_rows": 105,
+    "explicit_only_rows": null,
+    "seconds": 1.191,
+    "status": "passed"
+  },
+  {
+    "query": "14_source_coverage.rq",
+    "result_rows": 13,
+    "explicit_only_rows": null,
+    "seconds": 0.485,
+    "status": "passed"
+  },
+  {
+    "query": "15_wheat_yellow_rust_evidence.rq",
+    "result_rows": 8,
+    "explicit_only_rows": null,
+    "seconds": 0.028,
+    "status": "passed"
+  }
+]

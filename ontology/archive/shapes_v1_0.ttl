@@ -1,0 +1,24 @@
+@prefix kz: <https://w3id.org/kisan-zindabad/ontology/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kz:WindowShape a sh:NodeShape ; sh:targetClass kz:PlantingWindow ;
+ sh:property [ sh:path kz:forCrop ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:Crop ] ;
+ sh:property [ sh:path kz:inZone ; sh:minCount 1 ; sh:maxCount 1 ; sh:class kz:AgroEcologicalZone ] ;
+ sh:property [ sh:path kz:startMonth ; sh:minInclusive 1 ; sh:maxInclusive 12 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path kz:endMonth ; sh:minInclusive 1 ; sh:maxInclusive 12 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path kz:sourceRow ; sh:minCount 1 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path kz:recordOf ; sh:minCount 1 ; sh:class kz:SourceDocument ] .
+
+kz:VarietyShape a sh:NodeShape ; sh:targetClass kz:SeedVariety ;
+ sh:property [ sh:path kz:varietyOf ; sh:minCount 1 ; sh:class kz:Crop ] .
+
+kz:QAShape a sh:NodeShape ; sh:targetClass kz:QAPair ;
+ sh:property [ sh:path kz:question ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:answer ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path kz:recordOf ; sh:minCount 1 ; sh:class kz:SourceDocument ] ;
+ sh:property [ sh:path kz:evidenceStatus ; sh:hasValue "unvalidated-qa" ] .
+
+kz:PageShape a sh:NodeShape ; sh:targetClass kz:DocumentPage ;
+ sh:property [ sh:path kz:pageNumber ; sh:minCount 1 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path kz:pageOf ; sh:minCount 1 ; sh:class kz:SourceDocument ] .

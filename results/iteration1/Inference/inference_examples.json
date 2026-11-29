@@ -1,0 +1,71 @@
+[
+  {
+    "construct": "subclass",
+    "rule": "rdfs9 subclass",
+    "explicit_facts_and_schema": [
+      [
+        "https://w3id.org/kisan-zindabad/resource/crop/barley-b904432b6d",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "https://w3id.org/kisan-zindabad/ontology/CerealCrop"
+      ],
+      [
+        "https://w3id.org/kisan-zindabad/ontology/CerealCrop",
+        "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+        "https://w3id.org/kisan-zindabad/ontology/Crop"
+      ]
+    ],
+    "inferred_fact": [
+      "https://w3id.org/kisan-zindabad/resource/crop/barley-b904432b6d",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+      "https://w3id.org/kisan-zindabad/ontology/Crop"
+    ],
+    "absent_from_explicit_graph": true,
+    "present_after_reasoning": true
+  },
+  {
+    "construct": "subproperty",
+    "rule": "rdfs7 subproperty",
+    "explicit_facts_and_schema": [
+      [
+        "https://w3id.org/kisan-zindabad/resource/pdf-chunk/fpls-16-1696872-pdf-2-1-2716e4b9f6",
+        "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+        "https://w3id.org/kisan-zindabad/resource/crop/rice-1b9bc7b737"
+      ],
+      [
+        "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+        "http://www.w3.org/2000/01/rdf-schema#subPropertyOf",
+        "https://w3id.org/kisan-zindabad/ontology/mentionsEntity"
+      ]
+    ],
+    "inferred_fact": [
+      "https://w3id.org/kisan-zindabad/resource/pdf-chunk/fpls-16-1696872-pdf-2-1-2716e4b9f6",
+      "https://w3id.org/kisan-zindabad/ontology/mentionsEntity",
+      "https://w3id.org/kisan-zindabad/resource/crop/rice-1b9bc7b737"
+    ],
+    "absent_from_explicit_graph": true,
+    "present_after_reasoning": true
+  },
+  {
+    "construct": "inverse",
+    "rule": "owl inverse",
+    "explicit_facts_and_schema": [
+      [
+        "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-acid-lime-a14454d6a2-narcmex-5d7116d92a",
+        "https://w3id.org/kisan-zindabad/ontology/varietyOf",
+        "https://w3id.org/kisan-zindabad/resource/crop/acid-lime-a14454d6a2"
+      ],
+      [
+        "https://w3id.org/kisan-zindabad/ontology/varietyOf",
+        "http://www.w3.org/2002/07/owl#inverseOf",
+        "https://w3id.org/kisan-zindabad/ontology/hasVariety"
+      ]
+    ],
+    "inferred_fact": [
+      "https://w3id.org/kisan-zindabad/resource/crop/acid-lime-a14454d6a2",
+      "https://w3id.org/kisan-zindabad/ontology/hasVariety",
+      "https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-acid-lime-a14454d6a2-narcmex-5d7116d92a"
+    ],
+    "absent_from_explicit_graph": true,
+    "present_after_reasoning": true
+  }
+]

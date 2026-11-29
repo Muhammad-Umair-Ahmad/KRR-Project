@@ -1,0 +1,12 @@
+rdflib>=7.0
+pyshacl>=0.25
+numpy>=1.24
+pyyaml>=6.0
+requests>=2.31
+openpyxl>=3.1
+owlready2>=0.45      # HermiT check (needs Java 11+); optional
+streamlit>=1.32      # web app; optional
+pandas>=2.0
+pytest>=7
+fastapi>=0.110       # website (web/server.py)
+uvicorn>=0.29

@@ -1,0 +1,10 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?metric ?value ?unit ?period ?source
+WHERE {
+ ?observation a kz:NumericObservation ; kz:observationLocation/rdfs:label "Pakistan" ;
+  kz:metric ?metric ; kz:numericValue ?value ; kz:unit ?unit ; kz:period ?period ; kz:recordOf/rdfs:label ?source .
+ FILTER(?period = "2023-24")
+} ORDER BY ?metric

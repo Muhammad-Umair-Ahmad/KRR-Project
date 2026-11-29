@@ -1,0 +1,9 @@
+PREFIX kz: <https://w3id.org/kisan-zindabad/ontology/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?diseaseName (COUNT(DISTINCT ?qa) AS ?recordCount)
+WHERE {
+ ?qa a kz:QAPair ; kz:mentionsCrop/rdfs:label "Wheat" ;
+  kz:mentionsDisease/rdfs:label ?diseaseName ; kz:evidenceStatus "unvalidated-qa" .
+} GROUP BY ?diseaseName ORDER BY DESC(?recordCount) ?diseaseName
