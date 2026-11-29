@@ -34,6 +34,16 @@ describe('real 3D scene lifecycle',()=>{
    expect(Array.from(top.geometry.attributes.position.array)).toEqual(initialSurface);
   }finally{await renderer.unmount();}
  });
+ it('responds to chat activity without resetting the mature crop',async()=>{
+  const state:DioramaState={progress:1,active:false,reduced:true,companion:true,busy:false};const renderer=await create(<World state={state} compact/>);
+  try{
+   await renderer.advanceFrames(1,1/60);const particles=renderer.scene.findByProps({name:'knowledge-particles'}).instance as THREE.InstancedMesh;
+   const before=new THREE.Matrix4();particles.getMatrixAt(0,before);const idle=new THREE.Vector3().setFromMatrixScale(before).x;
+   state.busy=true;await renderer.advanceFrames(1,1/60);const after=new THREE.Matrix4();particles.getMatrixAt(0,after);
+   expect(new THREE.Vector3().setFromMatrixScale(after).x).toBeGreaterThan(idle);
+   expect(renderer.scene.findByProps({name:'crop-stalk'}).instance.scale.y).toBeGreaterThan(2.8);
+  }finally{await renderer.unmount();}
+ });
  it('uses actual 3D meshes within the 15,000 triangle budget, including instances',async()=>{
   const state:DioramaState={progress:1,active:false,reduced:true};const renderer=await create(<World state={state} compact/>);
   try{

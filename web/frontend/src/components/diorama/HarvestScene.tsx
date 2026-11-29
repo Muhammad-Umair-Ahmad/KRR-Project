@@ -78,7 +78,7 @@ function Particles({state,compact}:{state:DioramaState;compact:boolean}){
     <instancedMesh name="dirt-burst" ref={dirt} args={[undefined,undefined,20]} frustumCulled={false} castShadow><icosahedronGeometry args={[1,0]}/><meshStandardMaterial color="#9d7046" roughness={1}/></instancedMesh>
     <instancedMesh name="water-droplets" ref={water} args={[undefined,undefined,12]} frustumCulled={false}><sphereGeometry args={[1,7,5]}/><meshPhysicalMaterial color="#76bcc6" roughness={.09} metalness={.25} clearcoat={1} clearcoatRoughness={.05}/></instancedMesh>
     <instancedMesh name="water-splashes" ref={splashes} args={[undefined,undefined,12]} frustumCulled={false}><torusGeometry args={[.22,.018,4,12]}/><meshStandardMaterial color="#aad9d4" emissive="#628d8a" emissiveIntensity={.3} roughness={.2}/></instancedMesh>
-    <instancedMesh ref={nutrients} args={[undefined,undefined,24]} frustumCulled={false}><octahedronGeometry args={[1,0]}/><meshStandardMaterial color="#ffe19a" emissive="#ffc249" emissiveIntensity={2.1} roughness={.2}/></instancedMesh>
+    <instancedMesh name="knowledge-particles" ref={nutrients} args={[undefined,undefined,24]} frustumCulled={false}><octahedronGeometry args={[1,0]}/><meshStandardMaterial color="#ffe19a" emissive="#ffc249" emissiveIntensity={2.1} roughness={.2}/></instancedMesh>
     <points ref={dust} geometry={dustGeometry} frustumCulled={false}><pointsMaterial size={compact?.023:.018} color="#d6ae61" transparent opacity={.5} depthWrite={false} sizeAttenuation/></points>
   </>;
 }
@@ -112,5 +112,5 @@ function ContextGuard({onFailure}:{onFailure:()=>void}){
   return null;
 }
 export default function HarvestScene({state,compact,onFailure}:{state:DioramaState;compact:boolean;onFailure:()=>void}){
-  return <Canvas camera={{position:[5,5,7],fov:38,near:.1,far:150}} shadows="soft" dpr={compact?1:[1,1.5]} frameloop="demand" gl={{antialias:!compact,alpha:true,powerPreference:'low-power'}} fallback={<p className="scene-unavailable">WebGL is not available. You can still use the assistant below.</p>}><ContextGuard onFailure={onFailure}/><World state={state} compact={compact}/></Canvas>;
+  return <Canvas camera={{position:[5,5,7],fov:38,near:.1,far:150}} shadows="soft" dpr={compact?1:[1,1.5]} frameloop="demand" gl={{antialias:!compact,alpha:true,powerPreference:'low-power'}} fallback={<p className="scene-unavailable">WebGL is not available. You can still open the assistant at /chat.</p>}><ContextGuard onFailure={onFailure}/><World state={state} compact={compact}/></Canvas>;
 }

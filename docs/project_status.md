@@ -74,12 +74,14 @@ GraphRAG PDF is a research paper, not its underlying disease corpus. No image da
 The main website uses React/TypeScript, Tailwind, Three.js/React Three Fiber and GSAP. A floating,
 layered soil block progresses through bare soil, seed burial/dirt burst, water/sprout, nutrients/branches
 and a lush stylized cotton crop. All five phases and the upward camera orbit use a reversible scroll
-mapping with `scrub: 1`. The final CTA and permanent Skip link lead to the existing assistant.
+mapping with `scrub: 1`. The final CTA and permanent Skip link open the separate `/chat` page. Returning visitors bypass the
+welcome using a local preference, with an explicit replay link. The chat page has its own animated
+3D companion, pause control, visible mobile navigation and a clearer reading hierarchy.
 The scene uses actual 3D geometry; no flat image or SVG replaces it. Reduced motion keeps WebGL and
 manual chapter controls. A WebGL failure displays accessible text with access to the assistant.
 
 The complete model contains 8,968 triangles including every particle instance. Headless tests mount the
-actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Eighteen
+actual scene, advance frames and verify camera/plant/seed/surface reversal and geometry budget. Twenty-five
 frontend regression tests and 78 backend tests pass. Production TypeScript/Vite build and HTTP checks
 pass. Visual browser inspection, shader appearance and Android FPS remain unverified because the
 browser host is unavailable. The earlier research UI stays at `/explorer`. No sample answers are faked.

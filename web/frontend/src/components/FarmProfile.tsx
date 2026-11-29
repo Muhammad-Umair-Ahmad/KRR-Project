@@ -4,13 +4,13 @@ import { CropIcon } from './CropIcon';
 import { useMedia } from '../hooks/useMedia';
 export default function FarmProfile({context,options,update,save,reset,disabled,notice}: {context:FarmContext;options:Options|null;update:(p:Partial<FarmContext>)=>void;save:()=>Promise<boolean>;reset:()=>Promise<void>;disabled:boolean;notice:string}) {
   const compact=useMedia('(max-width: 767px)');
-  return <aside className="farm-panel"><details className="farm-details" open={!compact}><summary><span className="farm-panel-heading"><span className="icon-tile"><MapPin size={19}/></span><span>Your patch of earth<small>A little context goes a long way.</small></span></span><ChevronDown size={17}/></summary>
+  return <aside className="farm-panel"><details className="farm-details" open={!compact}><summary><span className="farm-panel-heading"><span className="icon-tile"><MapPin size={19}/></span><span>Your farm details<small>Help us match guidance to your field.</small></span></span><ChevronDown size={17}/></summary>
     <form onSubmit={e=>{e.preventDefault();void save();}}><fieldset disabled={disabled}>
       <label>Province<select value={context.province} onChange={e=>update({province:e.target.value})}><option value="">Choose your province</option>{(options?.core_provinces||['Punjab','Sindh']).map(p=><option key={p}>{p}</option>)}</select></label>
       <label>Planning date<input aria-label="Planning date" type="date" value={context.date} onChange={e=>update({date:e.target.value})}/></label>
       <div className="field-label">Your crop</div><div className="crop-picker" role="group" aria-label="Choose your crop">{['Wheat','Cotton','Rice'].map(crop=><button key={crop} type="button" aria-pressed={context.crop===crop} onClick={()=>update({crop:context.crop===crop?'':crop})}><CropIcon crop={crop}/><span>{crop}</span></button>)}</div>
       <label>Water supply<select value={context.irrigation} onChange={e=>update({irrigation:e.target.value})}><option value="unknown">Not sure yet</option><option value="irrigated">Irrigated</option><option value="rainfed">Rainfed / barani</option></select></label>
-      <details className="advanced-context"><summary><SlidersHorizontal size={14}/> A few more details <ChevronDown size={14}/></summary>
+      <details className="advanced-context"><summary><SlidersHorizontal size={14}/> Crop health & more <ChevronDown size={14}/></summary>
         <label>Calendar zone<select value={context.zone} onChange={e=>update({zone:e.target.value,district:''})}><option value="">All zones in province</option>{options?.zones.filter(z=>!context.province||z.provinces.includes(context.province)).map(z=><option key={z.name}>{z.name}</option>)}</select></label>
         <label>District / city<input value={context.district} maxLength={120} placeholder="e.g. Faisalabad" onChange={e=>update({district:e.target.value})}/></label>
         <label>Seed variety<input value={context.variety} maxLength={120} placeholder="If you know it" onChange={e=>update({variety:e.target.value})}/></label>
@@ -22,10 +22,10 @@ export default function FarmProfile({context,options,update,save,reset,disabled,
         <label>Seed-rate units<select value={context.units} onChange={e=>update({units:e.target.value})}><option value="source">Original source units</option><option value="acre">Also show kg/acre</option></select></label>
         <label className="checkbox-label"><input type="checkbox" checked={context.soil_test} onChange={e=>update({soil_test:e.target.checked})}/> I have a soil-test report</label>
       </details>
-      <button className="button button-save" type="submit"><Check size={16}/> Save farm context</button>
+      <button className="button button-save" type="submit"><Check size={16}/> Save farm details</button>
     </fieldset></form>
     <p className="save-notice" role="status">{notice||'We’ll remember your context as you ask.'}</p>
-    <button className="reset-button" disabled={disabled} onClick={()=>void reset()}><RotateCcw size={13}/> Start a fresh conversation</button>
+    <button className="reset-button" disabled={disabled} onClick={()=>void reset()}><RotateCcw size={13}/> Clear conversation & farm details</button>
     <p className="privacy-copy">Saved on this app’s local server. Your observations stay separate from source facts. Reset removes this session.</p>
   </details></aside>;
 }

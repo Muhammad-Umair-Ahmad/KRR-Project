@@ -73,8 +73,10 @@ python -m kisan ask "Which crops can be sown on June 7 in Punjab?" --mode both
 ```
 
 The React website opens with five native-scroll growth chapters and a real-time 3D soil-to-harvest diorama, then the
-**Kisan Assistant**: save your location/date/water supply, choose a crop,
-explore varieties, describe symptoms and inspect management evidence. Follow-up questions reuse saved
+**Get started** opens the separate **Kisan Assistant** at `/chat`: save your location/date/water supply, choose a crop,
+explore varieties, describe symptoms and inspect management evidence. Returning visitors open chat directly;
+use `/?welcome=1` to replay the welcome. The chat page has its own animated 3D garden with pause/reduced-motion
+controls. Follow-up questions reuse saved
 context. Sources, why/why-not criteria and downloadable decision RDF are included. The local session
 is stored in `.runtime/advisory.sqlite3`; the browser retains only its opaque session ID. Reset removes
 that session and its history. This is a local demo, without multi-user authentication.

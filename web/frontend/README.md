@@ -14,7 +14,9 @@ npm --prefix web/frontend run build
 .venv/bin/python web/server.py
 ```
 
-Open http://localhost:8000. `/explorer` preserves the earlier graph explorer, sowing planner,
+Open http://localhost:8000 for the first-visit welcome, or http://localhost:8000/chat for the assistant.
+The welcome’s final **Get started** button opens `/chat` as a separate page. The assistant is not
+embedded beneath the welcome. `/explorer` preserves the earlier graph explorer, sowing planner,
 LLM comparison and technical graph view. Without a frontend build, the backend falls back to that UI.
 Node 22.12+ (or a newer supported release) is needed for the frontend toolchain.
 
@@ -79,7 +81,7 @@ npm --prefix web/frontend run build
 .venv/bin/python -m pytest -q
 ```
 
-18 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
+25 frontend tests cover lifecycle stages, real scene construction, seed depression, exact camera/plant
 reversal, full-scene triangle budget, droplets, repeatable particles and the connected conversation.
 `@react-three/test-renderer` mounts the actual scene graph and advances frames headlessly. Its CJS Three
 instance is matched in `vitest.config.ts`; production uses Vite's normal ESM build. These tests do not
@@ -92,3 +94,24 @@ Primary implementation references:
 [GSAP ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/),
 [React Three test renderer](https://r3f.docs.pmnd.rs/api/testing),
 [Tailwind with Vite](https://tailwindcss.com/docs/installation/using-vite).
+
+
+## Separate pages and returning visitors
+
+`App.tsx` lazy-loads either the welcome (`/`) or the conversation (`/chat`), and assigns a distinct page
+title and active navigation state. FastAPI explicitly serves `/chat`, so direct links and refresh work.
+Opening chat records a browser-local `kisan-welcome-complete` flag. Returning to `/` then opens chat;
+`/?welcome=1` always replays the introduction. Blocked local storage simply means the introduction
+is shown again; direct `/chat` links still work. Clearing a farm conversation does not reset onboarding.
+
+The chat page includes a miniature, animated 3D cotton garden (`ChatGarden.tsx`). It gently sways and
+orbits, with stronger circulating knowledge particles while a question is being processed. It stays
+beside the page heading, away from the messages and composer. Animation can be paused and respects
+reduced motion; rendering stops when offscreen/hidden. Message-entry transitions are brief. All real
+conversation state, citations and RDF exports retain the existing session APIs.
+
+Welcome, Chat assistant and Research lab are visible navigation choices on mobile and desktop.
+The dedicated chat page has one primary heading, a three-step usage guide, clearly labelled farm
+fields, a distinct conversation area, warm source panels and separate technical reasoning details.
+Core question/answer text is 14–16px; mobile fields use 16px to avoid focus zoom. Mobile tap targets
+are at least 44px for the main controls. Actual device/browser visual QA remains unverified.
