@@ -33,6 +33,8 @@ yet demonstrated to answer most arbitrary farmer questions. See [capabilities an
 
 See [the crop-doctor workflow and verification limits](docs/crop_doctor.md) for the new diagnosis, language, image and ontology modules.
 
+For the live viva, use the [demo guide](docs/demo_script.md), [current TBox/ABox design](docs/krr_model.md), and [fresh KRR evidence](results/demo/preflight.md). Run `python scripts/demo_preflight.py` to regenerate the source trace and three checked inference proofs. GraphDB currently starts but blocks import due to low disk space; see [demo status](results/demo/graphdb_status.json).
+
 ## Setup
 
 Python 3.10+; Java is optional for HermiT. The redesigned React frontend requires Node.js 22.12+ and npm. From this repository root:

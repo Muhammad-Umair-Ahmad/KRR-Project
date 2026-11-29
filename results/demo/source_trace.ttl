@@ -1,0 +1,67 @@
+@prefix ns1: <https://w3id.org/kisan-zindabad/ontology/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/kisan-zindabad/resource/calendar/row-0003> a ns1:PlantingWindow ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;
+    ns1:additionalInformation "Reccommended variety is:Sariab 92" ;
+    ns1:allYear false ;
+    ns1:commentsEN "Rainfed: To better utilize the Monsoon rains use deep cultivator once to store the" ;
+    ns1:commentsES "Secano: Para utilizar mejor las lluvias del monzón utilizan cultivador profunda una vez para almacenar la" ;
+    ns1:commentsFR "Pluvial: Pour mieux utiliser les pluies de mousson utilisent cultivateur en profondeur une fois pour stocker les" ;
+    ns1:commentsZH "雨养:要更好地利用季风降雨使用深中耕一次,以存储" ;
+    ns1:endDay 30 ;
+    ns1:endMonth 11 ;
+    ns1:endOrdinal 335 ;
+    ns1:evidenceStatus "source-calendar" ;
+    ns1:forCrop <https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f> ;
+    ns1:growingPeriod "160 - 180" ;
+    ns1:growingPeriodUnit "days" ;
+    ns1:harvestEnd "5-31" ;
+    ns1:harvestStart "4-30" ;
+    ns1:inZone <https://w3id.org/kisan-zindabad/resource/zone/upland-balochistan-22e8213931> ;
+    ns1:listsVariety <https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-sariab92-94c80912d3> ;
+    ns1:rawRow <https://w3id.org/kisan-zindabad/resource/sheet-row/crop-calendar-data-all-xlsx-crop-calendar-data-3-111dd43c08> ;
+    ns1:recordOf <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;
+    ns1:sheetName "Crop Calendar Data" ;
+    ns1:sourceRow 3 ;
+    ns1:sowingRate "110" ;
+    ns1:sowingRateUnit "kg/ha" ;
+    ns1:startDay 15 ;
+    ns1:startMonth 9 ;
+    ns1:startOrdinal 259 ;
+    ns1:zoneDescription "Highland Balochistan is located in the north central part of the province. It has a continental semi-arid climate with hot summers and cold winters. The most limiting factor for crop production in rain-fed areas of the highlands is the low rainfall and its skewed distribution both in terms of time and space. Annual rainfall ranges from 175 to 200 mm in the southern districts of Khuzdar, Mastung and Kalat" ;
+    ns1:zonePractices "Crop production in non-irrigated areas is totally dependent on rainfall while the main source of irrigation water in the valley floor is tube-wells, karezes and mountains springs. Fruit orchards and vegetables are the major cash crops growing of irrigated lands. Vegetables not only provide protein, vitamins, carbohydrates and roughages to human diet as a nutrition source but are also important source of farm income." ;
+    ns1:zoneUnits "Upper rainfed balochistan include Quetta, Khuzdar, Mastung and Kalat etc." .
+
+<https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f> a ns1:CerealCrop ;
+    rdfs:label "Wheat" ;
+    skos:altLabel "WHEAT",
+        "Wheat",
+        "Wheat, bread",
+        "گندم"@ur,
+        "gandum"@ur-Latn .
+
+<https://w3id.org/kisan-zindabad/resource/sheet-row/crop-calendar-data-all-xlsx-crop-calendar-data-3-111dd43c08> a ns1:SpreadsheetRow ;
+    prov:wasDerivedFrom <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;
+    ns1:evidenceStatus "raw-source-row" ;
+    ns1:rawJSON "{\"A\": \"Pakistan\", \"B\": \"Wheat, bread\", \"C\": \"Upland Balochistan\", \"D\": \"Reccommended variety is:Sariab 92\", \"E\": \"15\", \"F\": \"9\", \"G\": \"30\", \"H\": \"11\", \"I\": \"no\", \"J\": \"110\", \"K\": \"kg/ha\", \"L\": \"160 - 180\", \"M\": \"days\", \"N\": \"30\", \"O\": \"4\", \"P\": \"31\", \"Q\": \"5\", \"R\": \"Highland Balochistan is located in the north central part of the province. It has a continental semi-arid climate with hot summers and cold winters. The most limiting factor for crop production in rain-fed areas of the highlands is the low rainfall and its skewed distribution both in terms of time and space. Annual rainfall ranges from 175 to 200 mm in the southern districts of Khuzdar, Mastung and Kalat\", \"S\": \"Crop production in non-irrigated areas is totally dependent on rainfall while the main source of irrigation water in the valley floor is tube-wells, karezes and mountains springs. Fruit orchards and vegetables are the major cash crops growing of irrigated lands. Vegetables not only provide protein, vitamins, carbohydrates and roughages to human diet as a nutrition source but are also important source of farm income.\", \"T\": \"Upper rainfed balochistan include Quetta, Khuzdar, Mastung and Kalat etc.\", \"U\": \"Rainfed: To better utilize the Monsoon rains use deep cultivator once to store the\", \"V\": \"Secano: Para utilizar mejor las lluvias del monzón utilizan cultivador profunda una vez para almacenar la\", \"W\": \"Pluvial: Pour mieux utiliser les pluies de mousson utilisent cultivateur en profondeur une fois pour stocker les\", \"X\": \"雨养：要更好地利用季风降雨使用深中耕一次，以存储\"}" ;
+    ns1:recordOf <https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> ;
+    ns1:sheetName "Crop Calendar Data" ;
+    ns1:sourceRow 3 .
+
+<https://w3id.org/kisan-zindabad/resource/zone/upland-balochistan-22e8213931> a ns1:AgroEcologicalZone ;
+    rdfs:label "Upland Balochistan" ;
+    ns1:locatedIn <https://w3id.org/kisan-zindabad/resource/province/balochistan> ;
+    ns1:mappingBasis "zoneUnits lists Quetta/Khuzdar/Mastung/Kalat" .
+
+<https://w3id.org/kisan-zindabad/resource/source/9e7f271c449f> a ns1:SourceDocument ;
+    rdfs:label "Crop calendar export supplied by the team" ;
+    ns1:evidenceStatus "source-export" ;
+    ns1:sha256 "597f79e0690d5c0fb943e5cdfd506ad738f0aed4b3645fbc7061bdc27b34f435" ;
+    ns1:sourceNote "Export date not supplied. Historical source windows, not current weather forecasts." ;
+    ns1:sourcePath "Data/Crop_Calendar_Data_All.xlsx" ;
+    ns1:sourceURL "https://cropcalendar.apps.fao.org/"^^xsd:anyURI .
+

@@ -11,7 +11,7 @@
   "individuals": 3419,
   "classes": 55,
   "shacl_conforms": true,
-  "shacl_seconds": 33.6,
+  "shacl_seconds": 28.3,
   "disjointness_violations": 0,
   "functional_violations": 0
 }

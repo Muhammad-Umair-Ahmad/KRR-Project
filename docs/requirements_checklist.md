@@ -11,8 +11,8 @@ This checklist describes verifiable repository evidence; it is not a claim of fi
 | Raw source material and cleaning/URI design | `data/raw`, source manifest; `iteration1/ontology_model.md`; recovered ingestion | Present; raw rebuild verified |
 | RDF/RDFS/OWL, meaningful schema and >500 triples | `ontology/`; `rdf/instances.ttl`; build reports | Present; 312,852 explicit instance triples |
 | Visualization | `iteration1/graph_explorer.html`, `knowledge_graph.pdf`, `visualization/` | Present; historical source-backed views |
-| 8+ SPARQL queries and outputs | `sparql/queries`, `results/sparql` | 27 queries executed |
-| 3+ explicit/schema/inferred examples | `results/iteration1/Inference`, symbolic reasoner; current explainability outputs | Present; regenerate current explanations with configured LLM |
+| 8+ SPARQL queries and outputs | `sparql/queries`, `results/sparql` | 29 query files freshly executed (runtime trace query targets a separate graph) |
+| 3+ explicit/schema/inferred examples | `results/iteration1/Inference`, symbolic reasoner; current explainability outputs | Three fresh recursively checked proofs in results/demo; four LLM explainability examples retained |
 | Modern KG reasoning and evaluation | `src/kisan/reasoning/linkpred.py`, `results/linkpred` | TransE, 3 seeds, held-out ranks and baselines reproduced |
 | Working natural-language KG/LLM application | `web/`, `app/`, `src/kisan/qa`; tests and audit outputs | API and Streamlit checked; generated claims still require review |
 | Insufficient evidence handling | deterministic gaps/refusals and scope flags; regression tests | Present; missing treatment sources explicitly reported |
@@ -20,7 +20,7 @@ This checklist describes verifiable repository evidence; it is not a claim of fi
 | Additional pitch-facing experiment | `eval/extended_questions.yaml` | Separate from original CQ experiment; historical runs labelled |
 | At least 3 current explainability examples | `python -m kisan explain`; outputs contain facts, rules and model text | Four current examples generated with actual rule premises; team review pending |
 | Protégé/HermiT consistency | `ontology/kisan_zindabad_with_data.owl`, current validation summary | Local HermiT consistent; user should also inspect in Protégé |
-| GraphDB independent execution | `scripts/graphdb.py`, `config/graphdb.ttl` | Current server unavailable; run before final viva; legacy results are historical |
+| GraphDB independent execution | `scripts/graphdb.py`, `config/graphdb.ttl` | GraphDB 11.5.1 starts; creation blocked by low disk space; current import/viva still required |
 | Consolidated final PDF with captioned actual screenshots | Historical Iteration 1 reports retained | Final two-iteration report and screenshots still to prepare |
 | GitHub access, member usernames and representative commits | Origin URL found; historical team split retained | Member verification and instructor access pending; no fabricated history |
 | Final submitted commit hash in report | Must identify the actual committed submission | Use the final pushed hash once all report work is complete |

@@ -115,8 +115,8 @@
     "inference_dependent": false
   },
   "24_scoped_advisory_provenance": {
-    "explicit": 40,
-    "inferred": 40,
+    "explicit": 80,
+    "inferred": 80,
     "inference_dependent": false
   },
   "25_resistance_not_tolerance": {
@@ -124,9 +124,19 @@
     "inferred": 2,
     "inference_dependent": false
   },
+  "26_crop_diagnostic_profiles": {
+    "explicit": 45,
+    "inferred": 46,
+    "inference_dependent": false
+  },
   "26_maturity_time_origin": {
     "explicit": 5,
     "inferred": 5,
+    "inference_dependent": false
+  },
+  "27_diagnostic_trace": {
+    "explicit": 0,
+    "inferred": 0,
     "inference_dependent": false
   },
   "27_treatment_authorization_coverage": {

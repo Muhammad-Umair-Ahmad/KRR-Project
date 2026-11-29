@@ -1,0 +1,46 @@
+cropLabel,problemLabel,symptomLabel,part,source,locator
+Cotton,bacterial blight,angular dark lesions,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology,Bacterial Blight: Symptoms
+Cotton,cotton leaf curl virus,leaf curling,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology,Cotton Leaf Curl: Symptoms
+Cotton,cotton leaf curl virus,leaf enations,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology,Cotton Leaf Curl: Symptoms
+Cotton,cotton leaf curl virus,thickened veins,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology,Cotton Leaf Curl: Symptoms
+Cotton,root rot,root decay,root,https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology,Root rot: Symptoms
+Cotton,root rot,sudden wilting,plant,https://w3id.org/kisan-zindabad/resource/advisory-source/ccri-pathology,Root rot: Symptoms
+Potato,bacterial soft rot,soft wet tuber rot,tuber,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg,Symptoms and Signs
+Potato,blackleg,black stem base,stem,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg,Symptoms and Signs
+Potato,blackleg,leaf curling,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg,Symptoms and Signs
+Potato,blackleg,stunted growth,plant,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg,Symptoms and Signs
+Potato,blackleg,yellow leaves,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-blackleg,Symptoms and Signs
+Potato,early blight,brown leaf spots,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early,Symptoms and Signs
+Potato,early blight,concentric rings,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early,Symptoms and Signs
+Potato,early blight,older leaves affected,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early,Symptoms and Signs
+Potato,early blight,yellow leaves,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-early,Symptoms and Signs
+Potato,late blight,brown leaf spots,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late,Symptoms and Signs
+Potato,late blight,rapid spread,plant,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late,Symptoms and Signs
+Potato,late blight,water-soaked blotches,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late,Symptoms and Signs
+Potato,late blight,white growth underneath,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-potato-late,Symptoms and Signs
+Rice,bacterial blight,bacterial ooze,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight,Symptoms
+Rice,bacterial blight,seedling wilt,plant,https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight,Symptoms
+Rice,bacterial blight,water-soaked streaks,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/philrice-blight,Symptoms
+Rice,rice blast,diamond-shaped lesions,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast,Page 1: The Pathogen
+Rice,rice blast,neck lesions,panicle,https://w3id.org/kisan-zindabad/resource/advisory-source/ucdavis-blast,Page 1: The Pathogen
+Tomato,bacterial spot,brown leaf spots,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot,Symptoms and Signs
+Tomato,bacterial spot,older leaves affected,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot,Symptoms and Signs
+Tomato,bacterial spot,scabby fruit spots,fruit,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-spot,Symptoms and Signs
+Tomato,blossom-end rot,dark blossom-end patch,fruit,https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber,Symptoms and Signs
+Tomato,blossom-end rot,papery fruit lesion,fruit,https://w3id.org/kisan-zindabad/resource/advisory-source/uconn-ber,Symptoms and Signs
+Tomato,early blight,brown leaf spots,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early,Symptoms and Signs
+Tomato,early blight,concentric rings,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early,Symptoms and Signs
+Tomato,early blight,older leaves affected,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early,Symptoms and Signs
+Tomato,early blight,yellow leaves,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/csu-early,Symptoms and Signs
+Tomato,late blight,brown leaf spots,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late,Symptoms and Signs
+Tomato,late blight,rapid spread,plant,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late,Symptoms and Signs
+Tomato,late blight,water-soaked blotches,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late,Symptoms and Signs
+Tomato,late blight,white growth underneath,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-late,Symptoms and Signs
+Tomato,spider mites,fine webbing,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites,Symptoms and Signs
+Tomato,spider mites,leaf stippling,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uada-mites,Symptoms and Signs
+Tomato,tomato yellow leaf curl,leaf curling,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl,Symptoms and Signs
+Tomato,tomato yellow leaf curl,stunted growth,plant,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl,Symptoms and Signs
+Tomato,tomato yellow leaf curl,yellow leaves,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/uc-tomato-curl,Symptoms and Signs
+Wheat,leaf rust,scattered orange pustules,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts,Leaf rust: Life cycle
+Wheat,stem rust,elongated reddish pustules,stem,https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts,Stem rust: Life cycle
+Wheat,stripe rust,yellow stripes,leaf,https://w3id.org/kisan-zindabad/resource/advisory-source/fao-rusts,Stripe rust: Life cycle

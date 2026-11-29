@@ -24,7 +24,8 @@ def run(base="http://localhost:7200", repo="kisan-zindabad-iteration2", replace=
 
     def call(method, path, **kwargs):
         r = session.request(method, base.rstrip("/") + path, timeout=600, **kwargs)
-        r.raise_for_status()
+        if not r.ok:
+            raise RuntimeError(f"GraphDB {method} {path}: HTTP {r.status_code}: {r.text[:2000]}")
         return r
 
     def query(text, inferred):

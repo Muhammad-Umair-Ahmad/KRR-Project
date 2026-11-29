@@ -1,0 +1,448 @@
+{
+  "checked_at_utc": "2026-11-29T11:35:59.533363+00:00",
+  "audited_commit": "92e7a57e55456c4d5920eafde160e26f8fa11a83",
+  "full_instance_triples": 312852,
+  "ontology_triples": 838,
+  "full_explicit_union_triples": 313690,
+  "reasoner_structured_explicit_triples": 199413,
+  "reasoner_inferred_delta_triples": 62104,
+  "count_note": "Full instances include long text. The app/reasoner uses a structured projection; counts have different scopes.",
+  "schema": {
+    "classes": [
+      "https://w3id.org/kisan-zindabad/ontology/AbioticDisorder",
+      "https://w3id.org/kisan-zindabad/ontology/ActiveIngredient",
+      "https://w3id.org/kisan-zindabad/ontology/AdvisoryClaim",
+      "https://w3id.org/kisan-zindabad/ontology/AgriculturalEntity",
+      "https://w3id.org/kisan-zindabad/ontology/AgroEcologicalZone",
+      "https://w3id.org/kisan-zindabad/ontology/CalendarRecord",
+      "https://w3id.org/kisan-zindabad/ontology/CerealCrop",
+      "https://w3id.org/kisan-zindabad/ontology/ChemicalControl",
+      "https://w3id.org/kisan-zindabad/ontology/ControlMeasure",
+      "https://w3id.org/kisan-zindabad/ontology/Country",
+      "https://w3id.org/kisan-zindabad/ontology/CriterionEvaluation",
+      "https://w3id.org/kisan-zindabad/ontology/Crop",
+      "https://w3id.org/kisan-zindabad/ontology/CropCandidate",
+      "https://w3id.org/kisan-zindabad/ontology/CulturalControl",
+      "https://w3id.org/kisan-zindabad/ontology/DecisionRule",
+      "https://w3id.org/kisan-zindabad/ontology/DiagnosticCase",
+      "https://w3id.org/kisan-zindabad/ontology/DiagnosticHypothesis",
+      "https://w3id.org/kisan-zindabad/ontology/DifferentialAssessment",
+      "https://w3id.org/kisan-zindabad/ontology/Disease",
+      "https://w3id.org/kisan-zindabad/ontology/DocumentChunk",
+      "https://w3id.org/kisan-zindabad/ontology/DocumentPage",
+      "https://w3id.org/kisan-zindabad/ontology/FarmContext",
+      "https://w3id.org/kisan-zindabad/ontology/FibreCrop",
+      "https://w3id.org/kisan-zindabad/ontology/FlowerCrop",
+      "https://w3id.org/kisan-zindabad/ontology/FodderCrop",
+      "https://w3id.org/kisan-zindabad/ontology/FollowUpQuestion",
+      "https://w3id.org/kisan-zindabad/ontology/FruitCrop",
+      "https://w3id.org/kisan-zindabad/ontology/GrowthStage",
+      "https://w3id.org/kisan-zindabad/ontology/ImagePrediction",
+      "https://w3id.org/kisan-zindabad/ontology/Location",
+      "https://w3id.org/kisan-zindabad/ontology/ManagementDecision",
+      "https://w3id.org/kisan-zindabad/ontology/MedicinalCrop",
+      "https://w3id.org/kisan-zindabad/ontology/NumericObservation",
+      "https://w3id.org/kisan-zindabad/ontology/Observation",
+      "https://w3id.org/kisan-zindabad/ontology/OilseedCrop",
+      "https://w3id.org/kisan-zindabad/ontology/Organization",
+      "https://w3id.org/kisan-zindabad/ontology/Pathogen",
+      "https://w3id.org/kisan-zindabad/ontology/Pest",
+      "https://w3id.org/kisan-zindabad/ontology/PlantHealthProblem",
+      "https://w3id.org/kisan-zindabad/ontology/PlantingWindow",
+      "https://w3id.org/kisan-zindabad/ontology/ProtectionEvidence",
+      "https://w3id.org/kisan-zindabad/ontology/Province",
+      "https://w3id.org/kisan-zindabad/ontology/PulseCrop",
+      "https://w3id.org/kisan-zindabad/ontology/QAPair",
+      "https://w3id.org/kisan-zindabad/ontology/Recommendation",
+      "https://w3id.org/kisan-zindabad/ontology/SeedVariety",
+      "https://w3id.org/kisan-zindabad/ontology/SourceDocument",
+      "https://w3id.org/kisan-zindabad/ontology/SourceRecord",
+      "https://w3id.org/kisan-zindabad/ontology/SpreadsheetRow",
+      "https://w3id.org/kisan-zindabad/ontology/SugarCrop",
+      "https://w3id.org/kisan-zindabad/ontology/Symptom",
+      "https://w3id.org/kisan-zindabad/ontology/TreatmentAuthorization",
+      "https://w3id.org/kisan-zindabad/ontology/VarietyCandidate",
+      "https://w3id.org/kisan-zindabad/ontology/VarietyRecord",
+      "https://w3id.org/kisan-zindabad/ontology/VegetableCrop"
+    ],
+    "object_properties": [
+      "http://www.w3.org/ns/prov#wasDerivedFrom",
+      "https://w3id.org/kisan-zindabad/ontology/affectedBy",
+      "https://w3id.org/kisan-zindabad/ontology/affectsCrop",
+      "https://w3id.org/kisan-zindabad/ontology/applicableAtStage",
+      "https://w3id.org/kisan-zindabad/ontology/appliedRule",
+      "https://w3id.org/kisan-zindabad/ontology/appliesInProvince",
+      "https://w3id.org/kisan-zindabad/ontology/authorizationCrop",
+      "https://w3id.org/kisan-zindabad/ontology/authorizationProblem",
+      "https://w3id.org/kisan-zindabad/ontology/bredBy",
+      "https://w3id.org/kisan-zindabad/ontology/caseCrop",
+      "https://w3id.org/kisan-zindabad/ontology/causedBy",
+      "https://w3id.org/kisan-zindabad/ontology/chunkOf",
+      "https://w3id.org/kisan-zindabad/ontology/claimCrop",
+      "https://w3id.org/kisan-zindabad/ontology/claimDisease",
+      "https://w3id.org/kisan-zindabad/ontology/claimSymptom",
+      "https://w3id.org/kisan-zindabad/ontology/claimVariety",
+      "https://w3id.org/kisan-zindabad/ontology/controlledBy",
+      "https://w3id.org/kisan-zindabad/ontology/cropHasWindowInZone",
+      "https://w3id.org/kisan-zindabad/ontology/describedBy",
+      "https://w3id.org/kisan-zindabad/ontology/describesVariety",
+      "https://w3id.org/kisan-zindabad/ontology/evidenceObject",
+      "https://w3id.org/kisan-zindabad/ontology/evidencePage",
+      "https://w3id.org/kisan-zindabad/ontology/evidenceProperty",
+      "https://w3id.org/kisan-zindabad/ontology/evidenceSubject",
+      "https://w3id.org/kisan-zindabad/ontology/forContext",
+      "https://w3id.org/kisan-zindabad/ontology/forCrop",
+      "https://w3id.org/kisan-zindabad/ontology/hasActiveIngredient",
+      "https://w3id.org/kisan-zindabad/ontology/hasCase",
+      "https://w3id.org/kisan-zindabad/ontology/hasCriterion",
+      "https://w3id.org/kisan-zindabad/ontology/hasFollowUp",
+      "https://w3id.org/kisan-zindabad/ontology/hasHypothesis",
+      "https://w3id.org/kisan-zindabad/ontology/hasImagePrediction",
+      "https://w3id.org/kisan-zindabad/ontology/hasObservation",
+      "https://w3id.org/kisan-zindabad/ontology/hasRecord",
+      "https://w3id.org/kisan-zindabad/ontology/hasSymptom",
+      "https://w3id.org/kisan-zindabad/ontology/hasVariety",
+      "https://w3id.org/kisan-zindabad/ontology/inCountry",
+      "https://w3id.org/kisan-zindabad/ontology/inZone",
+      "https://w3id.org/kisan-zindabad/ontology/labelSource",
+      "https://w3id.org/kisan-zindabad/ontology/listedForRegion",
+      "https://w3id.org/kisan-zindabad/ontology/listedInCalendar",
+      "https://w3id.org/kisan-zindabad/ontology/listsVariety",
+      "https://w3id.org/kisan-zindabad/ontology/locatedIn",
+      "https://w3id.org/kisan-zindabad/ontology/mentionsCrop",
+      "https://w3id.org/kisan-zindabad/ontology/mentionsDisease",
+      "https://w3id.org/kisan-zindabad/ontology/mentionsEntity",
+      "https://w3id.org/kisan-zindabad/ontology/mentionsPest",
+      "https://w3id.org/kisan-zindabad/ontology/mentionsSymptom",
+      "https://w3id.org/kisan-zindabad/ontology/observationLocation",
+      "https://w3id.org/kisan-zindabad/ontology/observedSymptom",
+      "https://w3id.org/kisan-zindabad/ontology/pageOf",
+      "https://w3id.org/kisan-zindabad/ontology/proposedProblem",
+      "https://w3id.org/kisan-zindabad/ontology/rawRow",
+      "https://w3id.org/kisan-zindabad/ontology/recordOf",
+      "https://w3id.org/kisan-zindabad/ontology/registrationSource",
+      "https://w3id.org/kisan-zindabad/ontology/resistantTo",
+      "https://w3id.org/kisan-zindabad/ontology/supportedBy",
+      "https://w3id.org/kisan-zindabad/ontology/symptomOf",
+      "https://w3id.org/kisan-zindabad/ontology/varietyBredBy",
+      "https://w3id.org/kisan-zindabad/ontology/varietyListedInRegion",
+      "https://w3id.org/kisan-zindabad/ontology/varietyListedInZone",
+      "https://w3id.org/kisan-zindabad/ontology/varietyOf"
+    ],
+    "datatype_properties": [
+      "https://w3id.org/kisan-zindabad/ontology/activeIngredientName",
+      "https://w3id.org/kisan-zindabad/ontology/additionalInformation",
+      "https://w3id.org/kisan-zindabad/ontology/allYear",
+      "https://w3id.org/kisan-zindabad/ontology/answer",
+      "https://w3id.org/kisan-zindabad/ontology/authorizationStage",
+      "https://w3id.org/kisan-zindabad/ontology/caseIdentifier",
+      "https://w3id.org/kisan-zindabad/ontology/checkedOn",
+      "https://w3id.org/kisan-zindabad/ontology/chunkIndex",
+      "https://w3id.org/kisan-zindabad/ontology/claimGrowthStage",
+      "https://w3id.org/kisan-zindabad/ontology/claimKey",
+      "https://w3id.org/kisan-zindabad/ontology/claimPolarity",
+      "https://w3id.org/kisan-zindabad/ontology/claimScope",
+      "https://w3id.org/kisan-zindabad/ontology/claimText",
+      "https://w3id.org/kisan-zindabad/ontology/claimType",
+      "https://w3id.org/kisan-zindabad/ontology/commentsEN",
+      "https://w3id.org/kisan-zindabad/ontology/commentsES",
+      "https://w3id.org/kisan-zindabad/ontology/commentsFR",
+      "https://w3id.org/kisan-zindabad/ontology/commentsZH",
+      "https://w3id.org/kisan-zindabad/ontology/contextJSON",
+      "https://w3id.org/kisan-zindabad/ontology/criterionName",
+      "https://w3id.org/kisan-zindabad/ontology/criterionStatus",
+      "https://w3id.org/kisan-zindabad/ontology/cropHeadingRaw",
+      "https://w3id.org/kisan-zindabad/ontology/decisionStatus",
+      "https://w3id.org/kisan-zindabad/ontology/diagnosticWeight",
+      "https://w3id.org/kisan-zindabad/ontology/doseUnit",
+      "https://w3id.org/kisan-zindabad/ontology/doseValue",
+      "https://w3id.org/kisan-zindabad/ontology/duplicateOfRow",
+      "https://w3id.org/kisan-zindabad/ontology/endDay",
+      "https://w3id.org/kisan-zindabad/ontology/endMonth",
+      "https://w3id.org/kisan-zindabad/ontology/endOrdinal",
+      "https://w3id.org/kisan-zindabad/ontology/evidenceStatus",
+      "https://w3id.org/kisan-zindabad/ontology/excerpt",
+      "https://w3id.org/kisan-zindabad/ontology/extractionMethod",
+      "https://w3id.org/kisan-zindabad/ontology/followUpText",
+      "https://w3id.org/kisan-zindabad/ontology/growingPeriod",
+      "https://w3id.org/kisan-zindabad/ontology/growingPeriodUnit",
+      "https://w3id.org/kisan-zindabad/ontology/harvestEnd",
+      "https://w3id.org/kisan-zindabad/ontology/harvestStart",
+      "https://w3id.org/kisan-zindabad/ontology/hypothesisLabel",
+      "https://w3id.org/kisan-zindabad/ontology/imageDigest",
+      "https://w3id.org/kisan-zindabad/ontology/irrigationRequirement",
+      "https://w3id.org/kisan-zindabad/ontology/listedForRegionRaw",
+      "https://w3id.org/kisan-zindabad/ontology/listingSector",
+      "https://w3id.org/kisan-zindabad/ontology/mappingBasis",
+      "https://w3id.org/kisan-zindabad/ontology/matchScore",
+      "https://w3id.org/kisan-zindabad/ontology/measurementBase",
+      "https://w3id.org/kisan-zindabad/ontology/measurementUnit",
+      "https://w3id.org/kisan-zindabad/ontology/measurementValue",
+      "https://w3id.org/kisan-zindabad/ontology/metric",
+      "https://w3id.org/kisan-zindabad/ontology/modelRevision",
+      "https://w3id.org/kisan-zindabad/ontology/modelScore",
+      "https://w3id.org/kisan-zindabad/ontology/numericValue",
+      "https://w3id.org/kisan-zindabad/ontology/observationState",
+      "https://w3id.org/kisan-zindabad/ontology/observationText",
+      "https://w3id.org/kisan-zindabad/ontology/pageNumber",
+      "https://w3id.org/kisan-zindabad/ontology/period",
+      "https://w3id.org/kisan-zindabad/ontology/plantPart",
+      "https://w3id.org/kisan-zindabad/ontology/predictionLabel",
+      "https://w3id.org/kisan-zindabad/ontology/productName",
+      "https://w3id.org/kisan-zindabad/ontology/qualityFlags",
+      "https://w3id.org/kisan-zindabad/ontology/question",
+      "https://w3id.org/kisan-zindabad/ontology/rawAnswer",
+      "https://w3id.org/kisan-zindabad/ontology/rawJSON",
+      "https://w3id.org/kisan-zindabad/ontology/rawQuestion",
+      "https://w3id.org/kisan-zindabad/ontology/recordedAt",
+      "https://w3id.org/kisan-zindabad/ontology/regionResolution",
+      "https://w3id.org/kisan-zindabad/ontology/registrationIdentifier",
+      "https://w3id.org/kisan-zindabad/ontology/registrationYear",
+      "https://w3id.org/kisan-zindabad/ontology/registrationYearRaw",
+      "https://w3id.org/kisan-zindabad/ontology/releaseYear",
+      "https://w3id.org/kisan-zindabad/ontology/releaseYearRaw",
+      "https://w3id.org/kisan-zindabad/ontology/reviewStatus",
+      "https://w3id.org/kisan-zindabad/ontology/ruleDescription",
+      "https://w3id.org/kisan-zindabad/ontology/scientificName",
+      "https://w3id.org/kisan-zindabad/ontology/sha256",
+      "https://w3id.org/kisan-zindabad/ontology/sheetName",
+      "https://w3id.org/kisan-zindabad/ontology/sourceEdition",
+      "https://w3id.org/kisan-zindabad/ontology/sourceJurisdiction",
+      "https://w3id.org/kisan-zindabad/ontology/sourceLocator",
+      "https://w3id.org/kisan-zindabad/ontology/sourceNote",
+      "https://w3id.org/kisan-zindabad/ontology/sourcePath",
+      "https://w3id.org/kisan-zindabad/ontology/sourcePurpose",
+      "https://w3id.org/kisan-zindabad/ontology/sourceRow",
+      "https://w3id.org/kisan-zindabad/ontology/sourceURL",
+      "https://w3id.org/kisan-zindabad/ontology/sowingRate",
+      "https://w3id.org/kisan-zindabad/ontology/sowingRateUnit",
+      "https://w3id.org/kisan-zindabad/ontology/startDay",
+      "https://w3id.org/kisan-zindabad/ontology/startMonth",
+      "https://w3id.org/kisan-zindabad/ontology/startOrdinal",
+      "https://w3id.org/kisan-zindabad/ontology/statusCode",
+      "https://w3id.org/kisan-zindabad/ontology/statusRaw",
+      "https://w3id.org/kisan-zindabad/ontology/text",
+      "https://w3id.org/kisan-zindabad/ontology/traitStrength",
+      "https://w3id.org/kisan-zindabad/ontology/unit",
+      "https://w3id.org/kisan-zindabad/ontology/validFrom",
+      "https://w3id.org/kisan-zindabad/ontology/validUntil",
+      "https://w3id.org/kisan-zindabad/ontology/waitingInterval",
+      "https://w3id.org/kisan-zindabad/ontology/zoneDescription",
+      "https://w3id.org/kisan-zindabad/ontology/zonePractices",
+      "https://w3id.org/kisan-zindabad/ontology/zoneUnits"
+    ]
+  },
+  "queries": [
+    "01_planting_on_june_7.rq",
+    "02_calendar_variety_breeder.rq",
+    "03_wheat_variety_details.rq",
+    "04_variety_counts.rq",
+    "05_inferred_has_variety.rq",
+    "06_inferred_cereal_crops.rq",
+    "07_qa_disease_mentions.rq",
+    "08_inferred_mentions.rq",
+    "09_qa_to_variety_sources.rq",
+    "10_qa_quality_flags.rq",
+    "11_pdf_provenance.rq",
+    "12_report_observations.rq",
+    "13_unmatched_calendar_varieties.rq",
+    "14_source_coverage.rq",
+    "15_wheat_yellow_rust_evidence.rq",
+    "16_zones_transitively_in_pakistan.rq",
+    "17_punjab_wheat_varieties_chain.rq",
+    "18_crop_category_windows.rq",
+    "19_variety_records_per_province.rq",
+    "20_wheat_problems_evidence.rq",
+    "21_yellow_rust_pathogen_sameas.rq",
+    "22_symptom_to_disease_to_crop.rq",
+    "23_variety_resistance_provenance.rq",
+    "24_scoped_advisory_provenance.rq",
+    "25_resistance_not_tolerance.rq",
+    "26_crop_diagnostic_profiles.rq",
+    "26_maturity_time_origin.rq",
+    "27_diagnostic_trace.rq",
+    "27_treatment_authorization_coverage.rq"
+  ],
+  "source_trace": {
+    "file": "data/raw/Crop_Calendar_Data_All.xlsx",
+    "sha256": "597f79e0690d5c0fb943e5cdfd506ad738f0aed4b3645fbc7061bdc27b34f435",
+    "sheet": "Crop Calendar Data",
+    "row": 3,
+    "cells": {
+      "B": "Wheat, bread",
+      "C": "Upland Balochistan",
+      "E": "15",
+      "F": "9",
+      "G": "30",
+      "H": "11",
+      "J": "110",
+      "K": "kg/ha"
+    },
+    "window": "https://w3id.org/kisan-zindabad/resource/calendar/row-0003",
+    "raw_row": "https://w3id.org/kisan-zindabad/resource/sheet-row/crop-calendar-data-all-xlsx-crop-calendar-data-3-111dd43c08",
+    "date_and_seed_rate_match_source": true
+  },
+  "inference_examples": [
+    {
+      "triple": [
+        "<https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f>",
+        "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+        "<https://w3id.org/kisan-zindabad/ontology/Crop>"
+      ],
+      "explicit": false,
+      "rule": "rdfs9-subclass",
+      "rule_text": "x rdf:type C and C rdfs:subClassOf D, therefore x rdf:type D",
+      "premises": [
+        {
+          "triple": [
+            "<https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f>",
+            "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+            "<https://w3id.org/kisan-zindabad/ontology/CerealCrop>"
+          ],
+          "explicit": true
+        },
+        {
+          "triple": [
+            "<https://w3id.org/kisan-zindabad/ontology/CerealCrop>",
+            "<http://www.w3.org/2000/01/rdf-schema#subClassOf>",
+            "<https://w3id.org/kisan-zindabad/ontology/Crop>"
+          ],
+          "explicit": true
+        }
+      ]
+    },
+    {
+      "triple": [
+        "<https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f>",
+        "<https://w3id.org/kisan-zindabad/ontology/hasVariety>",
+        "<https://w3id.org/kisan-zindabad/resource/seedvariety/dharabi-11-784682c1a7>"
+      ],
+      "explicit": false,
+      "rule": "owl-inverse",
+      "rule_text": "x p y and p owl:inverseOf q, therefore y q x",
+      "premises": [
+        {
+          "triple": [
+            "<https://w3id.org/kisan-zindabad/resource/seedvariety/dharabi-11-784682c1a7>",
+            "<https://w3id.org/kisan-zindabad/ontology/varietyOf>",
+            "<https://w3id.org/kisan-zindabad/resource/crop/wheat-cca303e99f>"
+          ],
+          "explicit": true
+        },
+        {
+          "triple": [
+            "<https://w3id.org/kisan-zindabad/ontology/varietyOf>",
+            "<http://www.w3.org/2002/07/owl#inverseOf>",
+            "<https://w3id.org/kisan-zindabad/ontology/hasVariety>"
+          ],
+          "explicit": true
+        }
+      ]
+    },
+    {
+      "triple": [
+        "<https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-16c038-de87809c0b>",
+        "<https://w3id.org/kisan-zindabad/ontology/varietyBredBy>",
+        "<https://w3id.org/kisan-zindabad/resource/organization/bari-chakwal-05958fd12d>"
+      ],
+      "explicit": false,
+      "rule": "owl-property-chain",
+      "rule_text": "x p1 y and y p2 z and q owl:propertyChainAxiom (p1 p2), therefore x q z",
+      "premises": [
+        {
+          "triple": [
+            "<https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-16c038-de87809c0b>",
+            "<https://w3id.org/kisan-zindabad/ontology/describedBy>",
+            "<https://w3id.org/kisan-zindabad/resource/variety-record/wheat-180-79d0d86477>"
+          ],
+          "explicit": false,
+          "rule": "owl-inverse",
+          "rule_text": "x p y and p owl:inverseOf q, therefore y q x",
+          "premises": [
+            {
+              "triple": [
+                "<https://w3id.org/kisan-zindabad/resource/variety-record/wheat-180-79d0d86477>",
+                "<https://w3id.org/kisan-zindabad/ontology/describesVariety>",
+                "<https://w3id.org/kisan-zindabad/resource/variety/https-w3id-org-kisan-zindabad-resource-crop-wheat-cca303e99f-16c038-de87809c0b>"
+              ],
+              "explicit": true
+            },
+            {
+              "triple": [
+                "<https://w3id.org/kisan-zindabad/ontology/describedBy>",
+                "<http://www.w3.org/2002/07/owl#inverseOf>",
+                "<https://w3id.org/kisan-zindabad/ontology/describesVariety>"
+              ],
+              "explicit": true
+            }
+          ]
+        },
+        {
+          "triple": [
+            "<https://w3id.org/kisan-zindabad/resource/variety-record/wheat-180-79d0d86477>",
+            "<https://w3id.org/kisan-zindabad/ontology/bredBy>",
+            "<https://w3id.org/kisan-zindabad/resource/organization/bari-chakwal-05958fd12d>"
+          ],
+          "explicit": true
+        },
+        {
+          "triple": [
+            "<https://w3id.org/kisan-zindabad/ontology/varietyBredBy>",
+            "<http://www.w3.org/2002/07/owl#propertyChainAxiom>",
+            "_:n878c0835be344dad871e36eeb9f77c12b5"
+          ],
+          "explicit": true
+        },
+        {
+          "triple": [
+            "_:n878c0835be344dad871e36eeb9f77c12b5",
+            "<http://www.w3.org/1999/02/22-rdf-syntax-ns#first>",
+            "<https://w3id.org/kisan-zindabad/ontology/describedBy>"
+          ],
+          "explicit": true
+        },
+        {
+          "triple": [
+            "_:n878c0835be344dad871e36eeb9f77c12b5",
+            "<http://www.w3.org/1999/02/22-rdf-syntax-ns#rest>",
+            "_:n878c0835be344dad871e36eeb9f77c12b6"
+          ],
+          "explicit": true
+        },
+        {
+          "triple": [
+            "_:n878c0835be344dad871e36eeb9f77c12b6",
+            "<http://www.w3.org/1999/02/22-rdf-syntax-ns#first>",
+            "<https://w3id.org/kisan-zindabad/ontology/bredBy>"
+          ],
+          "explicit": true
+        },
+        {
+          "triple": [
+            "_:n878c0835be344dad871e36eeb9f77c12b6",
+            "<http://www.w3.org/1999/02/22-rdf-syntax-ns#rest>",
+            "<http://www.w3.org/1999/02/22-rdf-syntax-ns#nil>"
+          ],
+          "explicit": true
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "validation_scope": "SHACL on full explicit instances; HermiT on entity-level export excluding text records.",
+    "owl_profile_check_scope": "Partial structural check for non-simple functional properties; not a complete OWL 2 DL profile checker.",
+    "functional_check_scope": "Multiple distinct RDF values flagged for review; object-property multiplicity alone is not an OWL inconsistency under no unique-name assumption.",
+    "functional_properties_are_simple": true,
+    "non_simple_functional": [],
+    "with_data_triples": 38222,
+    "hermit_consistent": true,
+    "hermit_unsatisfiable_classes": [],
+    "hermit_seconds": 2.0,
+    "individuals": 3419,
+    "classes": 55,
+    "shacl_conforms": true,
+    "shacl_seconds": 28.3,
+    "disjointness_violations": 0,
+    "functional_violations": 0
+  }
+}

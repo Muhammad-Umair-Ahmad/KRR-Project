@@ -39,7 +39,7 @@ def run_all(only: str | None = None) -> dict:
             out.mkdir(parents=True, exist_ok=True)
             rows = list(res)
             with open(out / f"{q.stem}.csv", "w", newline="", encoding="utf-8") as fh:
-                w = csv.writer(fh)
+                w = csv.writer(fh, lineterminator="\n")
                 w.writerow([str(v) for v in res.vars])
                 for r in rows:
                     w.writerow(["" if v is None else str(v) for v in r])
